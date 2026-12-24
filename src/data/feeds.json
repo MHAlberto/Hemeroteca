@@ -1,0 +1,412 @@
+{
+  "1000-word-philosophy": {
+    "method": "rss",
+    "feed_url": "https://1000wordphilosophy.com/feed/"
+  },
+  "aeon": {
+    "method": "rss",
+    "feed_url": "https://aeon.co/feed.rss"
+  },
+  "agencia-sinc": {
+    "method": "sitemap",
+    "feed_url": "https://www.agenciasinc.es/sitemap.xml"
+  },
+  "agenda-estado-de-derecho": {
+    "method": "rss",
+    "feed_url": "https://agendaestadodederecho.com/feed/"
+  },
+  "allegra-lab": {
+    "method": "rss",
+    "feed_url": "https://allegralaboratory.net/feed/"
+  },
+  "archdaily": {
+    "method": "rss",
+    "feed_url": "https://feeds.feedburner.com/ArchDaily"
+  },
+  "asimov-press": {
+    "method": "rss",
+    "feed_url": "https://www.asimov.press/feed",
+    "browser_headers": true
+  },
+  "asterisk-magazine": {
+    "method": "rss",
+    "feed_url": "https://asteriskmag.com/feed"
+  },
+  "astrobites": {
+    "method": "api",
+    "feed_url": "https://astrobites.org/wp-json/wp/v2/posts?per_page=20&_fields=id,date_gmt,date,link,title"
+  },
+  "atlas-obscura": {
+    "method": "rss",
+    "feed_url": "https://www.atlasobscura.com/feeds/latest"
+  },
+  "biographic": {
+    "method": "rss",
+    "feed_url": "https://biographic.com/feed/"
+  },
+  "books-and-ideas": {
+    "method": "rss",
+    "feed_url": "https://booksandideas.net/spip.php?page=backend"
+  },
+  "boston-review": {
+    "method": "sitemap",
+    "feed_url": "https://www.bostonreview.net/article-sitemap.xml"
+  },
+  "brainfacts": {
+    "method": "sitemap",
+    "feed_url": "https://www.brainfacts.org/sitemap.xml"
+  },
+  "carbon-brief": {
+    "method": "rss",
+    "feed_url": "https://www.carbonbrief.org/feed"
+  },
+  "cern-courier": {
+    "method": "rss",
+    "feed_url": "https://cerncourier.com/feed/"
+  },
+  "chalkdust": {
+    "method": "rss",
+    "feed_url": "https://chalkdustmagazine.com/feed/"
+  },
+  "chemical-and-engineering-news": {
+    "method": "rss",
+    "feed_url": "https://cen.acs.org/feeds/rss/latestnews.xml"
+  },
+  "ciencia-del-sur": {
+    "method": "none",
+    "feed_url": null,
+    "reason": "Sin feed RSS/Atom, API pública ni fechas estructuradas verificables en portada"
+  },
+  "como-ves": {
+    "method": "sitemap",
+    "feed_url": "https://www.comoves.unam.mx/sitemap-2026.xml"
+  },
+  "compound-interest": {
+    "method": "rss",
+    "feed_url": "https://www.compoundchem.com/feed/"
+  },
+  "ctxt": {
+    "method": "sitemap",
+    "feed_url": "https://ctxt.es/sitemap-news.xml"
+  },
+  "cuaderno-de-cultura-cientifica": {
+    "method": "rss",
+    "feed_url": "https://culturacientifica.com/feed/"
+  },
+  "cuadernos-hispanoamericanos": {
+    "method": "rss",
+    "feed_url": "https://cuadernoshispanoamericanos.com/feed/"
+  },
+  "daily-nous": {
+    "method": "rss",
+    "feed_url": "https://dailynous.com/feed/"
+  },
+  "dissent-magazine": {
+    "method": "rss",
+    "feed_url": "https://dissentmagazine.org/feed/"
+  },
+  "e-flux": {
+    "method": "rss",
+    "feed_url": "https://www.e-flux.com/feed.xml"
+  },
+  "earthsky": {
+    "method": "rss",
+    "feed_url": "https://earthsky.org/feed/"
+  },
+  "edutopia": {
+    "method": "sitemap",
+    "feed_url": "https://www.edutopia.org/post-sitemap.xml"
+  },
+  "el-gato-y-la-caja": {
+    "method": "rss",
+    "feed_url": "https://elgatoylacaja.com/feed"
+  },
+  "el-malpensante": {
+    "method": "rss",
+    "feed_url": "https://elmalpensante.com/rss.xml"
+  },
+  "el-orden-mundial": {
+    "method": "rss",
+    "feed_url": "https://elordenmundial.com/feed/"
+  },
+  "epoch-ai": {
+    "method": "atom",
+    "feed_url": "https://epoch.ai/atom.xml"
+  },
+  "failed-architecture": {
+    "method": "rss",
+    "feed_url": "https://failedarchitecture.com/feed/"
+  },
+  "filosofia-y-co": {
+    "method": "rss",
+    "feed_url": "https://filco.es/feed/"
+  },
+  "foreign-policy-in-focus": {
+    "method": "rss",
+    "feed_url": "https://fpif.org/feed/"
+  },
+  "fronterad": {
+    "method": "rss",
+    "feed_url": "https://www.fronterad.com/feed/"
+  },
+  "greater-good-magazine": {
+    "method": "rss",
+    "feed_url": "https://greatergood.berkeley.edu/site/rss"
+  },
+  "hyperallergic": {
+    "method": "rss",
+    "feed_url": "https://hyperallergic.com/latest/rss/"
+  },
+  "ieee-spectrum": {
+    "method": "rss",
+    "feed_url": "https://spectrum.ieee.org/feeds/feed.rss"
+  },
+  "internet-encyclopedia-of-philosophy": {
+    "method": "rss",
+    "feed_url": "https://iep.utm.edu/feed/"
+  },
+  "jacobin-america-latina": {
+    "method": "rss",
+    "feed_url": "https://jacobinlat.com/feed/"
+  },
+  "jot-down": {
+    "method": "rss",
+    "feed_url": "https://www.jotdown.es/feed/"
+  },
+  "jstor-daily": {
+    "method": "rss",
+    "feed_url": "https://daily.jstor.org/feed/"
+  },
+  "just-security": {
+    "method": "rss",
+    "feed_url": "https://www.justsecurity.org/feed/"
+  },
+  "knowable-magazine": {
+    "method": "rss",
+    "feed_url": "https://knowablemagazine.org/rss"
+  },
+  "la-vie-des-idees": {
+    "method": "rss",
+    "feed_url": "https://laviedesidees.fr/spip.php?page=backend"
+  },
+  "laphams-quarterly": {
+    "method": "none",
+    "feed_url": null,
+    "reason": "Sin feed RSS/Atom, API pública ni fechas estructuradas verificables en portada"
+  },
+  "letras-libres": {
+    "method": "rss",
+    "feed_url": "https://letraslibres.com/feed/?v=6ee8cb899cf7"
+  },
+  "longreads": {
+    "method": "rss",
+    "feed_url": "https://longreads.com/feed/"
+  },
+  "los-angeles-review-of-books": {
+    "method": "none",
+    "feed_url": null,
+    "reason": "Sin feed RSS/Atom, API pública ni fechas estructuradas verificables en portada"
+  },
+  "marginalia-review-of-books": {
+    "method": "rss",
+    "feed_url": "https://themarginaliareview.com/feed/"
+  },
+  "mit-technology-review": {
+    "method": "rss",
+    "feed_url": "https://www.technologyreview.com/feed/"
+  },
+  "mongabay": {
+    "method": "rss",
+    "feed_url": "https://news.mongabay.com/feed/"
+  },
+  "nada-es-gratis": {
+    "method": "rss",
+    "feed_url": "https://nadaesgratis.es/feed"
+  },
+  "nautilus": {
+    "method": "rss",
+    "feed_url": "https://nautil.us/feed"
+  },
+  "neuroscience-news": {
+    "method": "rss",
+    "feed_url": "https://neurosciencenews.com/feed/"
+  },
+  "nexos": {
+    "method": "rss",
+    "feed_url": "https://www.nexos.com.mx/feed/"
+  },
+  "noema": {
+    "method": "rss",
+    "feed_url": "https://www.noemamag.com/?feed=noemarss"
+  },
+  "nrich": {
+    "method": "rss",
+    "feed_url": "https://nrich.maths.org/rss.xml"
+  },
+  "nueva-sociedad": {
+    "method": "sitemap",
+    "feed_url": "https://nuso.org/sitemap.xml"
+  },
+  "observatorio-ife": {
+    "method": "rss",
+    "feed_url": "https://observatorio.tec.mx/feed/"
+  },
+  "open-culture": {
+    "method": "rss",
+    "feed_url": "https://www.openculture.com/feed"
+  },
+  "our-world-in-data": {
+    "method": "atom",
+    "feed_url": "https://ourworldindata.org/atom.xml"
+  },
+  "physics-magazine": {
+    "method": "rss",
+    "feed_url": "https://feeds.aps.org/rss/recent/physics.xml",
+    "browser_headers": true
+  },
+  "places-journal": {
+    "method": "none",
+    "feed_url": null,
+    "reason": "Bloqueado por protección anti-bot/WAF (HTTP 403) en consultas automatizadas"
+  },
+  "plus-magazine": {
+    "method": "rss",
+    "feed_url": "https://plus.maths.org/rss.xml"
+  },
+  "politica-exterior": {
+    "method": "none",
+    "feed_url": null,
+    "reason": "Sin feed público accesible o protección contra consultas automatizadas"
+  },
+  "principia": {
+    "method": "rss",
+    "feed_url": "https://principia.io/feeds/"
+  },
+  "project-syndicate": {
+    "method": "rss",
+    "feed_url": "https://www.project-syndicate.org/rss"
+  },
+  "psyche": {
+    "method": "rss",
+    "feed_url": "https://psyche.co/feed.rss"
+  },
+  "public-books": {
+    "method": "none",
+    "feed_url": null,
+    "reason": "Bloqueado por desafío anti-bot/WAF (HTTP 202/403) en consultas automatizadas"
+  },
+  "quanta-magazine": {
+    "method": "rss",
+    "feed_url": "https://www.quantamagazine.org/feed/"
+  },
+  "rest-of-world": {
+    "method": "rss",
+    "feed_url": "https://restofworld.org/feed/latest/"
+  },
+  "revista-anfibia": {
+    "method": "rss",
+    "feed_url": "https://www.revistaanfibia.com/feed/"
+  },
+  "revista-ciencia": {
+    "method": "none",
+    "feed_url": null,
+    "reason": "Publicación trimestral sin feed RSS/Atom activo ni fechas individuales verificables"
+  },
+  "revista-de-la-universidad-de-mexico": {
+    "method": "none",
+    "feed_url": null,
+    "reason": "Publicación mensual por dossier sin feed RSS/Atom ni fechas individuales verificables"
+  },
+  "sapiens": {
+    "method": "rss",
+    "feed_url": "https://www.sapiens.org/feed/"
+  },
+  "scotusblog": {
+    "method": "rss",
+    "feed_url": "https://www.scotusblog.com/feed/"
+  },
+  "stanford-encyclopedia-of-philosophy": {
+    "method": "rss",
+    "feed_url": "https://plato.stanford.edu/rss/sep.xml"
+  },
+  "the-conversation": {
+    "method": "atom",
+    "feed_url": "https://theconversation.com/global/articles.atom"
+  },
+  "the-diplomat": {
+    "method": "rss",
+    "feed_url": "https://thediplomat.com/feed/"
+  },
+  "the-gradient": {
+    "method": "rss",
+    "feed_url": "https://thegradient.pub/rss/"
+  },
+  "the-hechinger-report": {
+    "method": "rss",
+    "feed_url": "https://hechingerreport.org/feed/"
+  },
+  "the-immanent-frame": {
+    "method": "rss",
+    "feed_url": "https://tif.ssrc.org/feed/"
+  },
+  "the-marginalian": {
+    "method": "rss",
+    "feed_url": "https://feeds.feedburner.com/brainpickings/rss"
+  },
+  "the-markup": {
+    "method": "rss",
+    "feed_url": "https://themarkup.org/feeds/rss.xml"
+  },
+  "the-mit-press-reader": {
+    "method": "rss",
+    "feed_url": "https://thereader.mitpress.mit.edu/feed/"
+  },
+  "the-public-domain-review": {
+    "method": "rss",
+    "feed_url": "https://publicdomainreview.org/rss.xml"
+  },
+  "the-revealer": {
+    "method": "rss",
+    "feed_url": "https://therevealer.org/feed/"
+  },
+  "the-society-pages": {
+    "method": "rss",
+    "feed_url": "https://thesocietypages.org/feed/"
+  },
+  "the-transmitter": {
+    "method": "rss",
+    "feed_url": "https://www.thetransmitter.org/feed/"
+  },
+  "undark-magazine": {
+    "method": "rss",
+    "feed_url": "https://undark.org/feed/"
+  },
+  "universe-today": {
+    "method": "rss",
+    "feed_url": "https://www.universetoday.com/rss.xml"
+  },
+  "verfassungsblog": {
+    "method": "rss",
+    "feed_url": "https://verfassungsblog.de/feed/"
+  },
+  "war-on-the-rocks": {
+    "method": "rss",
+    "feed_url": "https://warontherocks.com/feed/"
+  },
+  "words-without-borders": {
+    "method": "rss",
+    "feed_url": "https://wordswithoutborders.org/feed/"
+  },
+  "works-in-progress": {
+    "method": "rss",
+    "feed_url": "https://worksinprogress.co/rss.xml"
+  },
+  "world-history-encyclopedia": {
+    "method": "rss",
+    "feed_url": "https://www.worldhistory.org/rss/"
+  },
+  "yale-environment-360": {
+    "method": "rss",
+    "feed_url": "https://e360.yale.edu/feed.xml"
+  }
+}

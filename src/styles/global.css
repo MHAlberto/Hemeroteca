@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Lora", Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+@layer base {
+  html {
+    background-color: #ffffff;
+    color: #111111;
+    font-family: var(--font-serif);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #111111;
+    font-family: var(--font-serif);
+    min-height: 100dvh;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+    padding-bottom: env(safe-area-inset-bottom);
+    -webkit-tap-highlight-color: rgba(17, 17, 17, 0.06);
+  }
+
+  a,
+  button,
+  input,
+  select {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid #111111;
+    outline-offset: 2px;
+  }
+}
+
+/* Custom clean select chevron without native double-arrow or text wrapping */
+.catalog-select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-right: 2rem;
+  line-height: 2.625rem;
+}
+
+.catalog-select::-ms-expand {
+  display: none;
+}
+
+.catalog-select::picker-icon {
+  display: none;
+}
+
+/* Minimalist academic dialog for daily new articles */
+dialog.articles-dialog {
+  margin: auto;
+  padding: 0;
+  border: 1px solid #d4d4d4;
+  background-color: #ffffff;
+  color: #111111;
+  width: calc(100% - 2rem);
+  max-width: 34rem;
+  max-height: 82dvh;
+  overflow: hidden;
+}
+
+dialog.articles-dialog::backdrop {
+  background-color: rgba(17, 17, 17, 0.28);
+}
+
+dialog.articles-dialog:not([open]) {
+  display: none;
+}

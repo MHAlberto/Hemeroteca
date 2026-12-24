@@ -1,0 +1,349 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PublicationCard from '../components/PublicationCard.astro';
+import publicationsData from '../data/publications.json';
+import updatesData from '../data/updates.json';
+import {
+  CATEGORIES,
+  type Publication,
+  type PublicationUpdate,
+  type UpdatesPayload,
+} from '../types/publication';
+
+const spanishCollator = new Intl.Collator('es', {
+  sensitivity: 'base',
+  numeric: true,
+});
+
+function sortKey(name: string): string {
+  return name.replace(/^[¿¡"'«»(\s]+/, '');
+}
+
+const updatesPayload = updatesData as UpdatesPayload;
+const updatesById = updatesPayload.publications ?? {};
+
+function getStatusTier(update?: PublicationUpdate): number {
+  if (!update) return 2;
+  if (update.status === 'ok_with_new' && update.new_count > 0) return 0;
+  if (update.status === 'ok_no_new') return 1;
+  // Fuentes con error o sin monitorización al final
+  return 2;
+}
+
+const publications: Publication[] = [...(publicationsData as Publication[])].sort((a, b) => {
+  const updA = updatesById[a.id];
+  const updB = updatesById[b.id];
+  const tierA = getStatusTier(updA);
+  const tierB = getStatusTier(updB);
+
+  if (tierA !== tierB) {
+    return tierA - tierB;
+  }
+
+  // Dentro de las revistas con artículos nuevos: mayor a menor cantidad, desempate alfabético
+  if (tierA === 0) {
+    const countDiff = (updB?.new_count ?? 0) - (updA?.new_count ?? 0);
+    if (countDiff !== 0) {
+      return countDiff;
+    }
+  }
+
+  return spanishCollator.compare(sortKey(a.name), sortKey(b.name));
+});
+
+// Preserve canonical category order and dynamically include any extra category added to JSON
+const extraCategories = Array.from(
+  new Set(publications.flatMap((pub) => pub.categories))
+)
+  .filter((cat) => !CATEGORIES.includes(cat))
+  .sort((a, b) => spanishCollator.compare(a, b));
+
+const allCategories = [...CATEGORIES, ...extraCategories];
+
+const categoryCounts = new Map<string, number>();
+for (const cat of allCategories) {
+  categoryCounts.set(cat, 0);
+}
+for (const pub of publications) {
+  for (const cat of pub.categories) {
+    categoryCounts.set(cat, (categoryCounts.get(cat) ?? 0) + 1);
+  }
+}
+
+const languages = Array.from(new Set(publications.map((pub) => pub.language))).sort((a, b) =>
+  spanishCollator.compare(a, b)
+);
+
+// Serializar únicamente las publicaciones con artículos nuevos para la ventana emergente
+const dailyArticlesModalMap: Record<
+  string,
+  { name: string; url: string; articles: PublicationUpdate['new_articles'] }
+> = {};
+for (const pub of publications) {
+  const upd = updatesById[pub.id];
+  if (upd?.status === 'ok_with_new' && upd.new_articles.length > 0) {
+    dailyArticlesModalMap[pub.id] = {
+      name: pub.name,
+      url: pub.url,
+      articles: upd.new_articles,
+    };
+  }
+}
+
+const summary = updatesPayload.summary;
+const formattedUpdatedAt = summary?.updated_at
+  ? new Intl.DateTimeFormat('es-MX', {
+      timeZone: 'America/Mexico_City',
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: false,
+    }).format(new Date(summary.updated_at))
+  : null;
+---
+
+<Layout>
+  <div class="w-full px-5 sm:px-8 lg:px-10 xl:px-12">
+    <header class="pt-9 pb-7 sm:pt-12 sm:pb-10">
+      <div class="flex flex-col gap-2 lg:flex-row lg:items-baseline lg:justify-between">
+        <div>
+          <h1 class="text-3xl font-medium tracking-tight text-neutral-950 sm:text-4xl">
+            Hemeroteca
+          </h1>
+          <p class="mt-1.5 text-base text-neutral-500 sm:text-lg">
+            Una ventana al conocimiento humano
+          </p>
+        </div>
+
+        {formattedUpdatedAt && (
+          <p class="text-[12.5px] text-neutral-400 lg:text-right">
+            Actualizado: {formattedUpdatedAt} (CDMX) · {summary.sources_succeeded} de {summary.sources_total} fuentes consultadas
+            {summary.total_new_articles > 0 && (
+              <>
+                {' '}·{' '}
+                <span class="text-neutral-600">
+                  {summary.total_new_articles}{' '}
+                  {summary.total_new_articles === 1 ? 'artículo nuevo' : 'artículos nuevos'}
+                </span>
+              </>
+            )}
+          </p>
+        )}
+      </div>
+    </header>
+
+    <div class="lg:flex lg:items-start lg:gap-10 xl:gap-12">
+      <!-- Barra lateral izquierda de categorías (computadora) -->
+      <aside class="hidden lg:block lg:w-56 lg:shrink-0" aria-label="Filtrar por categoría">
+        <p class="mb-4 pl-3 text-[11px] font-medium uppercase tracking-[0.14em] text-neutral-400">
+          Categorías
+        </p>
+        <nav>
+          <ul class="space-y-0.5 text-[14px]">
+            <li>
+              <button
+                type="button"
+                data-desktop-category="all"
+                aria-pressed="true"
+                class="flex w-full cursor-pointer items-center justify-between border-l-2 border-neutral-900 py-1.5 pl-3 pr-1 text-left font-medium text-neutral-950 hover:text-neutral-950"
+              >
+                <span>Todas</span>
+                <span class="text-[12px] font-normal text-neutral-400">{publications.length}</span>
+              </button>
+            </li>
+            {allCategories.map((category) => (
+              <li>
+                <button
+                  type="button"
+                  data-desktop-category={category}
+                  aria-pressed="false"
+                  class="flex w-full cursor-pointer items-center justify-between border-l border-transparent py-1.5 pl-3 pr-1 text-left text-neutral-600 hover:text-neutral-950"
+                >
+                  <span class="truncate pr-2">{category}</span>
+                  <span class="text-[12px] text-neutral-400">{categoryCounts.get(category) ?? 0}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Área principal: buscador, filtros y cuadrícula a pantalla completa -->
+      <main class="min-w-0 flex-1">
+        <section aria-label="Búsqueda y filtros" class="mb-6 sm:mb-7">
+          <div class="grid grid-cols-[1.45fr_1fr] gap-2.5 sm:gap-3 lg:flex lg:items-center">
+            <!-- Buscador instantáneo -->
+            <div class="relative col-span-2 lg:flex-1">
+              <label for="search-input" class="sr-only">Buscar publicaciones</label>
+              <svg
+                class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-neutral-400"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                aria-hidden="true"
+              >
+                <circle cx="9" cy="9" r="5.75" />
+                <path d="M13.5 13.5L17 17" stroke-linecap="round" />
+              </svg>
+              <input
+                id="search-input"
+                type="search"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Buscar publicaciones…"
+                class="h-11 w-full border border-neutral-200 bg-white pl-10 pr-10 text-base text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+              />
+              <button
+                id="clear-search"
+                type="button"
+                hidden
+                aria-label="Borrar búsqueda"
+                class="absolute right-0 top-0 flex h-11 w-10 cursor-pointer items-center justify-center text-lg text-neutral-400 hover:text-neutral-900"
+              >
+                ×
+              </button>
+            </div>
+
+            <!-- Selector compacto de categorías (móvil y tableta) -->
+            <div class="relative col-span-1 lg:hidden">
+              <label for="mobile-category-select" class="sr-only">Filtrar por categoría</label>
+              <select
+                id="mobile-category-select"
+                class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+              >
+                <option value="all">Todas las categorías</option>
+                {allCategories.map((category) => (
+                  <option value={category}>
+                    {category} ({categoryCounts.get(category) ?? 0})
+                  </option>
+                ))}
+              </select>
+              <svg
+                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-500"
+                viewBox="0 0 12 12"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <!-- Selector de idioma -->
+            <div class="relative col-span-1 lg:w-48 lg:shrink-0">
+              <label for="language-select" class="sr-only">Filtrar por idioma</label>
+              <select
+                id="language-select"
+                class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+              >
+                <option value="all">Idiomas</option>
+                {languages.map((language) => (
+                  <option value={language}>{language}</option>
+                ))}
+              </select>
+              <svg
+                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-500"
+                viewBox="0 0 12 12"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Contador de publicaciones y resultados -->
+          <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-[13.5px] text-neutral-500">
+            <p id="results-counter" aria-live="polite">
+              {publications.length} publicaciones
+            </p>
+            <button
+              id="reset-filters"
+              type="button"
+              hidden
+              class="min-h-[32px] cursor-pointer text-neutral-700 underline underline-offset-4 decoration-neutral-300 hover:text-neutral-950"
+            >
+              Limpiar filtros
+            </button>
+          </div>
+        </section>
+
+        <!-- Directorio ordenado por artículos nuevos y orden alfabético -->
+        <section aria-label="Directorio de publicaciones">
+          <div class="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+            {publications.map((publication) => (
+              <PublicationCard
+                publication={publication}
+                update={updatesById[publication.id]}
+              />
+            ))}
+          </div>
+
+          <div id="empty-state" hidden class="py-16 text-center">
+            <p class="text-base text-neutral-600">
+              No se encontraron publicaciones con los criterios seleccionados.
+            </p>
+            <button
+              id="empty-reset"
+              type="button"
+              class="mt-4 min-h-[44px] cursor-pointer border border-neutral-300 px-4 py-2 text-[14px] text-neutral-900 hover:border-neutral-900"
+            >
+              Mostrar todas las publicaciones
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="mt-16 pb-12 sm:mt-20 sm:pb-14">
+      <p class="text-[13px] text-neutral-400">
+        Hemeroteca · Catálogo digital de acceso al conocimiento humano · Actualización diaria a las 06:00 (hora del centro de México).
+      </p>
+    </footer>
+  </div>
+
+  <!-- Panel emergente de artículos nuevos del corte diario -->
+  <dialog
+    id="articles-dialog"
+    class="articles-dialog"
+    aria-labelledby="articles-dialog-title"
+  >
+    <div class="flex max-h-[82dvh] flex-col p-5 sm:p-6">
+      <div class="flex items-start justify-between gap-4">
+        <div class="min-w-0">
+          <h2
+            id="articles-dialog-title"
+            class="text-xl font-medium leading-snug text-neutral-950"
+          ></h2>
+          <p id="articles-dialog-subtitle" class="mt-1 text-[13px] text-neutral-500"></p>
+        </div>
+        <button
+          id="articles-dialog-close"
+          type="button"
+          aria-label="Cerrar ventana"
+          class="-mt-1 -mr-1 flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center text-2xl leading-none text-neutral-500 hover:text-neutral-950"
+        >
+          ×
+        </button>
+      </div>
+
+      <ul
+        id="articles-dialog-list"
+        class="mt-5 space-y-3 overflow-y-auto pr-1"
+      ></ul>
+    </div>
+  </dialog>
+
+  <script
+    id="daily-articles-data"
+    type="application/json"
+    set:html={JSON.stringify(dailyArticlesModalMap).replace(/</g, '\\u003c')}
+  />
+
+  <script>
+    import { initDirectory } from '../scripts/directory';
+    initDirectory();
+  </script>
+</Layout>
