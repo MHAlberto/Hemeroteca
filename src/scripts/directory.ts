@@ -78,6 +78,7 @@ export function initDirectory(): void {
   let activeCategory = 'all';
   let activeLanguage = 'all';
   let activeQuery = '';
+  let lastFocusedTrigger: HTMLElement | null = null;
 
   // Graceful fallback if an external favicon fails to load
   const faviconImages = document.querySelectorAll<HTMLImageElement>('[data-favicon-img]');
@@ -97,11 +98,12 @@ export function initDirectory(): void {
     }
   });
 
-  function openArticlesDialog(pubId: string): void {
+  function openArticlesDialog(pubId: string, triggerEl?: HTMLElement): void {
     if (!dialog || !dialogTitle || !dialogSubtitle || !dialogList) return;
     const entry = articlesByPub[pubId];
     if (!entry || entry.articles.length === 0) return;
 
+    lastFocusedTrigger = triggerEl ?? null;
     dialogTitle.textContent = entry.name;
     const count = entry.articles.length;
     dialogSubtitle.textContent =
@@ -110,6 +112,7 @@ export function initDirectory(): void {
         : `${count} artículos nuevos en la última actualización diaria`;
 
     dialogList.innerHTML = '';
+    dialogList.scrollTop = 0;
 
     entry.articles.forEach((article) => {
       const li = document.createElement('li');
@@ -157,6 +160,8 @@ export function initDirectory(): void {
     } else {
       dialog.removeAttribute('open');
     }
+    lastFocusedTrigger?.focus();
+    lastFocusedTrigger = null;
   }
 
   articleTriggers.forEach((trigger) => {
@@ -164,12 +169,17 @@ export function initDirectory(): void {
       event.stopPropagation();
       const pubId = trigger.dataset.articlesTrigger;
       if (pubId) {
-        openArticlesDialog(pubId);
+        openArticlesDialog(pubId, trigger);
       }
     });
   });
 
   dialogCloseBtn?.addEventListener('click', closeArticlesDialog);
+
+  dialog?.addEventListener('cancel', () => {
+    lastFocusedTrigger?.focus();
+    lastFocusedTrigger = null;
+  });
 
   // Close when clicking the backdrop outside the dialog box
   dialog?.addEventListener('click', (event) => {
@@ -194,6 +204,19 @@ export function initDirectory(): void {
       } else {
         button.classList.remove('border-l-2', 'border-neutral-900', 'font-medium', 'text-neutral-950');
         button.classList.add('border-l', 'border-transparent', 'pl-3', 'text-neutral-600');
+      }
+    });
+
+    categoryPills.forEach((pill) => {
+      const cat = pill.dataset.categoryPill || '';
+      const isSelected = activeCategory !== 'all' && cat === activeCategory;
+      pill.setAttribute('aria-pressed', String(isSelected));
+      if (isSelected) {
+        pill.classList.add('border-neutral-900', 'text-neutral-950', 'font-medium');
+        pill.classList.remove('border-neutral-200', 'text-neutral-600');
+      } else {
+        pill.classList.remove('border-neutral-900', 'text-neutral-950', 'font-medium');
+        pill.classList.add('border-neutral-200', 'text-neutral-600');
       }
     });
   }
@@ -266,6 +289,31 @@ export function initDirectory(): void {
   searchInput?.addEventListener('input', () => {
     activeQuery = searchInput.value;
     applyFilters();
+  });
+
+  searchInput?.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && activeQuery.length > 0) {
+      activeQuery = '';
+      searchInput.value = '';
+      applyFilters();
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return;
+    if (dialog?.open) return;
+    const target = event.target as HTMLElement | null;
+    if (
+      target &&
+      (target.tagName === 'INPUT' ||
+        target.tagName === 'TEXTAREA' ||
+        target.tagName === 'SELECT' ||
+        target.isContentEditable)
+    ) {
+      return;
+    }
+    event.preventDefault();
+    searchInput?.focus();
   });
 
   clearSearchBtn?.addEventListener('click', () => {

@@ -53,7 +53,7 @@ const hasNewArticles = newCount > 0;
     <button
       type="button"
       data-articles-trigger={publication.id}
-      class="absolute top-3.5 right-3.5 inline-flex h-6 min-w-[24px] cursor-pointer items-center justify-center rounded-full bg-red-600 px-1.5 text-[12px] font-medium leading-none text-white hover:bg-red-700"
+      class="absolute top-3.5 right-3.5 inline-flex h-6 min-w-[24px] cursor-pointer items-center justify-center rounded-full bg-red-600 px-1.5 text-[12px] font-medium leading-none tabular-nums text-white hover:bg-red-700 after:content-[''] after:absolute after:-inset-2.5"
       aria-label={`Ver ${newCount} ${newCount === 1 ? 'artículo nuevo' : 'artículos nuevos'} de ${publication.name}`}
       title={`${newCount} ${newCount === 1 ? 'artículo nuevo' : 'artículos nuevos'} en el último corte diario`}
     >

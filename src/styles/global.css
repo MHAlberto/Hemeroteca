@@ -40,6 +40,13 @@
   }
 }
 
+/* Hide native browser clear button on search inputs to avoid duplicate × */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 /* Custom clean select chevron without native double-arrow or text wrapping */
 .catalog-select {
   -webkit-appearance: none;
@@ -58,6 +65,11 @@
 
 .catalog-select::picker-icon {
   display: none;
+}
+
+/* Prevent background scroll while the articles dialog is open */
+html:has(dialog.articles-dialog[open]) {
+  overflow: hidden;
 }
 
 /* Minimalist academic dialog for daily new articles */

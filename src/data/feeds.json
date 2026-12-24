@@ -240,8 +240,9 @@
     "feed_url": "https://www.noemamag.com/?feed=noemarss"
   },
   "nrich": {
-    "method": "rss",
-    "feed_url": "https://nrich.maths.org/rss.xml"
+    "method": "none",
+    "feed_url": null,
+    "reason": "Sin feed RSS/Atom ni sitemap XML activo en nrich.maths.org"
   },
   "nueva-sociedad": {
     "method": "sitemap",
