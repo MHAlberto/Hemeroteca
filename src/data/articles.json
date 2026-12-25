@@ -1,8 +1,421 @@
 {
-  "updated_at": "2026-12-24T10:46:18-06:00",
+  "updated_at": "2026-12-25T12:03:06-06:00",
   "retention_days": 90,
-  "count": 1306,
+  "count": 1373,
   "articles": [
+    {
+      "id": "b735eb61a47014ec",
+      "publication_id": "nautilus",
+      "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "published_at": "2026-12-25T11:00:00-06:00"
+    },
+    {
+      "id": "1a00939f4b985295",
+      "publication_id": "fronterad",
+      "title": "Conciertos navideños en Toledo",
+      "url": "https://www.fronterad.com/conciertos-navidenos-en-toledo",
+      "published_at": "2026-12-25T10:52:19-06:00"
+    },
+    {
+      "id": "89615c899d525bcd",
+      "publication_id": "nautilus",
+      "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
+      "url": "https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922",
+      "published_at": "2026-12-25T09:00:00-06:00"
+    },
+    {
+      "id": "3d1353e918bdfe38",
+      "publication_id": "mongabay",
+      "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+      "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align",
+      "published_at": "2026-12-25T08:50:45-06:00"
+    },
+    {
+      "id": "181a341e6d9b55cb",
+      "publication_id": "mongabay",
+      "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight",
+      "published_at": "2026-12-25T08:43:02-06:00"
+    },
+    {
+      "id": "eaf5297e49906835",
+      "publication_id": "longreads",
+      "title": "Each Word a Beam on a Bridge",
+      "url": "https://longreads.com/2026/12/25/frailty-guernica",
+      "published_at": "2026-12-25T08:00:00-06:00"
+    },
+    {
+      "id": "7ea6b23e39008e4f",
+      "publication_id": "the-diplomat",
+      "title": "Kazakhstan’s Critical Raw Materials: Kazakh-owned, Chinese-built, but Where is the EU?",
+      "url": "https://thediplomat.com/2026/12/kazakhstans-critical-raw-materials-kazakh-owned-chinese-built-but-where-is-the-eu",
+      "published_at": "2026-12-25T07:04:00-06:00"
+    },
+    {
+      "id": "d4e2f0aab61a81f9",
+      "publication_id": "nautilus",
+      "title": "Watch the Drift of the Sun’s Arc Over a Full Year",
+      "url": "https://nautil.us/watch-the-drift-of-the-suns-arc-over-a-full-year-1287917",
+      "published_at": "2026-12-25T07:00:00-06:00"
+    },
+    {
+      "id": "a462d504df15fbf0",
+      "publication_id": "longreads",
+      "title": "What a 25-Pound Box of Unwanted Stuff Taught Me About Gift Giving",
+      "url": "https://longreads.com/2026/12/25/fundelivered-gifts-consumerism",
+      "published_at": "2026-12-25T06:00:00-06:00"
+    },
+    {
+      "id": "14fbe6f3c2e79e8b",
+      "publication_id": "astrobites",
+      "title": "Five Years at L2: Looking Back at the Journey of JWST",
+      "url": "https://astrobites.org/2026/12/25/five-years-at-l2-looking-back-at-the-journey-of-jwst",
+      "published_at": "2026-12-25T06:00:00-06:00"
+    },
+    {
+      "id": "2a62b96ae41949b6",
+      "publication_id": "mongabay",
+      "title": "In 2026, tigers grab headlines among big cats in Nepal",
+      "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal",
+      "published_at": "2026-12-25T05:25:47-06:00"
+    },
+    {
+      "id": "3d640cefc65443fc",
+      "publication_id": "cuaderno-de-cultura-cientifica",
+      "title": "La lluvias intensas aumentan el riesgo ecológico de los fármacos",
+      "url": "https://culturacientifica.com/2026/12/25/lluvias-intensas-aumentan-el-riesgo-ecologico-de-farmacos",
+      "published_at": "2026-12-25T05:00:07-06:00"
+    },
+    {
+      "id": "8c98a4054f2def74",
+      "publication_id": "hyperallergic",
+      "title": "Unto Us, an Artist Is Born",
+      "url": "https://hyperallergic.com/unto-us-an-artist-is-born",
+      "published_at": "2026-12-25T05:00:00-06:00"
+    },
+    {
+      "id": "68c4aa3cb2780ca3",
+      "publication_id": "mit-technology-review",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+      "published_at": "2026-12-25T04:00:00-06:00"
+    },
+    {
+      "id": "44cf62bca2eb5f31",
+      "publication_id": "archdaily",
+      "title": "Farmhouse Transformation / Wenink Holtkamp Architecten",
+      "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
+      "published_at": "2026-12-25T04:00:00-06:00"
+    },
+    {
+      "id": "74e7108f2c158a93",
+      "publication_id": "mongabay",
+      "title": "Congo’s endangered gorillas get a ray of hope",
+      "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope",
+      "published_at": "2026-12-25T03:22:07-06:00"
+    },
+    {
+      "id": "4b4b2a0faaa59e54",
+      "publication_id": "open-culture",
+      "title": "The Weird Christmas Cards of Victorian England: A Mouse Riding a Lobster, a Frog Fleeing a Crime Scene & More",
+      "url": "https://www.openculture.com/2026/12/the-weird-christmas-cards-of-victorian-england.html",
+      "published_at": "2026-12-25T03:00:10-06:00"
+    },
+    {
+      "id": "415f6478b8cee4a8",
+      "publication_id": "earthsky",
+      "title": "Why does an evergreen tree have a pyramid shape?",
+      "url": "https://earthsky.org/earth/evergreen-tree-shape",
+      "published_at": "2026-12-25T03:00:00-06:00"
+    },
+    {
+      "id": "81da52ee050d4032",
+      "publication_id": "war-on-the-rocks",
+      "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
+      "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6",
+      "published_at": "2026-12-25T02:30:44-06:00"
+    },
+    {
+      "id": "183c576229d771cd",
+      "publication_id": "archdaily",
+      "title": "Tegucigalpa’s Modernist Revolution: Metroplan and the Shift in the Urban Identity of 1970s Honduras",
+      "url": "https://www.archdaily.com/1026205/tegucigalpas-modernist-revolution-metroplan-and-the-shift-in-the-urban-identity-of-1970s-honduras",
+      "published_at": "2026-12-25T01:30:00-06:00"
+    },
+    {
+      "id": "3f6a66a9817df1ab",
+      "publication_id": "mongabay",
+      "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
+      "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent",
+      "published_at": "2026-12-25T01:04:29-06:00"
+    },
+    {
+      "id": "03c10bb728a4caa3",
+      "publication_id": "mongabay",
+      "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+      "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation",
+      "published_at": "2026-12-25T01:00:39-06:00"
+    },
+    {
+      "id": "f7a4645a91d9cf8d",
+      "publication_id": "jot-down",
+      "title": "A la sombra del sol",
+      "url": "https://www.jotdown.es/2026/12/a-la-sombra-del-sol-eclipses-universo",
+      "published_at": "2026-12-25T01:00:36-06:00"
+    },
+    {
+      "id": "00770fbb1e629374",
+      "publication_id": "fronterad",
+      "title": "El tejado de vidrio (Andrés Trapiello) y la importancia que los científicos otorgan a la literatura",
+      "url": "https://www.fronterad.com/el-tejado-de-vidrio-andres-trapiello-y-la-importancia-que-los-cientificos-otorgan-a-la-literatura",
+      "published_at": "2026-12-25T01:00:23-06:00"
+    },
+    {
+      "id": "4525cc1a5a14dc57",
+      "publication_id": "archdaily",
+      "title": "Vidhyashram Global School / Shanmugam Associates",
+      "url": "https://www.archdaily.com/1190633/vidhyashram-global-school-shanmugam-associates",
+      "published_at": "2026-12-25T01:00:00-06:00"
+    },
+    {
+      "id": "63995ee9ae0f5641",
+      "publication_id": "agencia-sinc",
+      "title": "Volver a casa por Navidad puede cambiar nuestra forma de comer",
+      "url": "https://www.agenciasinc.es/Noticias/volver-a-casa-por-navidad-puede-cambiar-nuestra-forma-de-comer",
+      "published_at": "2026-12-25T01:00:00-06:00"
+    },
+    {
+      "id": "5f05bc92a48c55b2",
+      "publication_id": "la-vie-des-idees",
+      "title": "Félix Vallotton : d'encre vive et d'idées",
+      "url": "https://laviedesidees.fr/Felix-Vallotton-d-encre-vive-et-d-idees",
+      "published_at": "2026-12-25T00:30:00-06:00"
+    },
+    {
+      "id": "c7e8ecd647c12d0a",
+      "publication_id": "archdaily",
+      "title": "\"Artisans of the Reiwa Era\" Documentary Showcases Traditional Japanese Wood Construction and Craftsmanship",
+      "url": "https://www.archdaily.com/1032340/artisans-of-the-reiwa-era-documentary-showcases-traditional-japanese-wood-construction-and-craftsmanship",
+      "published_at": "2026-12-25T00:30:00-06:00"
+    },
+    {
+      "id": "605cbe88120fe431",
+      "publication_id": "jot-down",
+      "title": "Los caminos del Señor",
+      "url": "https://www.jotdown.es/2026/12/los-caminos-del-senor",
+      "published_at": "2026-12-25T00:00:42-06:00"
+    },
+    {
+      "id": "b95666f3e1be416e",
+      "publication_id": "archdaily",
+      "title": "Snam Headquarters / Piuarch",
+      "url": "https://www.archdaily.com/1190700/snam-headquarters-piuarch",
+      "published_at": "2026-12-25T00:00:00-06:00"
+    },
+    {
+      "id": "729d5463d1f5c630",
+      "publication_id": "archdaily",
+      "title": "Shamballa Research Site Explores Self-Sufficient Living and Large Scale 3D Printing in Italy",
+      "url": "https://www.archdaily.com/1042422/shamballa-opens-in-italy-as-a-3d-printed-research-site-exploring-self-sufficient-sustainable-living",
+      "published_at": "2026-12-24T23:30:00-06:00"
+    },
+    {
+      "id": "5478b5c8a85236ea",
+      "publication_id": "mongabay",
+      "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
+      "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change",
+      "published_at": "2026-12-24T22:37:44-06:00"
+    },
+    {
+      "id": "4179b26c74e0edf9",
+      "publication_id": "mongabay",
+      "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+      "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests",
+      "published_at": "2026-12-24T22:26:48-06:00"
+    },
+    {
+      "id": "1d09c0aedff87334",
+      "publication_id": "stanford-encyclopedia-of-philosophy",
+      "title": "Love",
+      "url": "https://plato.stanford.edu/entries/love",
+      "published_at": "2026-12-24T22:10:19-06:00"
+    },
+    {
+      "id": "f17cd1095ca3a85e",
+      "publication_id": "archdaily",
+      "title": "Shaping Collectivity: A Note on the European Courtyard Block",
+      "url": "https://www.archdaily.com/1190312/shaping-collectivity-a-note-on-the-european-courtyard-block",
+      "published_at": "2026-12-24T22:00:00-06:00"
+    },
+    {
+      "id": "3c806758ad3a2844",
+      "publication_id": "fronterad",
+      "title": "Creación Audiovisual En Corto (2) Homenaje a Clint Eastwood",
+      "url": "https://www.fronterad.com/creacion-audiovisual-en-corto-2-homenaje-a-clint-eastwood",
+      "published_at": "2026-12-24T21:02:51-06:00"
+    },
+    {
+      "id": "8d8af52885aa6be9",
+      "publication_id": "archdaily",
+      "title": "Omahdesa House / Hikmatyar Aziz Architects",
+      "url": "https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects",
+      "published_at": "2026-12-24T21:00:00-06:00"
+    },
+    {
+      "id": "a2fe2a36b16b3610",
+      "publication_id": "archdaily",
+      "title": "Phu Quoc House / NH Village Architects",
+      "url": "https://www.archdaily.com/1023226/phu-quoc-house-nh-village-architects",
+      "published_at": "2026-12-24T20:00:00-06:00"
+    },
+    {
+      "id": "94e9d5745db763ea",
+      "publication_id": "fronterad",
+      "title": "Arte64 ¡Ataque de mate demoledor!",
+      "url": "https://www.fronterad.com/arte64-ataque-de-mate-demoledor",
+      "published_at": "2026-12-24T18:07:52-06:00"
+    },
+    {
+      "id": "0dcf9f2e343d91c1",
+      "publication_id": "archdaily",
+      "title": "Black Bridge Cabins / Wiki World",
+      "url": "https://www.archdaily.com/1190755/black-bridge-cabins-wiki-world",
+      "published_at": "2026-12-24T18:00:00-06:00"
+    },
+    {
+      "id": "9cb683c4aab62750",
+      "publication_id": "mongabay",
+      "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+      "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka",
+      "published_at": "2026-12-24T16:55:12-06:00"
+    },
+    {
+      "id": "a433b32b6f6edf1f",
+      "publication_id": "mongabay",
+      "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+      "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains",
+      "published_at": "2026-12-24T15:12:24-06:00"
+    },
+    {
+      "id": "ebe8610e14868ace",
+      "publication_id": "atlas-obscura",
+      "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
+      "url": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
+      "published_at": "2026-12-24T15:00:00-06:00"
+    },
+    {
+      "id": "05e71564539853e2",
+      "publication_id": "hyperallergic",
+      "title": "10 Artists Who Were Christmas Miracles",
+      "url": "https://hyperallergic.com/10-artists-who-were-christmas-miracles",
+      "published_at": "2026-12-24T14:24:33-06:00"
+    },
+    {
+      "id": "c82d47b94d4c5513",
+      "publication_id": "fronterad",
+      "title": "La música entra por la puerta grande en la Compañía Nacional de Teatro Clásico",
+      "url": "https://www.fronterad.com/la-musica-entra-por-la-puerta-grande-en-la-compania-nacional-de-teatro-clasico",
+      "published_at": "2026-12-24T14:02:44-06:00"
+    },
+    {
+      "id": "f466df328e8a1945",
+      "publication_id": "nautilus",
+      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+      "published_at": "2026-12-24T14:00:00-06:00"
+    },
+    {
+      "id": "874d9d963012f899",
+      "publication_id": "nautilus",
+      "title": "How Leg Feathers in Birds Have Come and Gone Since the Jurassic",
+      "url": "https://nautil.us/how-leg-feathers-in-birds-have-come-and-gone-since-the-jurassic-1287906",
+      "published_at": "2026-12-24T13:00:00-06:00"
+    },
+    {
+      "id": "3b27cbcf9a9f8980",
+      "publication_id": "atlas-obscura",
+      "title": "The Cordero Coat of Arms in Madrid, Spain",
+      "url": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
+      "published_at": "2026-12-24T13:00:00-06:00"
+    },
+    {
+      "id": "08aec3fa411ce82f",
+      "publication_id": "archdaily",
+      "title": "Aflora Tulum - Bamboo Reception / Arquitectura Mixta",
+      "url": "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta",
+      "published_at": "2026-12-24T13:00:00-06:00"
+    },
+    {
+      "id": "6757ea396c0e3e9f",
+      "publication_id": "hyperallergic",
+      "title": "Former Miami Jail to Become Museum for African Diasporic Art",
+      "url": "https://hyperallergic.com/former-miami-jail-to-become-museum-for-african-diasporic-art",
+      "published_at": "2026-12-24T12:38:22-06:00"
+    },
+    {
+      "id": "63d90873b7f0ace0",
+      "publication_id": "longreads",
+      "title": "Bad Santa",
+      "url": "https://longreads.com/2026/12/24/santa-claus-stockbroker-kidnapping-pittsburgh",
+      "published_at": "2026-12-24T12:19:36-06:00"
+    },
+    {
+      "id": "c53065b178275962",
+      "publication_id": "hyperallergic",
+      "title": "In Wisconsin, Art Turns the Wheels of the \"Healing Machine\"",
+      "url": "https://hyperallergic.com/in-wisconsin-art-turns-the-wheels-of-the-healing-machine",
+      "published_at": "2026-12-24T12:14:49-06:00"
+    },
+    {
+      "id": "04de68cd75a174f8",
+      "publication_id": "hyperallergic",
+      "title": "Salman Toor’s Contemporary Old Masters",
+      "url": "https://hyperallergic.com/salman-toors-contemporary-old-masters",
+      "published_at": "2026-12-24T12:07:57-06:00"
+    },
+    {
+      "id": "5838f5e8d6b0dc59",
+      "publication_id": "mongabay",
+      "title": "From shark meat to turtle eggs, stories that helped make a difference",
+      "url": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference",
+      "published_at": "2026-12-24T12:03:33-06:00"
+    },
+    {
+      "id": "1857b09271089a28",
+      "publication_id": "hyperallergic",
+      "title": "Six Latin American Art Scholars Win ISLAA Publication Grants",
+      "url": "https://hyperallergic.com/six-latin-american-art-scholars-win-islaa-publication-grants",
+      "published_at": "2026-12-24T11:56:38-06:00"
+    },
+    {
+      "id": "26d0688cf49ec257",
+      "publication_id": "nautilus",
+      "title": "These Are the Best Nature Photos of 2026",
+      "url": "https://nautil.us/these-are-the-best-nature-photos-of-2026-1287892",
+      "published_at": "2026-12-24T11:00:00-06:00"
+    },
+    {
+      "id": "516e79e0434b2788",
+      "publication_id": "atlas-obscura",
+      "title": "Revolution in Tbilisi, Georgia",
+      "url": "https://www.atlasobscura.com/places/revolution-tbilisi",
+      "published_at": "2026-12-24T11:00:00-06:00"
+    },
+    {
+      "id": "daf34f53efc43c1b",
+      "publication_id": "archdaily",
+      "title": "Amadora Public Library / Saraiva + Associados",
+      "url": "https://www.archdaily.com/1190674/amadora-public-library-saraiva-plus-associados",
+      "published_at": "2026-12-24T11:00:00-06:00"
+    },
+    {
+      "id": "f1f3f104295582dc",
+      "publication_id": "project-syndicate",
+      "title": "The Defiant Hope at the Heart of Christmas",
+      "url": "https://www.project-syndicate.org/commentary/meaning-of-christmas-in-a-world-devoid-of-hope-by-botrus-mansour-2026-12",
+      "published_at": "2026-12-24T10:33:14-06:00"
+    },
     {
       "id": "aa6954a6e44b9eda",
       "publication_id": "longreads",
@@ -16,6 +429,13 @@
       "title": "Panic reality show",
       "url": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show",
       "published_at": "2026-12-24T09:58:39-06:00"
+    },
+    {
+      "id": "48f86750cb0d9a06",
+      "publication_id": "project-syndicate",
+      "title": "Trump’s Authoritarian Iconography",
+      "url": "https://www.project-syndicate.org/commentary/trump-uses-authoritarian-visual-language-to-manipulate-perceptions-by-vanessa-badre-2026-12",
+      "published_at": "2026-12-24T09:52:03-06:00"
     },
     {
       "id": "69fa3fa9bc737f70",
@@ -43,6 +463,13 @@
       "publication_id": "atlas-obscura",
       "title": "Monument to Human Rights in Paris, France",
       "url": "https://www.atlasobscura.com/places/monument-to-human-rights",
+      "published_at": "2026-12-24T09:00:00-06:00"
+    },
+    {
+      "id": "eaff4fe6ab682ea6",
+      "publication_id": "archdaily",
+      "title": "IBSP II House / Ignacio Rojas Hirigoyen Arquitectos + Leonardo Guzmán Valencia",
+      "url": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
       "published_at": "2026-12-24T09:00:00-06:00"
     },
     {
@@ -142,6 +569,27 @@
       "title": "Chemistry in Pictures: O Christmascene, O Christmascene",
       "url": "https://cen.acs.org/analytical-chemistry/microscopy/chemistry-pictures-o-christmascene/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
       "published_at": "2026-12-24T07:00:04-06:00"
+    },
+    {
+      "id": "a6c09b7abd936df4",
+      "publication_id": "archdaily",
+      "title": "Earth House / Gávea Arquitetos",
+      "url": "https://www.archdaily.com/1190330/earth-house-gavea-arquitetos",
+      "published_at": "2026-12-24T07:00:00-06:00"
+    },
+    {
+      "id": "9b7b4b589b4e113d",
+      "publication_id": "the-diplomat",
+      "title": "Where Will the Seized Billions from the Mekong Scam Compounds Go?",
+      "url": "https://thediplomat.com/2026/12/where-will-the-seized-billions-from-the-mekong-scam-compounds-go",
+      "published_at": "2026-12-24T06:40:00-06:00"
+    },
+    {
+      "id": "ea8ab067c9d21e53",
+      "publication_id": "the-diplomat",
+      "title": "Central Asian Diplomatic Style in 2026: As Many Vectors as Necessary",
+      "url": "https://thediplomat.com/2026/12/central-asian-diplomatic-style-in-2026-as-many-vectors-as-necessary",
+      "published_at": "2026-12-24T06:22:00-06:00"
     },
     {
       "id": "219fda309ecb5aef",
@@ -368,11 +816,25 @@
       "published_at": "2026-12-24T00:30:00-06:00"
     },
     {
+      "id": "88102cd14e5a81bd",
+      "publication_id": "the-diplomat",
+      "title": "$2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny",
+      "url": "https://thediplomat.com/2026/12/2-5-billion-data-center-proposal-in-nepals-mountains-invites-scrutiny",
+      "published_at": "2026-12-24T00:16:00-06:00"
+    },
+    {
       "id": "01019976f9d5e3ee",
       "publication_id": "archdaily",
       "title": "Delft Student Rowing Association Laga | Circular clubhouse / de Architekten Cie",
       "url": "https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-cie",
       "published_at": "2026-12-24T00:00:00-06:00"
+    },
+    {
+      "id": "c3eb0ee0e93b503a",
+      "publication_id": "the-diplomat",
+      "title": "India in 2026: Despite Sparks of Popular Discontent, Modi’s BJP Expanded Power",
+      "url": "https://thediplomat.com/2026/12/india-in-2026-despite-sparks-of-popular-discontent-modis-bjp-expanded-power",
+      "published_at": "2026-12-23T23:48:00-06:00"
     },
     {
       "id": "70504d6c5ef94daf",
@@ -387,6 +849,13 @@
       "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
       "url": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find",
       "published_at": "2026-12-23T23:44:08-06:00"
+    },
+    {
+      "id": "8d5ba65696595394",
+      "publication_id": "the-diplomat",
+      "title": "How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s?",
+      "url": "https://thediplomat.com/2026/12/how-closely-will-president-dissanayake-tie-sri-lankas-economy-to-indias",
+      "published_at": "2026-12-23T23:32:00-06:00"
     },
     {
       "id": "7a113334ecc20bfd",
