@@ -1,13 +1,139 @@
 {
-  "updated_at": "2026-12-25T12:03:06-06:00",
+  "updated_at": "2026-12-26T11:06:19-06:00",
   "retention_days": 90,
-  "count": 1373,
+  "count": 1395,
   "articles": [
+    {
+      "id": "bfc891a102a943b7",
+      "publication_id": "jacobin-america-latina",
+      "title": "El Segundo Congreso de los Sóviets y la construcción de un mito",
+      "url": "https://jacobinlat.com/2026/12/el-segundo-congreso-de-los-soviets-y-la-construccion-de-un-mito",
+      "published_at": "2026-12-26T10:46:25-06:00"
+    },
+    {
+      "id": "8bc643b15f833e71",
+      "publication_id": "nautilus",
+      "title": "750-Year-Old Key Lime Found in Ancient Cave",
+      "url": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874",
+      "published_at": "2026-12-26T07:00:00-06:00"
+    },
+    {
+      "id": "e2ae3bdeece4b430",
+      "publication_id": "ctxt",
+      "title": "Víctor Sombra, el escritor de quimeras",
+      "url": "https://ctxt.es/es/20261201/Culturas/56095/victor-sombra-escritor-de-quimeras-crowdkilling-el-ministerio-ruben-a-arribas.htm",
+      "published_at": "2026-12-26T05:02:11-06:00"
+    },
+    {
+      "id": "5e426781733ee5bb",
+      "publication_id": "ctxt",
+      "title": "Necesidad de la vida poética",
+      "url": "https://ctxt.es/es/20261201/Culturas/56044/vida-poetica-karl-marx-comuna-de-paris-jacques-ranciere-casa-de-citas.htm",
+      "published_at": "2026-12-26T05:02:11-06:00"
+    },
+    {
+      "id": "ef3ccb743a2785fb",
+      "publication_id": "cuaderno-de-cultura-cientifica",
+      "title": "El silencioso final del Universo",
+      "url": "https://culturacientifica.com/2026/12/26/el-silencioso-final-del-universo",
+      "published_at": "2026-12-26T05:00:27-06:00"
+    },
+    {
+      "id": "d52d703d3d9cd9b9",
+      "publication_id": "hyperallergic",
+      "title": "The Balm of Inspiration",
+      "url": "https://hyperallergic.com/the-balm-of-inspiration",
+      "published_at": "2026-12-26T05:00:00-06:00"
+    },
+    {
+      "id": "14885adee678ba82",
+      "publication_id": "ctxt",
+      "title": "Antes de que las vaporicen",
+      "url": "https://ctxt.es/es/20261201/Firmas/56094/iramis-rosique-cardenas-cuba-estados-unidos-invasion-buque-de-guerra.htm",
+      "published_at": "2026-12-26T04:10:21-06:00"
+    },
+    {
+      "id": "4089da11c69262f1",
+      "publication_id": "archdaily",
+      "title": "The Green House: Lille Løren Park, Oslo / HRTB arkitekter",
+      "url": "https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter",
+      "published_at": "2026-12-26T04:00:00-06:00"
+    },
+    {
+      "id": "351084dc0b95aae0",
+      "publication_id": "ctxt",
+      "title": "Buenos deseos",
+      "url": "https://ctxt.es/es/20261201/Multimedia/56093/jrmora-buenos-deseos-discurso-de-nochebuena.htm",
+      "published_at": "2026-12-26T03:04:24-06:00"
+    },
+    {
+      "id": "0672365ccf8974f4",
+      "publication_id": "fronterad",
+      "title": "Surrealismo / Diccionario de bolsillo para entender al artista moderno",
+      "url": "https://www.fronterad.com/surrealismo-diccionario-de-bolsillo-para-entender-al-artista-moderno",
+      "published_at": "2026-12-26T02:52:28-06:00"
+    },
+    {
+      "id": "bbfb9b6596015cc4",
+      "publication_id": "archdaily",
+      "title": "Reuse, Systems, and Everyday Needs: What Architecture Awards Reward Today",
+      "url": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today",
+      "published_at": "2026-12-26T01:30:00-06:00"
+    },
+    {
+      "id": "40ae22bb0d976003",
+      "publication_id": "jot-down",
+      "title": "Canciones con historia: «Hunting the Wren», de Lankum",
+      "url": "https://www.jotdown.es/2026/12/hunting-the-wren-lankum",
+      "published_at": "2026-12-26T00:00:47-06:00"
+    },
+    {
+      "id": "694d13136d4c9bf2",
+      "publication_id": "archdaily",
+      "title": "Cabin Karlsoy / Resell+Nicca",
+      "url": "https://www.archdaily.com/1190293/cabin-karlsoy-resell-plus-nicca",
+      "published_at": "2026-12-26T00:00:00-06:00"
+    },
+    {
+      "id": "4fd809da73fe4945",
+      "publication_id": "the-diplomat",
+      "title": "What Did Thailand’s War on Cambodian Scams Achieve?",
+      "url": "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve",
+      "published_at": "2026-12-25T19:11:00-06:00"
+    },
+    {
+      "id": "8dfcdb7a0bcf71a5",
+      "publication_id": "archdaily",
+      "title": "ZuF Building / ALVMTR + Beltrán Miceli Arquitectos",
+      "url": "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos",
+      "published_at": "2026-12-25T13:00:00-06:00"
+    },
+    {
+      "id": "a4bc89a927e39708",
+      "publication_id": "fronterad",
+      "title": "Creación Audiovisual En Corto (3) 2095: A Dystopian AI Sci-Fi Short Movie",
+      "url": "https://www.fronterad.com/creacion-audiovisual-en-corto-3-2095-a-dystopian-ai-sci-fi-short-movie",
+      "published_at": "2026-12-25T12:43:45-06:00"
+    },
+    {
+      "id": "437246fb9522e777",
+      "publication_id": "fronterad",
+      "title": "El rechazo de la Biblia",
+      "url": "https://www.fronterad.com/el-rechazo-de-la-biblia",
+      "published_at": "2026-12-25T12:00:17-06:00"
+    },
     {
       "id": "b735eb61a47014ec",
       "publication_id": "nautilus",
       "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
       "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "published_at": "2026-12-25T11:00:00-06:00"
+    },
+    {
+      "id": "c0e4e1e7e341fba8",
+      "publication_id": "archdaily",
+      "title": "Tupin House / BLOCO Arquitetos",
+      "url": "https://www.archdaily.com/1068530/tupin-house-bloco-arquitetos",
       "published_at": "2026-12-25T11:00:00-06:00"
     },
     {
@@ -22,6 +148,13 @@
       "publication_id": "nautilus",
       "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
       "url": "https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922",
+      "published_at": "2026-12-25T09:00:00-06:00"
+    },
+    {
+      "id": "81a253b634720672",
+      "publication_id": "archdaily",
+      "title": "129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes",
+      "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
       "published_at": "2026-12-25T09:00:00-06:00"
     },
     {
@@ -60,6 +193,13 @@
       "published_at": "2026-12-25T07:00:00-06:00"
     },
     {
+      "id": "08295cc1b13df150",
+      "publication_id": "archdaily",
+      "title": "House in Galamares / atelier RUA",
+      "url": "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua",
+      "published_at": "2026-12-25T07:00:00-06:00"
+    },
+    {
       "id": "a462d504df15fbf0",
       "publication_id": "longreads",
       "title": "What a 25-Pound Box of Unwanted Stuff Taught Me About Gift Giving",
@@ -71,6 +211,13 @@
       "publication_id": "astrobites",
       "title": "Five Years at L2: Looking Back at the Journey of JWST",
       "url": "https://astrobites.org/2026/12/25/five-years-at-l2-looking-back-at-the-journey-of-jwst",
+      "published_at": "2026-12-25T06:00:00-06:00"
+    },
+    {
+      "id": "ebae5b8b54b51cd2",
+      "publication_id": "archdaily",
+      "title": "Forest Edge House / Marc Thorpe Design",
+      "url": "https://www.archdaily.com/1036677/forest-edge-house-mtd",
       "published_at": "2026-12-25T06:00:00-06:00"
     },
     {
@@ -324,6 +471,13 @@
       "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
       "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
       "published_at": "2026-12-24T14:00:00-06:00"
+    },
+    {
+      "id": "26dd228fbd13fecd",
+      "publication_id": "ieee-spectrum",
+      "title": "IEEE Commemorates 150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "published_at": "2026-12-24T13:00:03-06:00"
     },
     {
       "id": "874d9d963012f899",

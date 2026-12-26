@@ -1,24 +1,24 @@
 {
   "summary": {
-    "updated_at": "2026-12-25T12:03:06-06:00",
-    "window_start": "2026-12-24T06:00:00-06:00",
-    "window_end": "2026-12-25T06:00:00-06:00",
+    "updated_at": "2026-12-26T11:06:19-06:00",
+    "window_start": "2026-12-25T06:00:00-06:00",
+    "window_end": "2026-12-26T06:00:00-06:00",
     "timezone": "America/Mexico_City",
     "sources_total": 100,
     "sources_monitored": 91,
     "sources_succeeded": 91,
-    "sources_with_new": 26,
-    "sources_no_new": 65,
+    "sources_with_new": 12,
+    "sources_no_new": 79,
     "sources_error": 0,
     "sources_unsupported": 9,
-    "total_new_articles": 77
+    "total_new_articles": 30
   },
   "publications": {
     "1000-word-philosophy": {
       "id": "1000-word-philosophy",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -27,24 +27,17 @@
       "id": "aeon",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "agencia-sinc": {
       "id": "agencia-sinc",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "63995ee9ae0f5641",
-          "title": "Volver a casa por Navidad puede cambiar nuestra forma de comer",
-          "url": "https://www.agenciasinc.es/Noticias/volver-a-casa-por-navidad-puede-cambiar-nuestra-forma-de-comer",
-          "published_at": "2026-12-25T01:00:00-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
     },
@@ -52,7 +45,7 @@
       "id": "agenda-estado-de-derecho",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -61,101 +54,65 @@
       "id": "allegra-lab",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "archdaily": {
       "id": "archdaily",
-      "new_count": 14,
+      "new_count": 8,
       "new_articles": [
         {
-          "id": "44cf62bca2eb5f31",
-          "title": "Farmhouse Transformation / Wenink Holtkamp Architecten",
-          "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
-          "published_at": "2026-12-25T04:00:00-06:00"
+          "id": "4089da11c69262f1",
+          "title": "The Green House: Lille Løren Park, Oslo / HRTB arkitekter",
+          "url": "https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter",
+          "published_at": "2026-12-26T04:00:00-06:00"
         },
         {
-          "id": "183c576229d771cd",
-          "title": "Tegucigalpa’s Modernist Revolution: Metroplan and the Shift in the Urban Identity of 1970s Honduras",
-          "url": "https://www.archdaily.com/1026205/tegucigalpas-modernist-revolution-metroplan-and-the-shift-in-the-urban-identity-of-1970s-honduras",
-          "published_at": "2026-12-25T01:30:00-06:00"
+          "id": "bbfb9b6596015cc4",
+          "title": "Reuse, Systems, and Everyday Needs: What Architecture Awards Reward Today",
+          "url": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today",
+          "published_at": "2026-12-26T01:30:00-06:00"
         },
         {
-          "id": "4525cc1a5a14dc57",
-          "title": "Vidhyashram Global School / Shanmugam Associates",
-          "url": "https://www.archdaily.com/1190633/vidhyashram-global-school-shanmugam-associates",
-          "published_at": "2026-12-25T01:00:00-06:00"
+          "id": "694d13136d4c9bf2",
+          "title": "Cabin Karlsoy / Resell+Nicca",
+          "url": "https://www.archdaily.com/1190293/cabin-karlsoy-resell-plus-nicca",
+          "published_at": "2026-12-26T00:00:00-06:00"
         },
         {
-          "id": "c7e8ecd647c12d0a",
-          "title": "\"Artisans of the Reiwa Era\" Documentary Showcases Traditional Japanese Wood Construction and Craftsmanship",
-          "url": "https://www.archdaily.com/1032340/artisans-of-the-reiwa-era-documentary-showcases-traditional-japanese-wood-construction-and-craftsmanship",
-          "published_at": "2026-12-25T00:30:00-06:00"
+          "id": "8dfcdb7a0bcf71a5",
+          "title": "ZuF Building / ALVMTR + Beltrán Miceli Arquitectos",
+          "url": "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos",
+          "published_at": "2026-12-25T13:00:00-06:00"
         },
         {
-          "id": "b95666f3e1be416e",
-          "title": "Snam Headquarters / Piuarch",
-          "url": "https://www.archdaily.com/1190700/snam-headquarters-piuarch",
-          "published_at": "2026-12-25T00:00:00-06:00"
+          "id": "c0e4e1e7e341fba8",
+          "title": "Tupin House / BLOCO Arquitetos",
+          "url": "https://www.archdaily.com/1068530/tupin-house-bloco-arquitetos",
+          "published_at": "2026-12-25T11:00:00-06:00"
         },
         {
-          "id": "729d5463d1f5c630",
-          "title": "Shamballa Research Site Explores Self-Sufficient Living and Large Scale 3D Printing in Italy",
-          "url": "https://www.archdaily.com/1042422/shamballa-opens-in-italy-as-a-3d-printed-research-site-exploring-self-sufficient-sustainable-living",
-          "published_at": "2026-12-24T23:30:00-06:00"
+          "id": "81a253b634720672",
+          "title": "129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes",
+          "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
+          "published_at": "2026-12-25T09:00:00-06:00"
         },
         {
-          "id": "f17cd1095ca3a85e",
-          "title": "Shaping Collectivity: A Note on the European Courtyard Block",
-          "url": "https://www.archdaily.com/1190312/shaping-collectivity-a-note-on-the-european-courtyard-block",
-          "published_at": "2026-12-24T22:00:00-06:00"
+          "id": "08295cc1b13df150",
+          "title": "House in Galamares / atelier RUA",
+          "url": "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua",
+          "published_at": "2026-12-25T07:00:00-06:00"
         },
         {
-          "id": "8d8af52885aa6be9",
-          "title": "Omahdesa House / Hikmatyar Aziz Architects",
-          "url": "https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects",
-          "published_at": "2026-12-24T21:00:00-06:00"
-        },
-        {
-          "id": "a2fe2a36b16b3610",
-          "title": "Phu Quoc House / NH Village Architects",
-          "url": "https://www.archdaily.com/1023226/phu-quoc-house-nh-village-architects",
-          "published_at": "2026-12-24T20:00:00-06:00"
-        },
-        {
-          "id": "0dcf9f2e343d91c1",
-          "title": "Black Bridge Cabins / Wiki World",
-          "url": "https://www.archdaily.com/1190755/black-bridge-cabins-wiki-world",
-          "published_at": "2026-12-24T18:00:00-06:00"
-        },
-        {
-          "id": "08aec3fa411ce82f",
-          "title": "Aflora Tulum - Bamboo Reception / Arquitectura Mixta",
-          "url": "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta",
-          "published_at": "2026-12-24T13:00:00-06:00"
-        },
-        {
-          "id": "daf34f53efc43c1b",
-          "title": "Amadora Public Library / Saraiva + Associados",
-          "url": "https://www.archdaily.com/1190674/amadora-public-library-saraiva-plus-associados",
-          "published_at": "2026-12-24T11:00:00-06:00"
-        },
-        {
-          "id": "eaff4fe6ab682ea6",
-          "title": "IBSP II House / Ignacio Rojas Hirigoyen Arquitectos + Leonardo Guzmán Valencia",
-          "url": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
-          "published_at": "2026-12-24T09:00:00-06:00"
-        },
-        {
-          "id": "a6c09b7abd936df4",
-          "title": "Earth House / Gávea Arquitetos",
-          "url": "https://www.archdaily.com/1190330/earth-house-gavea-arquitetos",
-          "published_at": "2026-12-24T07:00:00-06:00"
+          "id": "ebae5b8b54b51cd2",
+          "title": "Forest Edge House / Marc Thorpe Design",
+          "url": "https://www.archdaily.com/1036677/forest-edge-house-mtd",
+          "published_at": "2026-12-25T06:00:00-06:00"
         }
       ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -164,7 +121,7 @@
       "id": "asimov-press",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -173,51 +130,33 @@
       "id": "asterisk-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "astrobites": {
       "id": "astrobites",
-      "new_count": 0,
-      "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_no_new",
+      "new_count": 1,
+      "new_articles": [
+        {
+          "id": "14fbe6f3c2e79e8b",
+          "title": "Five Years at L2: Looking Back at the Journey of JWST",
+          "url": "https://astrobites.org/2026/12/25/five-years-at-l2-looking-back-at-the-journey-of-jwst",
+          "published_at": "2026-12-25T06:00:00-06:00"
+        }
+      ],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_with_new",
       "method": "api",
       "error_message": null
     },
     "atlas-obscura": {
       "id": "atlas-obscura",
-      "new_count": 4,
-      "new_articles": [
-        {
-          "id": "ebe8610e14868ace",
-          "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
-          "url": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
-          "published_at": "2026-12-24T15:00:00-06:00"
-        },
-        {
-          "id": "3b27cbcf9a9f8980",
-          "title": "The Cordero Coat of Arms in Madrid, Spain",
-          "url": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
-          "published_at": "2026-12-24T13:00:00-06:00"
-        },
-        {
-          "id": "516e79e0434b2788",
-          "title": "Revolution in Tbilisi, Georgia",
-          "url": "https://www.atlasobscura.com/places/revolution-tbilisi",
-          "published_at": "2026-12-24T11:00:00-06:00"
-        },
-        {
-          "id": "01e8d44d5376ac13",
-          "title": "Monument to Human Rights in Paris, France",
-          "url": "https://www.atlasobscura.com/places/monument-to-human-rights",
-          "published_at": "2026-12-24T09:00:00-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -225,7 +164,7 @@
       "id": "biographic",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -234,7 +173,7 @@
       "id": "books-and-ideas",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -243,7 +182,7 @@
       "id": "boston-review",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
@@ -252,7 +191,7 @@
       "id": "brainfacts",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
@@ -261,7 +200,7 @@
       "id": "carbon-brief",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -270,7 +209,7 @@
       "id": "cern-courier",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -279,36 +218,17 @@
       "id": "chalkdust",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "chemical-and-engineering-news": {
       "id": "chemical-and-engineering-news",
-      "new_count": 3,
-      "new_articles": [
-        {
-          "id": "e33710c3df9cf4ec",
-          "title": "Chemistry in Pictures: O Christmascene, O Christmascene",
-          "url": "https://cen.acs.org/analytical-chemistry/microscopy/chemistry-pictures-o-christmascene/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-          "published_at": "2026-12-24T11:25:00-06:00"
-        },
-        {
-          "id": "e73e1138f7362b68",
-          "title": "Policy Watch: Health-care package with biosimilar boosts clears Congress",
-          "url": "https://cen.acs.org/policy/biosimilar-pfas-clinical-trial-long-covid/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-          "published_at": "2026-12-24T08:00:07-06:00"
-        },
-        {
-          "id": "82d0ffc69693893e",
-          "title": "Air travel adds sulfur to the stratosphere",
-          "url": "https://cen.acs.org/environment/atmospheric-chemistry/sulfur-dioxide-aerosols-stratosphere/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-          "published_at": "2026-12-24T07:01:01-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -325,33 +245,51 @@
       "id": "como-ves",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
     },
     "compound-interest": {
       "id": "compound-interest",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "69fa3fa9bc737f70",
-          "title": "The chemistry of non-stick baking – in C&EN",
-          "url": "https://www.compoundchem.com/2026/12/24/non-stick-baking",
-          "published_at": "2026-12-24T09:46:52-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "ctxt": {
       "id": "ctxt",
-      "new_count": 0,
-      "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_no_new",
+      "new_count": 4,
+      "new_articles": [
+        {
+          "id": "5e426781733ee5bb",
+          "title": "Necesidad de la vida poética",
+          "url": "https://ctxt.es/es/20261201/Culturas/56044/vida-poetica-karl-marx-comuna-de-paris-jacques-ranciere-casa-de-citas.htm",
+          "published_at": "2026-12-26T05:02:11-06:00"
+        },
+        {
+          "id": "e2ae3bdeece4b430",
+          "title": "Víctor Sombra, el escritor de quimeras",
+          "url": "https://ctxt.es/es/20261201/Culturas/56095/victor-sombra-escritor-de-quimeras-crowdkilling-el-ministerio-ruben-a-arribas.htm",
+          "published_at": "2026-12-26T05:02:11-06:00"
+        },
+        {
+          "id": "14885adee678ba82",
+          "title": "Antes de que las vaporicen",
+          "url": "https://ctxt.es/es/20261201/Firmas/56094/iramis-rosique-cardenas-cuba-estados-unidos-invasion-buque-de-guerra.htm",
+          "published_at": "2026-12-26T04:10:21-06:00"
+        },
+        {
+          "id": "351084dc0b95aae0",
+          "title": "Buenos deseos",
+          "url": "https://ctxt.es/es/20261201/Multimedia/56093/jrmora-buenos-deseos-discurso-de-nochebuena.htm",
+          "published_at": "2026-12-26T03:04:24-06:00"
+        }
+      ],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_with_new",
       "method": "sitemap",
       "error_message": null
     },
@@ -360,13 +298,13 @@
       "new_count": 1,
       "new_articles": [
         {
-          "id": "3d640cefc65443fc",
-          "title": "La lluvias intensas aumentan el riesgo ecológico de los fármacos",
-          "url": "https://culturacientifica.com/2026/12/25/lluvias-intensas-aumentan-el-riesgo-ecologico-de-farmacos",
-          "published_at": "2026-12-25T05:00:07-06:00"
+          "id": "ef3ccb743a2785fb",
+          "title": "El silencioso final del Universo",
+          "url": "https://culturacientifica.com/2026/12/26/el-silencioso-final-del-universo",
+          "published_at": "2026-12-26T05:00:27-06:00"
         }
       ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -375,24 +313,17 @@
       "id": "cuadernos-hispanoamericanos",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "daily-nous": {
       "id": "daily-nous",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "c6baa4943b7d04f5",
-          "title": "Mini-Heap",
-          "url": "https://dailynous.com/2026/12/24/mini-heap-744",
-          "published_at": "2026-12-24T07:55:44-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -400,7 +331,7 @@
       "id": "dissent-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -409,41 +340,23 @@
       "id": "e-flux",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "earthsky": {
       "id": "earthsky",
-      "new_count": 4,
+      "new_count": 1,
       "new_articles": [
         {
-          "id": "415f6478b8cee4a8",
-          "title": "Why does an evergreen tree have a pyramid shape?",
-          "url": "https://earthsky.org/earth/evergreen-tree-shape",
-          "published_at": "2026-12-25T03:00:00-06:00"
-        },
-        {
           "id": "1f530c71cc99741a",
-          "title": "Visible planets and December night sky guide",
+          "title": "Visible planets and night sky guide December and January",
           "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury",
-          "published_at": "2026-12-25T02:30:00-06:00"
-        },
-        {
-          "id": "73fb6272b396683d",
-          "title": "A new Christmas meteor shower? Here’s what we know",
-          "url": "https://earthsky.org/tonight/new-christmas-meteor-shower",
-          "published_at": "2026-12-24T07:17:27-06:00"
-        },
-        {
-          "id": "219fda309ecb5aef",
-          "title": "Nearby exoplanet Proxima c might really exist, Gaia data shows",
-          "url": "https://earthsky.org/space/exoplanet-proxima-c-proxima-centauri-gaia",
-          "published_at": "2026-12-24T06:20:00-06:00"
+          "published_at": "2026-12-26T02:30:00-06:00"
         }
       ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -452,7 +365,7 @@
       "id": "edutopia",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
@@ -461,7 +374,7 @@
       "id": "el-gato-y-la-caja",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -470,7 +383,7 @@
       "id": "el-malpensante",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -479,7 +392,7 @@
       "id": "el-orden-mundial",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -488,7 +401,7 @@
       "id": "epoch-ai",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "atom",
       "error_message": null
@@ -497,7 +410,7 @@
       "id": "failed-architecture",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -506,24 +419,17 @@
       "id": "filosofia-y-co",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "foreign-policy-in-focus": {
       "id": "foreign-policy-in-focus",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "748d3a1391565a68",
-          "title": "America Is Misreading the AI Race with China",
-          "url": "https://fpif.org/america-is-misreading-the-ai-race-with-china",
-          "published_at": "2026-12-24T07:50:13-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -532,31 +438,31 @@
       "new_count": 4,
       "new_articles": [
         {
-          "id": "00770fbb1e629374",
-          "title": "El tejado de vidrio (Andrés Trapiello) y la importancia que los científicos otorgan a la literatura",
-          "url": "https://www.fronterad.com/el-tejado-de-vidrio-andres-trapiello-y-la-importancia-que-los-cientificos-otorgan-a-la-literatura",
-          "published_at": "2026-12-25T01:00:23-06:00"
+          "id": "0672365ccf8974f4",
+          "title": "Surrealismo / Diccionario de bolsillo para entender al artista moderno",
+          "url": "https://www.fronterad.com/surrealismo-diccionario-de-bolsillo-para-entender-al-artista-moderno",
+          "published_at": "2026-12-26T02:52:28-06:00"
         },
         {
-          "id": "3c806758ad3a2844",
-          "title": "Creación Audiovisual En Corto (2) Homenaje a Clint Eastwood",
-          "url": "https://www.fronterad.com/creacion-audiovisual-en-corto-2-homenaje-a-clint-eastwood",
-          "published_at": "2026-12-24T21:02:51-06:00"
+          "id": "a4bc89a927e39708",
+          "title": "Creación Audiovisual En Corto (3) 2095: A Dystopian AI Sci-Fi Short Movie",
+          "url": "https://www.fronterad.com/creacion-audiovisual-en-corto-3-2095-a-dystopian-ai-sci-fi-short-movie",
+          "published_at": "2026-12-25T12:43:45-06:00"
         },
         {
-          "id": "94e9d5745db763ea",
-          "title": "Arte64 ¡Ataque de mate demoledor!",
-          "url": "https://www.fronterad.com/arte64-ataque-de-mate-demoledor",
-          "published_at": "2026-12-24T18:07:52-06:00"
+          "id": "437246fb9522e777",
+          "title": "El rechazo de la Biblia",
+          "url": "https://www.fronterad.com/el-rechazo-de-la-biblia",
+          "published_at": "2026-12-25T12:00:17-06:00"
         },
         {
-          "id": "c82d47b94d4c5513",
-          "title": "La música entra por la puerta grande en la Compañía Nacional de Teatro Clásico",
-          "url": "https://www.fronterad.com/la-musica-entra-por-la-puerta-grande-en-la-compania-nacional-de-teatro-clasico",
-          "published_at": "2026-12-24T14:02:44-06:00"
+          "id": "1a00939f4b985295",
+          "title": "Conciertos navideños en Toledo",
+          "url": "https://www.fronterad.com/conciertos-navidenos-en-toledo",
+          "published_at": "2026-12-25T10:52:19-06:00"
         }
       ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -565,70 +471,33 @@
       "id": "greater-good-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "hyperallergic": {
       "id": "hyperallergic",
-      "new_count": 6,
+      "new_count": 1,
       "new_articles": [
         {
-          "id": "8c98a4054f2def74",
-          "title": "Unto Us, an Artist Is Born",
-          "url": "https://hyperallergic.com/unto-us-an-artist-is-born",
-          "published_at": "2026-12-25T05:00:00-06:00"
-        },
-        {
-          "id": "05e71564539853e2",
-          "title": "10 Artists Who Were Christmas Miracles",
-          "url": "https://hyperallergic.com/10-artists-who-were-christmas-miracles",
-          "published_at": "2026-12-24T14:24:33-06:00"
-        },
-        {
-          "id": "6757ea396c0e3e9f",
-          "title": "Former Miami Jail to Become Museum for African Diasporic Art",
-          "url": "https://hyperallergic.com/former-miami-jail-to-become-museum-for-african-diasporic-art",
-          "published_at": "2026-12-24T12:38:22-06:00"
-        },
-        {
-          "id": "c53065b178275962",
-          "title": "In Wisconsin, Art Turns the Wheels of the \"Healing Machine\"",
-          "url": "https://hyperallergic.com/in-wisconsin-art-turns-the-wheels-of-the-healing-machine",
-          "published_at": "2026-12-24T12:14:49-06:00"
-        },
-        {
-          "id": "04de68cd75a174f8",
-          "title": "Salman Toor’s Contemporary Old Masters",
-          "url": "https://hyperallergic.com/salman-toors-contemporary-old-masters",
-          "published_at": "2026-12-24T12:07:57-06:00"
-        },
-        {
-          "id": "1857b09271089a28",
-          "title": "Six Latin American Art Scholars Win ISLAA Publication Grants",
-          "url": "https://hyperallergic.com/six-latin-american-art-scholars-win-islaa-publication-grants",
-          "published_at": "2026-12-24T11:56:38-06:00"
+          "id": "d52d703d3d9cd9b9",
+          "title": "The Balm of Inspiration",
+          "url": "https://hyperallergic.com/the-balm-of-inspiration",
+          "published_at": "2026-12-26T05:00:00-06:00"
         }
       ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
     },
     "ieee-spectrum": {
       "id": "ieee-spectrum",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "2c63053cfb762be2",
-          "title": "Humanoid Robots Take a Step Back From Legs",
-          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-          "published_at": "2026-12-24T08:00:03-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -636,7 +505,7 @@
       "id": "internet-encyclopedia-of-philosophy",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -645,46 +514,33 @@
       "id": "jacobin-america-latina",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "jot-down": {
       "id": "jot-down",
-      "new_count": 2,
+      "new_count": 1,
       "new_articles": [
         {
-          "id": "f7a4645a91d9cf8d",
-          "title": "A la sombra del sol",
-          "url": "https://www.jotdown.es/2026/12/a-la-sombra-del-sol-eclipses-universo",
-          "published_at": "2026-12-25T01:00:36-06:00"
-        },
-        {
-          "id": "605cbe88120fe431",
-          "title": "Los caminos del Señor",
-          "url": "https://www.jotdown.es/2026/12/los-caminos-del-senor",
-          "published_at": "2026-12-25T00:00:42-06:00"
+          "id": "40ae22bb0d976003",
+          "title": "Canciones con historia: «Hunting the Wren», de Lankum",
+          "url": "https://www.jotdown.es/2026/12/hunting-the-wren-lankum",
+          "published_at": "2026-12-26T00:00:47-06:00"
         }
       ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
     },
     "jstor-daily": {
       "id": "jstor-daily",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "98bf2cbee60d9cce",
-          "title": "Our Most Popular Stories of 2026",
-          "url": "https://daily.jstor.org/our-most-popular-stories-of-2026",
-          "published_at": "2026-12-24T08:24:00-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -692,7 +548,7 @@
       "id": "just-security",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -701,24 +557,17 @@
       "id": "knowable-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "la-vie-des-idees": {
       "id": "la-vie-des-idees",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "5f05bc92a48c55b2",
-          "title": "Félix Vallotton : d'encre vive et d'idées",
-          "url": "https://laviedesidees.fr/Felix-Vallotton-d-encre-vive-et-d-idees",
-          "published_at": "2026-12-25T00:30:00-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -735,41 +584,29 @@
       "id": "letras-libres",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "longreads": {
       "id": "longreads",
-      "new_count": 4,
+      "new_count": 2,
       "new_articles": [
         {
-          "id": "63d90873b7f0ace0",
-          "title": "Bad Santa",
-          "url": "https://longreads.com/2026/12/24/santa-claus-stockbroker-kidnapping-pittsburgh",
-          "published_at": "2026-12-24T12:19:36-06:00"
+          "id": "eaf5297e49906835",
+          "title": "Each Word a Beam on a Bridge",
+          "url": "https://longreads.com/2026/12/25/frailty-guernica",
+          "published_at": "2026-12-25T08:00:00-06:00"
         },
         {
-          "id": "aa6954a6e44b9eda",
-          "title": "Unbuilding the Chicken of Tomorrow",
-          "url": "https://longreads.com/2026/12/24/unbuilding-the-chicken-of-tomorrow",
-          "published_at": "2026-12-24T10:00:00-06:00"
-        },
-        {
-          "id": "96d73d39db2f3e52",
-          "title": "In Praise of the Imaginative Writer",
-          "url": "https://longreads.com/2026/12/24/gatekeeping-the-american-scholar",
-          "published_at": "2026-12-24T08:00:00-06:00"
-        },
-        {
-          "id": "1df74376565ea729",
-          "title": "The Muggles Who Never Left Hogwarts",
-          "url": "https://longreads.com/2026/12/24/harry-potter-ai-fandom",
-          "published_at": "2026-12-24T06:00:00-06:00"
+          "id": "a462d504df15fbf0",
+          "title": "What a 25-Pound Box of Unwanted Stuff Taught Me About Gift Giving",
+          "url": "https://longreads.com/2026/12/25/fundelivered-gifts-consumerism",
+          "published_at": "2026-12-25T06:00:00-06:00"
         }
       ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -787,117 +624,38 @@
       "id": "marginalia-review-of-books",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "mit-technology-review": {
       "id": "mit-technology-review",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "68c4aa3cb2780ca3",
-          "title": "Tiny trackers are unlocking the lives of insects",
-          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
-          "published_at": "2026-12-25T04:00:00-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "mongabay": {
       "id": "mongabay",
-      "new_count": 14,
+      "new_count": 2,
       "new_articles": [
         {
-          "id": "2a62b96ae41949b6",
-          "title": "In 2026, tigers grab headlines among big cats in Nepal",
-          "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal",
-          "published_at": "2026-12-25T05:25:47-06:00"
+          "id": "3d1353e918bdfe38",
+          "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+          "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align",
+          "published_at": "2026-12-25T08:50:45-06:00"
         },
         {
-          "id": "74e7108f2c158a93",
-          "title": "Congo’s endangered gorillas get a ray of hope",
-          "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope",
-          "published_at": "2026-12-25T03:22:07-06:00"
-        },
-        {
-          "id": "3f6a66a9817df1ab",
-          "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
-          "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent",
-          "published_at": "2026-12-25T01:04:29-06:00"
-        },
-        {
-          "id": "03c10bb728a4caa3",
-          "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
-          "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation",
-          "published_at": "2026-12-25T01:00:39-06:00"
-        },
-        {
-          "id": "5478b5c8a85236ea",
-          "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-          "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change",
-          "published_at": "2026-12-24T22:37:44-06:00"
-        },
-        {
-          "id": "4179b26c74e0edf9",
-          "title": "Giant dung beetles help chimpanzees regenerate rainforests",
-          "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests",
-          "published_at": "2026-12-24T22:26:48-06:00"
-        },
-        {
-          "id": "9cb683c4aab62750",
-          "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
-          "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka",
-          "published_at": "2026-12-24T16:55:12-06:00"
-        },
-        {
-          "id": "a433b32b6f6edf1f",
-          "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-          "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains",
-          "published_at": "2026-12-24T15:12:24-06:00"
-        },
-        {
-          "id": "5838f5e8d6b0dc59",
-          "title": "From shark meat to turtle eggs, stories that helped make a difference",
-          "url": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference",
-          "published_at": "2026-12-24T12:03:33-06:00"
-        },
-        {
-          "id": "923d41827831f747",
-          "title": "Five extreme weather events in 2026 where climate change played a central role",
-          "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role",
-          "published_at": "2026-12-24T09:14:29-06:00"
-        },
-        {
-          "id": "cece71cf55007387",
-          "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
-          "url": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates",
-          "published_at": "2026-12-24T09:10:09-06:00"
-        },
-        {
-          "id": "a64f82986d00e6c4",
-          "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
-          "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil",
-          "published_at": "2026-12-24T08:59:44-06:00"
-        },
-        {
-          "id": "bbd2d39072f4a1c7",
-          "title": "Botanists discover a new tree species and reclassify another in China",
-          "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china",
-          "published_at": "2026-12-24T08:47:29-06:00"
-        },
-        {
-          "id": "50406e3832c4bf93",
-          "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
-          "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms",
-          "published_at": "2026-12-24T08:13:48-06:00"
+          "id": "181a341e6d9b55cb",
+          "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+          "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight",
+          "published_at": "2026-12-25T08:43:02-06:00"
         }
       ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -906,7 +664,7 @@
       "id": "nada-es-gratis",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -916,25 +674,25 @@
       "new_count": 3,
       "new_articles": [
         {
-          "id": "f466df328e8a1945",
-          "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
-          "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
-          "published_at": "2026-12-24T14:00:00-06:00"
+          "id": "b735eb61a47014ec",
+          "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
+          "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+          "published_at": "2026-12-25T11:00:00-06:00"
         },
         {
-          "id": "874d9d963012f899",
-          "title": "How Leg Feathers in Birds Have Come and Gone Since the Jurassic",
-          "url": "https://nautil.us/how-leg-feathers-in-birds-have-come-and-gone-since-the-jurassic-1287906",
-          "published_at": "2026-12-24T13:00:00-06:00"
+          "id": "89615c899d525bcd",
+          "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
+          "url": "https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922",
+          "published_at": "2026-12-25T09:00:00-06:00"
         },
         {
-          "id": "26d0688cf49ec257",
-          "title": "These Are the Best Nature Photos of 2026",
-          "url": "https://nautil.us/these-are-the-best-nature-photos-of-2026-1287892",
-          "published_at": "2026-12-24T11:00:00-06:00"
+          "id": "d4e2f0aab61a81f9",
+          "title": "Watch the Drift of the Sun’s Arc Over a Full Year",
+          "url": "https://nautil.us/watch-the-drift-of-the-suns-arc-over-a-full-year-1287917",
+          "published_at": "2026-12-25T07:00:00-06:00"
         }
       ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -943,7 +701,7 @@
       "id": "neuroscience-news",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -952,7 +710,7 @@
       "id": "nexos",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -961,7 +719,7 @@
       "id": "noema",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -979,7 +737,7 @@
       "id": "nueva-sociedad",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
@@ -988,24 +746,17 @@
       "id": "observatorio-ife",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "open-culture": {
       "id": "open-culture",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "4b4b2a0faaa59e54",
-          "title": "The Weird Christmas Cards of Victorian England: A Mouse Riding a Lobster, a Frog Fleeing a Crime Scene & More",
-          "url": "https://www.openculture.com/2026/12/the-weird-christmas-cards-of-victorian-england.html",
-          "published_at": "2026-12-25T03:00:10-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -1013,7 +764,7 @@
       "id": "our-world-in-data",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "atom",
       "error_message": null
@@ -1022,7 +773,7 @@
       "id": "physics-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1040,7 +791,7 @@
       "id": "plus-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1058,30 +809,17 @@
       "id": "principia",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "project-syndicate": {
       "id": "project-syndicate",
-      "new_count": 2,
-      "new_articles": [
-        {
-          "id": "f1f3f104295582dc",
-          "title": "The Defiant Hope at the Heart of Christmas",
-          "url": "https://www.project-syndicate.org/commentary/meaning-of-christmas-in-a-world-devoid-of-hope-by-botrus-mansour-2026-12",
-          "published_at": "2026-12-24T10:33:14-06:00"
-        },
-        {
-          "id": "48f86750cb0d9a06",
-          "title": "Trump’s Authoritarian Iconography",
-          "url": "https://www.project-syndicate.org/commentary/trump-uses-authoritarian-visual-language-to-manipulate-perceptions-by-vanessa-badre-2026-12",
-          "published_at": "2026-12-24T09:52:03-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -1089,7 +827,7 @@
       "id": "psyche",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1107,7 +845,7 @@
       "id": "quanta-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1116,24 +854,17 @@
       "id": "rest-of-world",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "revista-anfibia": {
       "id": "revista-anfibia",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "c50d315a41ff8771",
-          "title": "Panic reality show",
-          "url": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show",
-          "published_at": "2026-12-24T09:58:39-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -1159,46 +890,26 @@
       "id": "sapiens",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "scotusblog": {
       "id": "scotusblog",
-      "new_count": 2,
-      "new_articles": [
-        {
-          "id": "c44eff281b6eb75b",
-          "title": "A history of the Supreme Court’s surprisingly controversial Christmas party",
-          "url": "https://www.scotusblog.com/2026/12/a-history-of-the-supreme-courts-surprisingly-controversial-christmas-party",
-          "published_at": "2026-12-24T08:30:00-06:00"
-        },
-        {
-          "id": "ba2b6118f087dd61",
-          "title": "Heading into Christmas break",
-          "url": "https://www.scotusblog.com/2026/12/heading-into-christmas-break",
-          "published_at": "2026-12-24T08:00:00-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "stanford-encyclopedia-of-philosophy": {
       "id": "stanford-encyclopedia-of-philosophy",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "1d09c0aedff87334",
-          "title": "Love",
-          "url": "https://plato.stanford.edu/entries/love",
-          "published_at": "2026-12-24T22:10:19-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -1206,7 +917,7 @@
       "id": "the-conversation",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "atom",
       "error_message": null
@@ -1216,19 +927,19 @@
       "new_count": 2,
       "new_articles": [
         {
-          "id": "9b7b4b589b4e113d",
-          "title": "Where Will the Seized Billions from the Mekong Scam Compounds Go?",
-          "url": "https://thediplomat.com/2026/12/where-will-the-seized-billions-from-the-mekong-scam-compounds-go",
-          "published_at": "2026-12-24T06:40:00-06:00"
+          "id": "4fd809da73fe4945",
+          "title": "What Did Thailand’s War on Cambodian Scams Achieve?",
+          "url": "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve",
+          "published_at": "2026-12-25T19:11:00-06:00"
         },
         {
-          "id": "ea8ab067c9d21e53",
-          "title": "Central Asian Diplomatic Style in 2026: As Many Vectors as Necessary",
-          "url": "https://thediplomat.com/2026/12/central-asian-diplomatic-style-in-2026-as-many-vectors-as-necessary",
-          "published_at": "2026-12-24T06:22:00-06:00"
+          "id": "7ea6b23e39008e4f",
+          "title": "Kazakhstan’s Critical Raw Materials: Kazakh-owned, Chinese-built, but Where is the EU?",
+          "url": "https://thediplomat.com/2026/12/kazakhstans-critical-raw-materials-kazakh-owned-chinese-built-but-where-is-the-eu",
+          "published_at": "2026-12-25T07:04:00-06:00"
         }
       ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -1237,7 +948,7 @@
       "id": "the-gradient",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1246,7 +957,7 @@
       "id": "the-hechinger-report",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1255,7 +966,7 @@
       "id": "the-immanent-frame",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1264,7 +975,7 @@
       "id": "the-marginalian",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1273,7 +984,7 @@
       "id": "the-markup",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1282,7 +993,7 @@
       "id": "the-mit-press-reader",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1291,7 +1002,7 @@
       "id": "the-public-domain-review",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1300,7 +1011,7 @@
       "id": "the-revealer",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1309,7 +1020,7 @@
       "id": "the-society-pages",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1318,7 +1029,7 @@
       "id": "the-transmitter",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1327,7 +1038,7 @@
       "id": "undark-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1336,7 +1047,7 @@
       "id": "universe-today",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1345,24 +1056,17 @@
       "id": "verfassungsblog",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
     "war-on-the-rocks": {
       "id": "war-on-the-rocks",
-      "new_count": 1,
-      "new_articles": [
-        {
-          "id": "81da52ee050d4032",
-          "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
-          "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6",
-          "published_at": "2026-12-25T02:30:44-06:00"
-        }
-      ],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
-      "status": "ok_with_new",
+      "new_count": 0,
+      "new_articles": [],
+      "last_success_at": "2026-12-26T11:06:19-06:00",
+      "status": "ok_no_new",
       "method": "rss",
       "error_message": null
     },
@@ -1370,7 +1074,7 @@
       "id": "words-without-borders",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1379,7 +1083,7 @@
       "id": "works-in-progress",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1388,7 +1092,7 @@
       "id": "world-history-encyclopedia",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1397,7 +1101,7 @@
       "id": "yale-environment-360",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-25T12:03:06-06:00",
+      "last_success_at": "2026-12-26T11:06:19-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
