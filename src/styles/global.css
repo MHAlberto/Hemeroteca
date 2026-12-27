@@ -101,6 +101,8 @@ dialog.articles-dialog:not([open]) {
 @media (prefers-color-scheme: dark) {
   :root {
     --color-white: #141414;
+    --color-neutral-50: #1c1c1c;
+    --color-neutral-100: #242424;
     --color-neutral-200: #2e2e2e;
     --color-neutral-300: #454545;
     --color-neutral-400: #8a8a8a;

@@ -1,0 +1,4498 @@
+[
+  {
+    "outlet_id": "el-sur-acapulco",
+    "name": "El Sur de Acapulco",
+    "website": "https://suracapulco.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "local",
+    "region": "Acapulco y Guerrero",
+    "rss_hints": [
+      "https://suracapulco.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "quadratin-guerrero",
+    "name": "Quadratín Guerrero",
+    "website": "https://guerrero.quadratin.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "local",
+    "region": "Guerrero",
+    "rss_hints": [
+      "https://guerrero.quadratin.com.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "bajo-palabra",
+    "name": "Bajo Palabra",
+    "website": "https://bajopalabra.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "local",
+    "region": "Guerrero",
+    "rss_hints": [
+      "https://bajopalabra.com.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "el-sol-de-acapulco",
+    "name": "El Sol de Acapulco",
+    "website": "https://www.elsoldeacapulco.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "local",
+    "region": "Acapulco",
+    "rss_hints": [
+      "https://oem.com.mx/elsoldeacapulco/rss"
+    ]
+  },
+  {
+    "outlet_id": "novedades-acapulco",
+    "name": "Novedades Acapulco",
+    "website": "https://novedadesaca.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "local",
+    "region": "Acapulco",
+    "rss_hints": [
+      "https://novedadesaca.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "enfoque-informativo",
+    "name": "Enfoque Informativo",
+    "website": "https://enfoqueinformativo.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "local",
+    "region": "Acapulco",
+    "rss_hints": [
+      "https://enfoqueinformativo.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "sintesis-de-guerrero",
+    "name": "Síntesis de Guerrero",
+    "website": "https://sintesisdeguerrero.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "local",
+    "region": "Guerrero",
+    "rss_hints": [
+      "https://sintesisdeguerrero.com.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "amapola-periodismo",
+    "name": "Amapola Periodismo",
+    "website": "https://amapolaperiodismo.com",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Sociedad",
+      "Derechos humanos",
+      "Política"
+    ],
+    "scope": "local",
+    "region": "Guerrero",
+    "rss_hints": [
+      "https://amapolaperiodismo.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "digital-guerrero",
+    "name": "Digital Guerrero",
+    "website": "https://digitalguerrero.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "local",
+    "region": "Guerrero",
+    "rss_hints": [
+      "https://digitalguerrero.com.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "agora-guerrero",
+    "name": "Ágora Guerrero",
+    "website": "https://agoraguerrero.com",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "local",
+    "region": "Guerrero",
+    "rss_hints": [
+      "https://agoraguerrero.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "diario-de-guerrero",
+    "name": "Diario de Guerrero",
+    "website": "https://diariodeguerrero.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "local",
+    "region": "Guerrero",
+    "rss_hints": [
+      "https://diariodeguerrero.com.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "redaccion-acapulco",
+    "name": "Acapulco News / Quadratín Acapulco",
+    "website": "https://acapulco.quadratin.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "local",
+    "region": "Acapulco",
+    "rss_hints": [
+      "https://acapulco.quadratin.com.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "aristegui-noticias",
+    "name": "Aristegui Noticias",
+    "website": "https://aristeguinoticias.com",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://aristeguinoticias.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "la-jornada",
+    "name": "La Jornada",
+    "website": "https://www.jornada.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.jornada.com.mx/rss/edicion.xml",
+      "https://www.jornada.com.mx/rss/politica.xml"
+    ]
+  },
+  {
+    "outlet_id": "el-universal",
+    "name": "El Universal",
+    "website": "https://www.eluniversal.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.eluniversal.com.mx/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "reforma",
+    "name": "Reforma",
+    "website": "https://www.reforma.com",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Economía",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.reforma.com/rss/portada.xml"
+    ]
+  },
+  {
+    "outlet_id": "milenio",
+    "name": "Milenio",
+    "website": "https://www.milenio.com",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.milenio.com/rss"
+    ]
+  },
+  {
+    "outlet_id": "excelsior",
+    "name": "Excélsior",
+    "website": "https://www.excelsior.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.excelsior.com.mx/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "animal-politico",
+    "name": "Animal Político",
+    "website": "https://animalpolitico.com",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Derechos humanos",
+      "Sociedad"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "proceso",
+    "name": "Proceso",
+    "website": "https://www.proceso.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.proceso.com.mx/rss/feed.html?r=1"
+    ]
+  },
+  {
+    "outlet_id": "sinembargo",
+    "name": "SinEmbargo",
+    "website": "https://www.sinembargo.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.sinembargo.mx/feed"
+    ]
+  },
+  {
+    "outlet_id": "el-financiero",
+    "name": "El Financiero",
+    "website": "https://www.elfinanciero.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Economía",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/"
+    ]
+  },
+  {
+    "outlet_id": "el-economista-mx",
+    "name": "El Economista",
+    "website": "https://www.eleconomista.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Economía",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.eleconomista.com.mx/rss/ultimas-noticias"
+    ]
+  },
+  {
+    "outlet_id": "expansion-mx",
+    "name": "Expansión",
+    "website": "https://expansion.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Economía",
+      "Tecnología",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://expansion.mx/rss"
+    ]
+  },
+  {
+    "outlet_id": "reporte-indigo",
+    "name": "Reporte Índigo",
+    "website": "https://www.reporteindigo.com",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.reporteindigo.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "la-silla-rota",
+    "name": "La Silla Rota",
+    "website": "https://lasillarota.com",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://lasillarota.com/rss/feed.html?r=1"
+    ]
+  },
+  {
+    "outlet_id": "el-heraldo-mx",
+    "name": "El Heraldo de México",
+    "website": "https://heraldodemexico.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://heraldodemexico.com.mx/rss/feed.html?r=1"
+    ]
+  },
+  {
+    "outlet_id": "el-sol-de-mexico",
+    "name": "El Sol de México",
+    "website": "https://www.elsoldemexico.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "contralinea",
+    "name": "Contralínea",
+    "website": "https://contralinea.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Derechos humanos",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://contralinea.com.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "pie-de-pagina",
+    "name": "Pie de Página",
+    "website": "https://piedepagina.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Sociedad",
+      "Derechos humanos",
+      "Movimientos sociales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://piedepagina.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "zonadocs",
+    "name": "ZonaDocs",
+    "website": "https://www.zonadocs.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Derechos humanos",
+      "Sociedad",
+      "Movimientos sociales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.zonadocs.mx/feed/"
+    ]
+  },
+  {
+    "outlet_id": "gatopardo",
+    "name": "Gatopardo",
+    "website": "https://gatopardo.com",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Cultura",
+      "Sociedad",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://gatopardo.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "letras-libres-news",
+    "name": "Letras Libres",
+    "website": "https://letraslibres.com",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Cultura",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://letraslibres.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "nexos-news",
+    "name": "Nexos",
+    "website": "https://www.nexos.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Cultura"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.nexos.com.mx/?feed=rss2"
+    ]
+  },
+  {
+    "outlet_id": "vanguardia-mx",
+    "name": "Vanguardia",
+    "website": "https://vanguardia.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "el-siglo-de-torreon",
+    "name": "El Siglo de Torreón",
+    "website": "https://www.elsiglodetorreon.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.elsiglodetorreon.com.mx/index.xml"
+    ]
+  },
+  {
+    "outlet_id": "nmas",
+    "name": "N+",
+    "website": "https://www.nmas.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "bbc",
+    "name": "BBC News",
+    "website": "https://www.bbc.com/news",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "seed_channels": [
+      {
+        "id": "bbc-mundo",
+        "name": "BBC Mundo",
+        "channel_label": "Mundo (ES)",
+        "website": "https://www.bbc.com/mundo",
+        "rss_url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "language": "es",
+        "categories": [
+          "Noticias generales",
+          "Geopolítica"
+        ],
+        "scope": "global"
+      },
+      {
+        "id": "bbc-world",
+        "name": "BBC News",
+        "channel_label": "World",
+        "rss_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "global"
+      },
+      {
+        "id": "bbc-asia",
+        "name": "BBC News",
+        "channel_label": "Asia",
+        "rss_url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+        "continent": "Asia",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "regional"
+      },
+      {
+        "id": "bbc-africa",
+        "name": "BBC News",
+        "channel_label": "Africa",
+        "rss_url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+        "continent": "África",
+        "categories": [
+          "Geopolítica",
+          "Sociedad"
+        ],
+        "scope": "regional"
+      },
+      {
+        "id": "bbc-europe",
+        "name": "BBC News",
+        "channel_label": "Europe",
+        "rss_url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+        "continent": "Europa",
+        "categories": [
+          "Geopolítica",
+          "Política"
+        ],
+        "scope": "regional"
+      },
+      {
+        "id": "bbc-middle-east",
+        "name": "BBC News",
+        "channel_label": "Middle East",
+        "rss_url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+        "continent": "Asia",
+        "subregion": "Oriente Medio",
+        "categories": [
+          "Geopolítica",
+          "Guerras y conflictos"
+        ],
+        "scope": "regional"
+      },
+      {
+        "id": "bbc-latin-america",
+        "name": "BBC News",
+        "channel_label": "Latin America",
+        "rss_url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+        "continent": "América del Sur",
+        "categories": [
+          "Geopolítica",
+          "Política"
+        ],
+        "scope": "regional"
+      }
+    ]
+  },
+  {
+    "outlet_id": "reuters",
+    "name": "Reuters",
+    "website": "https://www.reuters.com",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica",
+      "Economía"
+    ],
+    "scope": "global"
+  },
+  {
+    "outlet_id": "ap-news",
+    "name": "Associated Press",
+    "website": "https://apnews.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica"
+    ],
+    "scope": "global"
+  },
+  {
+    "outlet_id": "the-guardian",
+    "name": "The Guardian",
+    "website": "https://www.theguardian.com",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "global",
+    "seed_channels": [
+      {
+        "id": "guardian-world",
+        "name": "The Guardian",
+        "channel_label": "World",
+        "rss_url": "https://www.theguardian.com/world/rss",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "global"
+      },
+      {
+        "id": "guardian-mexico",
+        "name": "The Guardian",
+        "channel_label": "Mexico",
+        "rss_url": "https://www.theguardian.com/world/mexico/rss",
+        "continent": "América del Norte",
+        "categories": [
+          "Política",
+          "Sociedad"
+        ],
+        "scope": "regional"
+      },
+      {
+        "id": "guardian-africa",
+        "name": "The Guardian",
+        "channel_label": "Africa",
+        "rss_url": "https://www.theguardian.com/world/africa/rss",
+        "continent": "África",
+        "categories": [
+          "Geopolítica",
+          "Sociedad"
+        ],
+        "scope": "regional"
+      },
+      {
+        "id": "guardian-europe",
+        "name": "The Guardian",
+        "channel_label": "Europe",
+        "rss_url": "https://www.theguardian.com/world/europe-news/rss",
+        "continent": "Europa",
+        "categories": [
+          "Geopolítica",
+          "Política"
+        ],
+        "scope": "regional"
+      }
+    ]
+  },
+  {
+    "outlet_id": "nytimes",
+    "name": "The New York Times",
+    "website": "https://www.nytimes.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Noticias generales"
+    ],
+    "scope": "global",
+    "seed_channels": [
+      {
+        "id": "nyt-world",
+        "name": "The New York Times",
+        "channel_label": "World",
+        "rss_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "global"
+      },
+      {
+        "id": "nyt-americas",
+        "name": "The New York Times",
+        "channel_label": "Americas",
+        "rss_url": "https://rss.nytimes.com/services/xml/rss/nyt/Americas.xml",
+        "continent": "América del Norte",
+        "categories": [
+          "Geopolítica",
+          "Política"
+        ],
+        "scope": "regional"
+      },
+      {
+        "id": "nyt-economy",
+        "name": "The New York Times",
+        "channel_label": "Economy",
+        "rss_url": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml",
+        "categories": [
+          "Economía"
+        ],
+        "scope": "global"
+      }
+    ]
+  },
+  {
+    "outlet_id": "washington-post",
+    "name": "The Washington Post",
+    "website": "https://www.washingtonpost.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://feeds.washingtonpost.com/rss/world"
+    ]
+  },
+  {
+    "outlet_id": "wsj",
+    "name": "The Wall Street Journal",
+    "website": "https://www.wsj.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Economía",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    ]
+  },
+  {
+    "outlet_id": "cnn",
+    "name": "CNN",
+    "website": "https://edition.cnn.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "http://rss.cnn.com/rss/edition_world.rss"
+    ]
+  },
+  {
+    "outlet_id": "npr",
+    "name": "NPR",
+    "website": "https://www.npr.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Cultura"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://feeds.npr.org/1004/rss.xml",
+      "https://feeds.npr.org/1001/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "time",
+    "name": "Time",
+    "website": "https://time.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://time.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "bloomberg",
+    "name": "Bloomberg",
+    "website": "https://www.bloomberg.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Economía",
+      "Geopolítica"
+    ],
+    "scope": "global"
+  },
+  {
+    "outlet_id": "the-economist",
+    "name": "The Economist",
+    "website": "https://www.economist.com",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Economía",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.economist.com/international/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "financial-times",
+    "name": "Financial Times",
+    "website": "https://www.ft.com",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Economía",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.ft.com/world?format=rss"
+    ]
+  },
+  {
+    "outlet_id": "al-jazeera",
+    "name": "Al Jazeera",
+    "website": "https://www.aljazeera.com",
+    "country": "QA",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Guerras y conflictos",
+      "Noticias generales"
+    ],
+    "scope": "global",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.aljazeera.com/xml/rss/all.xml"
+    ]
+  },
+  {
+    "outlet_id": "deutsche-welle",
+    "name": "Deutsche Welle",
+    "website": "https://www.dw.com",
+    "country": "DE",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Geopolítica",
+      "Noticias generales"
+    ],
+    "scope": "global",
+    "seed_channels": [
+      {
+        "id": "dw-es",
+        "name": "Deutsche Welle",
+        "channel_label": "Español",
+        "website": "https://www.dw.com/es",
+        "rss_url": "https://rss.dw.com/rdf/rss-sp-all",
+        "language": "es",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "global"
+      },
+      {
+        "id": "dw-en",
+        "name": "Deutsche Welle",
+        "channel_label": "English",
+        "website": "https://www.dw.com/en",
+        "rss_url": "https://rss.dw.com/rdf/rss-en-all",
+        "language": "en",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "global"
+      }
+    ]
+  },
+  {
+    "outlet_id": "france-24",
+    "name": "France 24",
+    "website": "https://www.france24.com",
+    "country": "FR",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Geopolítica",
+      "Noticias generales"
+    ],
+    "scope": "global",
+    "seed_channels": [
+      {
+        "id": "france24-es",
+        "name": "France 24",
+        "channel_label": "Español",
+        "website": "https://www.france24.com/es/",
+        "rss_url": "https://www.france24.com/es/rss",
+        "language": "es",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "global"
+      },
+      {
+        "id": "france24-en",
+        "name": "France 24",
+        "channel_label": "English",
+        "website": "https://www.france24.com/en/",
+        "rss_url": "https://www.france24.com/en/rss",
+        "language": "en",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "global"
+      },
+      {
+        "id": "france24-fr",
+        "name": "France 24",
+        "channel_label": "Français",
+        "website": "https://www.france24.com/fr/",
+        "rss_url": "https://www.france24.com/fr/rss",
+        "language": "fr",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "global"
+      }
+    ]
+  },
+  {
+    "outlet_id": "euronews",
+    "name": "Euronews",
+    "website": "https://www.euronews.com",
+    "country": "FR",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Noticias generales"
+    ],
+    "scope": "regional",
+    "seed_channels": [
+      {
+        "id": "euronews-es",
+        "name": "Euronews",
+        "channel_label": "Español",
+        "website": "https://es.euronews.com",
+        "rss_url": "https://es.euronews.com/rss?format=mrss&level=theme&name=news",
+        "language": "es",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "regional"
+      },
+      {
+        "id": "euronews-en",
+        "name": "Euronews",
+        "channel_label": "English",
+        "website": "https://www.euronews.com",
+        "rss_url": "https://www.euronews.com/rss?format=mrss&level=theme&name=news",
+        "language": "en",
+        "categories": [
+          "Geopolítica",
+          "Noticias generales"
+        ],
+        "scope": "regional"
+      }
+    ]
+  },
+  {
+    "outlet_id": "sky-news",
+    "name": "Sky News",
+    "website": "https://news.sky.com",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://feeds.skynews.com/feeds/rss/world.xml"
+    ]
+  },
+  {
+    "outlet_id": "agencia-efe",
+    "name": "Agencia EFE",
+    "website": "https://efe.com",
+    "country": "ES",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://efe.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "foreign-affairs",
+    "name": "Foreign Affairs",
+    "website": "https://www.foreignaffairs.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.foreignaffairs.com/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "foreign-policy",
+    "name": "Foreign Policy",
+    "website": "https://foreignpolicy.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://foreignpolicy.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "the-diplomat-news",
+    "name": "The Diplomat",
+    "website": "https://thediplomat.com",
+    "country": "JP",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://thediplomat.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "crisis-group",
+    "name": "International Crisis Group",
+    "website": "https://www.crisisgroup.org",
+    "country": "BE",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.crisisgroup.org/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "cfr",
+    "name": "Council on Foreign Relations",
+    "website": "https://www.cfr.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.cfr.org/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "chatham-house",
+    "name": "Chatham House",
+    "website": "https://www.chathamhouse.org",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "global"
+  },
+  {
+    "outlet_id": "carnegie-endowment",
+    "name": "Carnegie Endowment",
+    "website": "https://carnegieendowment.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://carnegieendowment.org/rss/solr.xml"
+    ]
+  },
+  {
+    "outlet_id": "brookings",
+    "name": "Brookings Institution",
+    "website": "https://www.brookings.edu",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica",
+      "Economía"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.brookings.edu/feed/"
+    ]
+  },
+  {
+    "outlet_id": "rand",
+    "name": "RAND Corporation",
+    "website": "https://www.rand.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Guerras y conflictos"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.rand.org/blog.xml"
+    ]
+  },
+  {
+    "outlet_id": "csis",
+    "name": "CSIS",
+    "website": "https://www.csis.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Guerras y conflictos"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.csis.org/analysis/feed"
+    ]
+  },
+  {
+    "outlet_id": "war-on-the-rocks-news",
+    "name": "War on the Rocks",
+    "website": "https://warontherocks.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://warontherocks.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "isw",
+    "name": "Institute for the Study of War",
+    "website": "https://www.understandingwar.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.understandingwar.org/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "sipri",
+    "name": "SIPRI",
+    "website": "https://www.sipri.org",
+    "country": "SE",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.sipri.org/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "rusi",
+    "name": "RUSI",
+    "website": "https://www.rusi.org",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Geopolítica"
+    ],
+    "scope": "global"
+  },
+  {
+    "outlet_id": "iiss",
+    "name": "IISS",
+    "website": "https://www.iiss.org",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Guerras y conflictos"
+    ],
+    "scope": "global"
+  },
+  {
+    "outlet_id": "el-orden-mundial-news",
+    "name": "El Orden Mundial",
+    "website": "https://elordenmundial.com",
+    "country": "ES",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://elordenmundial.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "descifrando-la-guerra",
+    "name": "Descifrando la Guerra",
+    "website": "https://www.descifrandolaguerra.es",
+    "country": "ES",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Guerras y conflictos",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.descifrandolaguerra.es/feed/"
+    ]
+  },
+  {
+    "outlet_id": "le-monde-diplomatique",
+    "name": "Le Monde diplomatique",
+    "website": "https://www.monde-diplomatique.fr",
+    "country": "FR",
+    "continent": "Europa",
+    "language": "fr",
+    "categories": [
+      "Geopolítica",
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.monde-diplomatique.fr/rss/"
+    ]
+  },
+  {
+    "outlet_id": "global-voices",
+    "name": "Global Voices",
+    "website": "https://globalvoices.org",
+    "country": "NL",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Sociedad",
+      "Derechos humanos",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://globalvoices.org/feed/"
+    ]
+  },
+  {
+    "outlet_id": "the-new-humanitarian",
+    "name": "The New Humanitarian",
+    "website": "https://www.thenewhumanitarian.org",
+    "country": "CH",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Derechos humanos",
+      "Guerras y conflictos",
+      "Migración"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.thenewhumanitarian.org/rss/all.xml"
+    ]
+  },
+  {
+    "outlet_id": "responsible-statecraft",
+    "name": "Responsible Statecraft",
+    "website": "https://responsiblestatecraft.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://responsiblestatecraft.org/feed/"
+    ]
+  },
+  {
+    "outlet_id": "al-monitor",
+    "name": "Al-Monitor",
+    "website": "https://www.al-monitor.com",
+    "country": "US",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "regional",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.al-monitor.com/rss"
+    ]
+  },
+  {
+    "outlet_id": "middle-east-eye",
+    "name": "Middle East Eye",
+    "website": "https://www.middleeasteye.net",
+    "country": "GB",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Guerras y conflictos"
+    ],
+    "scope": "regional",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.middleeasteye.net/rss"
+    ]
+  },
+  {
+    "outlet_id": "bellingcat",
+    "name": "Bellingcat",
+    "website": "https://www.bellingcat.com",
+    "country": "NL",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Derechos humanos",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.bellingcat.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "the-conversation-news",
+    "name": "The Conversation",
+    "website": "https://theconversation.com",
+    "country": "AU",
+    "continent": "Oceanía",
+    "language": "en",
+    "categories": [
+      "Ciencia",
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://theconversation.com/global/articles.atom"
+    ]
+  },
+  {
+    "outlet_id": "el-pais",
+    "name": "El País",
+    "website": "https://elpais.com",
+    "country": "ES",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+    ]
+  },
+  {
+    "outlet_id": "el-mundo",
+    "name": "El Mundo",
+    "website": "https://www.elmundo.es",
+    "country": "ES",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"
+    ]
+  },
+  {
+    "outlet_id": "abc-es",
+    "name": "ABC",
+    "website": "https://www.abc.es",
+    "country": "ES",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.abc.es/rss/2.0/portada/"
+    ]
+  },
+  {
+    "outlet_id": "eldiario-es",
+    "name": "elDiario.es",
+    "website": "https://www.eldiario.es",
+    "country": "ES",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Derechos humanos"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.eldiario.es/rss/"
+    ]
+  },
+  {
+    "outlet_id": "la-vanguardia",
+    "name": "La Vanguardia",
+    "website": "https://www.lavanguardia.com",
+    "country": "ES",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.lavanguardia.com/rss/home.xml"
+    ]
+  },
+  {
+    "outlet_id": "publico-es",
+    "name": "Público",
+    "website": "https://www.publico.es",
+    "country": "ES",
+    "continent": "Europa",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.publico.es/rss/"
+    ]
+  },
+  {
+    "outlet_id": "le-monde",
+    "name": "Le Monde",
+    "website": "https://www.lemonde.fr",
+    "country": "FR",
+    "continent": "Europa",
+    "language": "fr",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.lemonde.fr/rss/une.xml"
+    ]
+  },
+  {
+    "outlet_id": "le-figaro",
+    "name": "Le Figaro",
+    "website": "https://www.lefigaro.fr",
+    "country": "FR",
+    "continent": "Europa",
+    "language": "fr",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+    ]
+  },
+  {
+    "outlet_id": "liberation",
+    "name": "Libération",
+    "website": "https://www.liberation.fr",
+    "country": "FR",
+    "continent": "Europa",
+    "language": "fr",
+    "categories": [
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.liberation.fr/arc/outboundfeeds/rss-all/"
+    ]
+  },
+  {
+    "outlet_id": "der-spiegel",
+    "name": "Der Spiegel",
+    "website": "https://www.spiegel.de",
+    "country": "DE",
+    "continent": "Europa",
+    "language": "de",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.spiegel.de/international/index.rss",
+      "https://www.spiegel.de/schlagzeilen/index.rss"
+    ]
+  },
+  {
+    "outlet_id": "die-zeit",
+    "name": "Die Zeit",
+    "website": "https://www.zeit.de",
+    "country": "DE",
+    "continent": "Europa",
+    "language": "de",
+    "categories": [
+      "Política",
+      "Cultura",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://newsfeed.zeit.de/index"
+    ]
+  },
+  {
+    "outlet_id": "faz",
+    "name": "Frankfurter Allgemeine",
+    "website": "https://www.faz.net",
+    "country": "DE",
+    "continent": "Europa",
+    "language": "de",
+    "categories": [
+      "Política",
+      "Economía"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.faz.net/rss/aktuell/"
+    ]
+  },
+  {
+    "outlet_id": "corriere-della-sera",
+    "name": "Corriere della Sera",
+    "website": "https://www.corriere.it",
+    "country": "IT",
+    "continent": "Europa",
+    "language": "it",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://xml2.corriereobjects.it/rss/homepage.xml"
+    ]
+  },
+  {
+    "outlet_id": "la-repubblica",
+    "name": "La Repubblica",
+    "website": "https://www.repubblica.it",
+    "country": "IT",
+    "continent": "Europa",
+    "language": "it",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.repubblica.it/rss/homepage/rss2.0.xml"
+    ]
+  },
+  {
+    "outlet_id": "publico-pt",
+    "name": "Público",
+    "website": "https://www.publico.pt",
+    "country": "PT",
+    "continent": "Europa",
+    "language": "pt",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://feeds.feedburner.com/PublicoRSS"
+    ]
+  },
+  {
+    "outlet_id": "politico-europe",
+    "name": "Politico Europe",
+    "website": "https://www.politico.eu",
+    "country": "BE",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://www.politico.eu/feed/"
+    ]
+  },
+  {
+    "outlet_id": "euobserver",
+    "name": "EUobserver",
+    "website": "https://euobserver.com",
+    "country": "BE",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://euobserver.com/rss"
+    ]
+  },
+  {
+    "outlet_id": "euractiv",
+    "name": "Euractiv",
+    "website": "https://www.euractiv.com",
+    "country": "BE",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Economía",
+      "Geopolítica"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://www.euractiv.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "irish-times",
+    "name": "The Irish Times",
+    "website": "https://www.irishtimes.com",
+    "country": "IE",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.irishtimes.com/cmlink/news-1.1319192"
+    ]
+  },
+  {
+    "outlet_id": "kyiv-independent",
+    "name": "Kyiv Independent",
+    "website": "https://kyivindependent.com",
+    "country": "UA",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://kyivindependent.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "ukrainska-pravda",
+    "name": "Ukrainska Pravda",
+    "website": "https://www.pravda.com.ua",
+    "country": "UA",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.pravda.com.ua/eng/rss/"
+    ]
+  },
+  {
+    "outlet_id": "meduza",
+    "name": "Meduza",
+    "website": "https://meduza.io",
+    "country": "LV",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica",
+      "Sociedad"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://meduza.io/rss/en/all"
+    ]
+  },
+  {
+    "outlet_id": "moscow-times",
+    "name": "The Moscow Times",
+    "website": "https://www.themoscowtimes.com",
+    "country": "RU",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica",
+      "Economía"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.themoscowtimes.com/rss/news"
+    ]
+  },
+  {
+    "outlet_id": "novaya-gazeta-europe",
+    "name": "Novaya Gazeta Europe",
+    "website": "https://novayagazeta.eu",
+    "country": "LV",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Derechos humanos",
+      "Guerras y conflictos"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://novayagazeta.eu/feed/rss/en"
+    ]
+  },
+  {
+    "outlet_id": "notes-from-poland",
+    "name": "Notes from Poland",
+    "website": "https://notesfrompoland.com",
+    "country": "PL",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://notesfrompoland.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "scmp",
+    "name": "South China Morning Post",
+    "website": "https://www.scmp.com",
+    "country": "HK",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Economía",
+      "Noticias generales"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://www.scmp.com/rss/91/feed"
+    ]
+  },
+  {
+    "outlet_id": "hkfp",
+    "name": "Hong Kong Free Press",
+    "website": "https://hongkongfp.com",
+    "country": "HK",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Derechos humanos",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://hongkongfp.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "china-daily",
+    "name": "China Daily",
+    "website": "https://www.chinadaily.com.cn",
+    "country": "CN",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Economía",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.chinadaily.com.cn/rss/world_rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "xinhua",
+    "name": "Xinhua",
+    "website": "https://english.news.cn",
+    "country": "CN",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "global-times",
+    "name": "Global Times",
+    "website": "https://www.globaltimes.cn",
+    "country": "CN",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.globaltimes.cn/rss/outbrain.xml"
+    ]
+  },
+  {
+    "outlet_id": "japan-times",
+    "name": "The Japan Times",
+    "website": "https://www.japantimes.co.jp",
+    "country": "JP",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Economía"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.japantimes.co.jp/feed/"
+    ]
+  },
+  {
+    "outlet_id": "nhk-world",
+    "name": "NHK World",
+    "website": "https://www3.nhk.or.jp/nhkworld/",
+    "country": "JP",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "asahi-shimbun",
+    "name": "The Asahi Shimbun",
+    "website": "https://www.asahi.com/ajw/",
+    "country": "JP",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "nikkei-asia",
+    "name": "Nikkei Asia",
+    "website": "https://asia.nikkei.com",
+    "country": "JP",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Economía",
+      "Geopolítica"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://asia.nikkei.com/rss/feed/nar"
+    ]
+  },
+  {
+    "outlet_id": "korea-herald",
+    "name": "The Korea Herald",
+    "website": "https://www.koreaherald.com",
+    "country": "KR",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Economía"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "korea-times",
+    "name": "The Korea Times",
+    "website": "https://www.koreatimes.co.kr",
+    "country": "KR",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "yonhap",
+    "name": "Yonhap",
+    "website": "https://en.yna.co.kr",
+    "country": "KR",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://en.yna.co.kr/RSS/news.xml"
+    ]
+  },
+  {
+    "outlet_id": "nk-news",
+    "name": "NK News",
+    "website": "https://www.nknews.org",
+    "country": "KR",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://www.nknews.org/feed/"
+    ]
+  },
+  {
+    "outlet_id": "taipei-times",
+    "name": "Taipei Times",
+    "website": "https://www.taipeitimes.com",
+    "country": "TW",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.taipeitimes.com/xml/index.rss"
+    ]
+  },
+  {
+    "outlet_id": "focus-taiwan",
+    "name": "Focus Taiwan",
+    "website": "https://focustaiwan.tw",
+    "country": "TW",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://focustaiwan.tw/rss"
+    ]
+  },
+  {
+    "outlet_id": "the-hindu",
+    "name": "The Hindu",
+    "website": "https://www.thehindu.com",
+    "country": "IN",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.thehindu.com/news/feeder/default.rss"
+    ]
+  },
+  {
+    "outlet_id": "times-of-india",
+    "name": "Times of India",
+    "website": "https://timesofindia.indiatimes.com",
+    "country": "IN",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms"
+    ]
+  },
+  {
+    "outlet_id": "indian-express",
+    "name": "Indian Express",
+    "website": "https://indianexpress.com",
+    "country": "IN",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://indianexpress.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "scroll-in",
+    "name": "Scroll.in",
+    "website": "https://scroll.in",
+    "country": "IN",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Sociedad",
+      "Política",
+      "Cultura"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://feeds.feedburner.com/ScrollinArticles.rss"
+    ]
+  },
+  {
+    "outlet_id": "dawn",
+    "name": "Dawn",
+    "website": "https://www.dawn.com",
+    "country": "PK",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.dawn.com/feeds/world/",
+      "https://www.dawn.com/feeds/home"
+    ]
+  },
+  {
+    "outlet_id": "express-tribune",
+    "name": "The Express Tribune",
+    "website": "https://tribune.com.pk",
+    "country": "PK",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://tribune.com.pk/feed/home"
+    ]
+  },
+  {
+    "outlet_id": "daily-star-bd",
+    "name": "The Daily Star",
+    "website": "https://www.thedailystar.net",
+    "country": "BD",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.thedailystar.net/frontpage/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "kathmandu-post",
+    "name": "Kathmandu Post",
+    "website": "https://kathmandupost.com",
+    "country": "NP",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://kathmandupost.com/rss"
+    ]
+  },
+  {
+    "outlet_id": "cna",
+    "name": "Channel News Asia",
+    "website": "https://www.channelnewsasia.com",
+    "country": "SG",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica",
+      "Economía"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml"
+    ]
+  },
+  {
+    "outlet_id": "straits-times",
+    "name": "The Straits Times",
+    "website": "https://www.straitstimes.com",
+    "country": "SG",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Economía"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.straitstimes.com/news/world/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "bangkok-post",
+    "name": "Bangkok Post",
+    "website": "https://www.bangkokpost.com",
+    "country": "TH",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Economía"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.bangkokpost.com/rss/data/topstories.xml"
+    ]
+  },
+  {
+    "outlet_id": "jakarta-post",
+    "name": "The Jakarta Post",
+    "website": "https://www.thejakartapost.com",
+    "country": "ID",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "malaysiakini",
+    "name": "Malaysiakini",
+    "website": "https://www.malaysiakini.com",
+    "country": "MY",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.malaysiakini.com/rss/en/news.rss"
+    ]
+  },
+  {
+    "outlet_id": "rappler",
+    "name": "Rappler",
+    "website": "https://www.rappler.com",
+    "country": "PH",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Derechos humanos",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.rappler.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "inquirer-ph",
+    "name": "Philippine Daily Inquirer",
+    "website": "https://www.inquirer.net",
+    "country": "PH",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://newsinfo.inquirer.net/feed"
+    ]
+  },
+  {
+    "outlet_id": "vnexpress",
+    "name": "VnExpress",
+    "website": "https://e.vnexpress.net",
+    "country": "VN",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Economía"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://e.vnexpress.net/rss/news.rss"
+    ]
+  },
+  {
+    "outlet_id": "the-irrawaddy",
+    "name": "The Irrawaddy",
+    "website": "https://www.irrawaddy.com",
+    "country": "MM",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Guerras y conflictos",
+      "Derechos humanos"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.irrawaddy.com/feed"
+    ]
+  },
+  {
+    "outlet_id": "tolonews",
+    "name": "TOLOnews",
+    "website": "https://tolonews.com",
+    "country": "AF",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Guerras y conflictos"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://tolonews.com/rss"
+    ]
+  },
+  {
+    "outlet_id": "eurasianet",
+    "name": "Eurasianet",
+    "website": "https://eurasianet.org",
+    "country": "US",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Política"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://eurasianet.org/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "asia-times",
+    "name": "Asia Times",
+    "website": "https://asiatimes.com",
+    "country": "HK",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Economía"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://asiatimes.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "haaretz",
+    "name": "Haaretz",
+    "website": "https://www.haaretz.com",
+    "country": "IL",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica",
+      "Guerras y conflictos"
+    ],
+    "scope": "national",
+    "subregion": "Oriente Medio"
+  },
+  {
+    "outlet_id": "times-of-israel",
+    "name": "The Times of Israel",
+    "website": "https://www.timesofisrael.com",
+    "country": "IL",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Guerras y conflictos"
+    ],
+    "scope": "national",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.timesofisrael.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "jerusalem-post",
+    "name": "The Jerusalem Post",
+    "website": "https://www.jpost.com",
+    "country": "IL",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Guerras y conflictos"
+    ],
+    "scope": "national",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"
+    ]
+  },
+  {
+    "outlet_id": "wafa",
+    "name": "WAFA",
+    "website": "https://english.wafa.ps",
+    "country": "PS",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Guerras y conflictos",
+      "Derechos humanos"
+    ],
+    "scope": "national",
+    "subregion": "Oriente Medio"
+  },
+  {
+    "outlet_id": "palestine-chronicle",
+    "name": "Palestine Chronicle",
+    "website": "https://www.palestinechronicle.com",
+    "country": "PS",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Derechos humanos",
+      "Política"
+    ],
+    "scope": "regional",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.palestinechronicle.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "arab-news",
+    "name": "Arab News",
+    "website": "https://www.arabnews.com",
+    "country": "SA",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica",
+      "Economía"
+    ],
+    "scope": "regional",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.arabnews.com/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "al-arabiya",
+    "name": "Al Arabiya",
+    "website": "https://english.alarabiya.net",
+    "country": "AE",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Noticias generales"
+    ],
+    "scope": "regional",
+    "subregion": "Oriente Medio"
+  },
+  {
+    "outlet_id": "the-national-ae",
+    "name": "The National",
+    "website": "https://www.thenationalnews.com",
+    "country": "AE",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Geopolítica",
+      "Economía"
+    ],
+    "scope": "regional",
+    "subregion": "Oriente Medio"
+  },
+  {
+    "outlet_id": "gulf-news",
+    "name": "Gulf News",
+    "website": "https://gulfnews.com",
+    "country": "AE",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Economía"
+    ],
+    "scope": "regional",
+    "subregion": "Oriente Medio"
+  },
+  {
+    "outlet_id": "tehran-times",
+    "name": "Tehran Times",
+    "website": "https://www.tehrantimes.com",
+    "country": "IR",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.tehrantimes.com/rss"
+    ]
+  },
+  {
+    "outlet_id": "irna",
+    "name": "IRNA",
+    "website": "https://en.irna.ir",
+    "country": "IR",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://en.irna.ir/rss"
+    ]
+  },
+  {
+    "outlet_id": "rudaw",
+    "name": "Rudaw",
+    "website": "https://www.rudaw.net/english",
+    "country": "IQ",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Guerras y conflictos"
+    ],
+    "scope": "regional",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.rudaw.net/english/rss"
+    ]
+  },
+  {
+    "outlet_id": "lorient-today",
+    "name": "L'Orient Today",
+    "website": "https://today.lorientlejour.com",
+    "country": "LB",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "subregion": "Oriente Medio"
+  },
+  {
+    "outlet_id": "syria-direct",
+    "name": "Syria Direct",
+    "website": "https://syriadirect.org",
+    "country": "SY",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Sociedad",
+      "Derechos humanos"
+    ],
+    "scope": "national",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://syriadirect.org/feed/"
+    ]
+  },
+  {
+    "outlet_id": "hurriyet-daily-news",
+    "name": "Hürriyet Daily News",
+    "website": "https://www.hurriyetdailynews.com",
+    "country": "TR",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.hurriyetdailynews.com/rss/news"
+    ]
+  },
+  {
+    "outlet_id": "anadolu-agency",
+    "name": "Anadolu Agency",
+    "website": "https://www.aa.com.tr/en",
+    "country": "TR",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Noticias generales"
+    ],
+    "scope": "global",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.aa.com.tr/en/rss/default?cat=world"
+    ]
+  },
+  {
+    "outlet_id": "middle-east-monitor",
+    "name": "Middle East Monitor",
+    "website": "https://www.middleeastmonitor.com",
+    "country": "GB",
+    "continent": "Asia",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Guerras y conflictos"
+    ],
+    "scope": "regional",
+    "subregion": "Oriente Medio",
+    "rss_hints": [
+      "https://www.middleeastmonitor.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "allafrica",
+    "name": "AllAfrica",
+    "website": "https://allafrica.com",
+    "country": "ZA",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
+    ]
+  },
+  {
+    "outlet_id": "africanews",
+    "name": "Africanews",
+    "website": "https://www.africanews.com",
+    "country": "CG",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://www.africanews.com/feed/rss"
+    ]
+  },
+  {
+    "outlet_id": "the-africa-report",
+    "name": "The Africa Report",
+    "website": "https://www.theafricareport.com",
+    "country": "FR",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Economía",
+      "Geopolítica"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://www.theafricareport.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "daily-maverick",
+    "name": "Daily Maverick",
+    "website": "https://www.dailymaverick.co.za",
+    "country": "ZA",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Economía"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.dailymaverick.co.za/dmrss/"
+    ]
+  },
+  {
+    "outlet_id": "mail-and-guardian",
+    "name": "Mail & Guardian",
+    "website": "https://mg.co.za",
+    "country": "ZA",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Cultura"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://mg.co.za/feed/"
+    ]
+  },
+  {
+    "outlet_id": "news24",
+    "name": "News24",
+    "website": "https://www.news24.com",
+    "country": "ZA",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "premium-times",
+    "name": "Premium Times",
+    "website": "https://www.premiumtimesng.com",
+    "country": "NG",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.premiumtimesng.com/feed"
+    ]
+  },
+  {
+    "outlet_id": "the-punch",
+    "name": "The Punch",
+    "website": "https://punchng.com",
+    "country": "NG",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://punchng.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "daily-trust",
+    "name": "Daily Trust",
+    "website": "https://dailytrust.com",
+    "country": "NG",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://dailytrust.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "nation-ke",
+    "name": "Nation",
+    "website": "https://nation.africa",
+    "country": "KE",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "regional"
+  },
+  {
+    "outlet_id": "the-eastafrican",
+    "name": "The EastAfrican",
+    "website": "https://www.theeastafrican.co.ke",
+    "country": "KE",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Economía",
+      "Política"
+    ],
+    "scope": "regional"
+  },
+  {
+    "outlet_id": "addis-standard",
+    "name": "Addis Standard",
+    "website": "https://addisstandard.com",
+    "country": "ET",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Guerras y conflictos",
+      "Derechos humanos"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://addisstandard.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "sudan-tribune",
+    "name": "Sudan Tribune",
+    "website": "https://sudantribune.com",
+    "country": "SD",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://sudantribune.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "radio-dabanga",
+    "name": "Radio Dabanga",
+    "website": "https://www.dabangasudan.org",
+    "country": "SD",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Derechos humanos"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.dabangasudan.org/en/feed"
+    ]
+  },
+  {
+    "outlet_id": "ahram-online",
+    "name": "Ahram Online",
+    "website": "https://english.ahram.org.eg",
+    "country": "EG",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "morocco-world-news",
+    "name": "Morocco World News",
+    "website": "https://www.moroccoworldnews.com",
+    "country": "MA",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.moroccoworldnews.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "the-namibian",
+    "name": "The Namibian",
+    "website": "https://www.namibian.com.na",
+    "country": "NA",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.namibian.com.na/feed/"
+    ]
+  },
+  {
+    "outlet_id": "new-zimbabwe",
+    "name": "New Zimbabwe",
+    "website": "https://www.newzimbabwe.com",
+    "country": "ZW",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.newzimbabwe.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "the-continent",
+    "name": "The Continent",
+    "website": "https://www.thecontinent.org",
+    "country": "ZA",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Sociedad",
+      "Política"
+    ],
+    "scope": "regional"
+  },
+  {
+    "outlet_id": "african-arguments",
+    "name": "African Arguments",
+    "website": "https://africanarguments.org",
+    "country": "GB",
+    "continent": "África",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Geopolítica"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://africanarguments.org/feed/"
+    ]
+  },
+  {
+    "outlet_id": "clarin",
+    "name": "Clarín",
+    "website": "https://www.clarin.com",
+    "country": "AR",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.clarin.com/rss/lo-ultimo/"
+    ]
+  },
+  {
+    "outlet_id": "la-nacion-ar",
+    "name": "La Nación",
+    "website": "https://www.lanacion.com.ar",
+    "country": "AR",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Economía",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.lanacion.com.ar/arc/outboundfeeds/rss/"
+    ]
+  },
+  {
+    "outlet_id": "pagina12",
+    "name": "Página/12",
+    "website": "https://www.pagina12.com.ar",
+    "country": "AR",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Cultura"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.pagina12.com.ar/rss/portada"
+    ]
+  },
+  {
+    "outlet_id": "infobae",
+    "name": "Infobae",
+    "website": "https://www.infobae.com",
+    "country": "AR",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://www.infobae.com/arc/outboundfeeds/rss/"
+    ]
+  },
+  {
+    "outlet_id": "folha",
+    "name": "Folha de S.Paulo",
+    "website": "https://www.folha.uol.com.br",
+    "country": "BR",
+    "continent": "América del Sur",
+    "language": "pt",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Economía"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
+    ]
+  },
+  {
+    "outlet_id": "o-globo",
+    "name": "O Globo",
+    "website": "https://oglobo.globo.com",
+    "country": "BR",
+    "continent": "América del Sur",
+    "language": "pt",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "agencia-brasil",
+    "name": "Agência Brasil",
+    "website": "https://agenciabrasil.ebc.com.br",
+    "country": "BR",
+    "continent": "América del Sur",
+    "language": "pt",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
+    ]
+  },
+  {
+    "outlet_id": "brasil-de-fato",
+    "name": "Brasil de Fato",
+    "website": "https://www.brasildefato.com.br",
+    "country": "BR",
+    "continent": "América del Sur",
+    "language": "pt",
+    "categories": [
+      "Política",
+      "Movimientos sociales",
+      "Derechos humanos"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.brasildefato.com.br/rss2.xml"
+    ]
+  },
+  {
+    "outlet_id": "el-mercurio",
+    "name": "El Mercurio",
+    "website": "https://www.emol.com",
+    "country": "CL",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Economía"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "la-tercera",
+    "name": "La Tercera",
+    "website": "https://www.latercera.com",
+    "country": "CL",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.latercera.com/arc/outboundfeeds/rss/"
+    ]
+  },
+  {
+    "outlet_id": "ciper",
+    "name": "CIPER",
+    "website": "https://www.ciperchile.cl",
+    "country": "CL",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Derechos humanos"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.ciperchile.cl/feed/"
+    ]
+  },
+  {
+    "outlet_id": "el-tiempo",
+    "name": "El Tiempo",
+    "website": "https://www.eltiempo.com",
+    "country": "CO",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.eltiempo.com/rss/mundo.xml"
+    ]
+  },
+  {
+    "outlet_id": "el-espectador",
+    "name": "El Espectador",
+    "website": "https://www.elespectador.com",
+    "country": "CO",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.elespectador.com/arc/outboundfeeds/rss/"
+    ]
+  },
+  {
+    "outlet_id": "la-silla-vacia",
+    "name": "La Silla Vacía",
+    "website": "https://www.lasillavacia.com",
+    "country": "CO",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.lasillavacia.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "el-comercio-pe",
+    "name": "El Comercio",
+    "website": "https://elcomercio.pe",
+    "country": "PE",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://elcomercio.pe/arc/outboundfeeds/rss/"
+    ]
+  },
+  {
+    "outlet_id": "la-republica-pe",
+    "name": "La República",
+    "website": "https://larepublica.pe",
+    "country": "PE",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "ojo-publico",
+    "name": "OjoPúblico",
+    "website": "https://ojo-publico.com",
+    "country": "PE",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Derechos humanos",
+      "Medioambiente",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://ojo-publico.com/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "primicias",
+    "name": "Primicias",
+    "website": "https://www.primicias.ec",
+    "country": "EC",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Economía",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.primicias.ec/feed/"
+    ]
+  },
+  {
+    "outlet_id": "el-universo",
+    "name": "El Universo",
+    "website": "https://www.eluniverso.com",
+    "country": "EC",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.eluniverso.com/arc/outboundfeeds/rss/"
+    ]
+  },
+  {
+    "outlet_id": "el-deber",
+    "name": "El Deber",
+    "website": "https://eldeber.com.bo",
+    "country": "BO",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "el-pais-uy",
+    "name": "El País Uruguay",
+    "website": "https://www.elpais.com.uy",
+    "country": "UY",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.elpais.com.uy/rss/"
+    ]
+  },
+  {
+    "outlet_id": "la-diaria",
+    "name": "la diaria",
+    "website": "https://ladiaria.com.uy",
+    "country": "UY",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Cultura"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://ladiaria.com.uy/feeds/articulos/"
+    ]
+  },
+  {
+    "outlet_id": "abc-color",
+    "name": "ABC Color",
+    "website": "https://www.abc.com.py",
+    "country": "PY",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.abc.com.py/arc/outboundfeeds/rss/"
+    ]
+  },
+  {
+    "outlet_id": "efecto-cocuyo",
+    "name": "Efecto Cocuyo",
+    "website": "https://efectococuyo.com",
+    "country": "VE",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Derechos humanos",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://efectococuyo.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "el-nacional-ve",
+    "name": "El Nacional",
+    "website": "https://www.elnacional.com",
+    "country": "VE",
+    "continent": "América del Sur",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.elnacional.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "el-faro",
+    "name": "El Faro",
+    "website": "https://elfaro.net",
+    "country": "SV",
+    "continent": "América Central",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Derechos humanos",
+      "Migración"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://elfaro.net/es/rss/"
+    ]
+  },
+  {
+    "outlet_id": "prensa-libre",
+    "name": "Prensa Libre",
+    "website": "https://www.prensalibre.com",
+    "country": "GT",
+    "continent": "América Central",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.prensalibre.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "confidencial",
+    "name": "Confidencial",
+    "website": "https://confidencial.digital",
+    "country": "NI",
+    "continent": "América Central",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Derechos humanos"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://confidencial.digital/feed/"
+    ]
+  },
+  {
+    "outlet_id": "la-nacion-cr",
+    "name": "La Nación Costa Rica",
+    "website": "https://www.nacion.com",
+    "country": "CR",
+    "continent": "América Central",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.nacion.com/arc/outboundfeeds/rss/"
+    ]
+  },
+  {
+    "outlet_id": "la-prensa-pa",
+    "name": "La Prensa Panamá",
+    "website": "https://www.prensa.com",
+    "country": "PA",
+    "continent": "América Central",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.prensa.com/arc/outboundfeeds/rss/"
+    ]
+  },
+  {
+    "outlet_id": "14ymedio",
+    "name": "14ymedio",
+    "website": "https://www.14ymedio.com",
+    "country": "CU",
+    "continent": "América Central",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.14ymedio.com/rss/"
+    ]
+  },
+  {
+    "outlet_id": "granma",
+    "name": "Granma",
+    "website": "https://www.granma.cu",
+    "country": "CU",
+    "continent": "América Central",
+    "language": "es",
+    "categories": [
+      "Política",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.granma.cu/feed"
+    ]
+  },
+  {
+    "outlet_id": "diario-libre",
+    "name": "Diario Libre",
+    "website": "https://www.diariolibre.com",
+    "country": "DO",
+    "continent": "América Central",
+    "language": "es",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.diariolibre.com/rss/portada.xml"
+    ]
+  },
+  {
+    "outlet_id": "the-gleaner",
+    "name": "The Gleaner",
+    "website": "https://jamaica-gleaner.com",
+    "country": "JM",
+    "continent": "América Central",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://jamaica-gleaner.com/feed/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "mercopress",
+    "name": "MercoPress",
+    "website": "https://en.mercopress.com",
+    "country": "UY",
+    "continent": "América del Sur",
+    "language": "en",
+    "categories": [
+      "Geopolítica",
+      "Economía",
+      "Política"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://en.mercopress.com/rss/"
+    ]
+  },
+  {
+    "outlet_id": "cbc-news",
+    "name": "CBC News",
+    "website": "https://www.cbc.ca/news",
+    "country": "CA",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.cbc.ca/webfeed/rss/rss-topstories",
+      "https://www.cbc.ca/webfeed/rss/rss-world"
+    ]
+  },
+  {
+    "outlet_id": "globe-and-mail",
+    "name": "The Globe and Mail",
+    "website": "https://www.theglobeandmail.com",
+    "country": "CA",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Economía",
+      "Política"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "national-post",
+    "name": "National Post",
+    "website": "https://nationalpost.com",
+    "country": "CA",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Noticias generales"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://nationalpost.com/feed"
+    ]
+  },
+  {
+    "outlet_id": "toronto-star",
+    "name": "Toronto Star",
+    "website": "https://www.thestar.com",
+    "country": "CA",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "national"
+  },
+  {
+    "outlet_id": "radio-canada",
+    "name": "Radio-Canada",
+    "website": "https://ici.radio-canada.ca",
+    "country": "CA",
+    "continent": "América del Norte",
+    "language": "fr",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://ici.radio-canada.ca/rss/4159"
+    ]
+  },
+  {
+    "outlet_id": "politico-us",
+    "name": "Politico",
+    "website": "https://www.politico.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://rss.politico.com/politics-news.xml"
+    ]
+  },
+  {
+    "outlet_id": "axios",
+    "name": "Axios",
+    "website": "https://www.axios.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Tecnología",
+      "Economía"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://api.axios.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "vox",
+    "name": "Vox",
+    "website": "https://www.vox.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Cultura"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.vox.com/rss/index.xml"
+    ]
+  },
+  {
+    "outlet_id": "propublica",
+    "name": "ProPublica",
+    "website": "https://www.propublica.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Sociedad",
+      "Derechos humanos"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.propublica.org/feeds/propublica/main"
+    ]
+  },
+  {
+    "outlet_id": "pbs-newshour",
+    "name": "PBS NewsHour",
+    "website": "https://www.pbs.org/newshour",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.pbs.org/newshour/feeds/rss/headlines"
+    ]
+  },
+  {
+    "outlet_id": "the-atlantic",
+    "name": "The Atlantic",
+    "website": "https://www.theatlantic.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Cultura",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.theatlantic.com/feed/all/"
+    ]
+  },
+  {
+    "outlet_id": "abc-australia",
+    "name": "ABC News Australia",
+    "website": "https://www.abc.net.au/news",
+    "country": "AU",
+    "continent": "Oceanía",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política",
+      "Geopolítica"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.abc.net.au/news/feed/2942460/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "sbs-news",
+    "name": "SBS News",
+    "website": "https://www.sbs.com.au/news",
+    "country": "AU",
+    "continent": "Oceanía",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Sociedad",
+      "Migración"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.sbs.com.au/news/feed"
+    ]
+  },
+  {
+    "outlet_id": "smh",
+    "name": "The Sydney Morning Herald",
+    "website": "https://www.smh.com.au",
+    "country": "AU",
+    "continent": "Oceanía",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.smh.com.au/rss/feed.xml"
+    ]
+  },
+  {
+    "outlet_id": "the-age",
+    "name": "The Age",
+    "website": "https://www.theage.com.au",
+    "country": "AU",
+    "continent": "Oceanía",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.theage.com.au/rss/feed.xml"
+    ]
+  },
+  {
+    "outlet_id": "rnz",
+    "name": "RNZ",
+    "website": "https://www.rnz.co.nz",
+    "country": "NZ",
+    "continent": "Oceanía",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.rnz.co.nz/rss/world.xml",
+      "https://www.rnz.co.nz/rss/national.xml"
+    ]
+  },
+  {
+    "outlet_id": "nz-herald",
+    "name": "New Zealand Herald",
+    "website": "https://www.nzherald.co.nz",
+    "country": "NZ",
+    "continent": "Oceanía",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Política"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/curated/78/?outputType=xml"
+    ]
+  },
+  {
+    "outlet_id": "fiji-times",
+    "name": "Fiji Times",
+    "website": "https://www.fijitimes.com.fj",
+    "country": "FJ",
+    "continent": "Oceanía",
+    "language": "en",
+    "categories": [
+      "Noticias generales",
+      "Sociedad"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.fijitimes.com.fj/feed/"
+    ]
+  },
+  {
+    "outlet_id": "noticias-onu",
+    "name": "Noticias ONU",
+    "website": "https://news.un.org/es/",
+    "country": "INT",
+    "continent": "Global",
+    "language": "es",
+    "categories": [
+      "Derechos humanos",
+      "Geopolítica",
+      "Sociedad"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://news.un.org/feed/subscribe/es/news/all/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "hrw",
+    "name": "Human Rights Watch",
+    "website": "https://www.hrw.org",
+    "country": "US",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Derechos humanos",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.hrw.org/rss/news"
+    ]
+  },
+  {
+    "outlet_id": "amnesty",
+    "name": "Amnistía Internacional",
+    "website": "https://www.amnesty.org",
+    "country": "GB",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Derechos humanos",
+      "Movimientos sociales"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.amnesty.org/en/feed/"
+    ]
+  },
+  {
+    "outlet_id": "unhcr",
+    "name": "ACNUR",
+    "website": "https://www.unhcr.org",
+    "country": "CH",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Migración",
+      "Derechos humanos"
+    ],
+    "scope": "global"
+  },
+  {
+    "outlet_id": "reliefweb",
+    "name": "ReliefWeb",
+    "website": "https://reliefweb.int",
+    "country": "INT",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Guerras y conflictos",
+      "Derechos humanos",
+      "Migración"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://reliefweb.int/updates/rss.xml"
+    ]
+  },
+  {
+    "outlet_id": "ilo",
+    "name": "OIT",
+    "website": "https://www.ilo.org",
+    "country": "CH",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Economía",
+      "Sociedad",
+      "Derechos humanos"
+    ],
+    "scope": "global"
+  },
+  {
+    "outlet_id": "unicef",
+    "name": "UNICEF",
+    "website": "https://www.unicef.org",
+    "country": "INT",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Derechos humanos",
+      "Sociedad"
+    ],
+    "scope": "global"
+  },
+  {
+    "outlet_id": "opendemocracy",
+    "name": "openDemocracy",
+    "website": "https://www.opendemocracy.net",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Derechos humanos",
+      "Movimientos sociales"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.opendemocracy.net/en/rss/"
+    ]
+  },
+  {
+    "outlet_id": "jacobin-us",
+    "name": "Jacobin",
+    "website": "https://jacobin.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Movimientos sociales",
+      "Economía"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://jacobin.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "democracy-now",
+    "name": "Democracy Now!",
+    "website": "https://www.democracynow.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Política",
+      "Movimientos sociales",
+      "Derechos humanos"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.democracynow.org/democracynow.rss"
+    ]
+  },
+  {
+    "outlet_id": "mongabay-news",
+    "name": "Mongabay",
+    "website": "https://news.mongabay.com",
+    "country": "US",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Medioambiente",
+      "Ciencia"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://news.mongabay.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "dialogue-earth",
+    "name": "Dialogue Earth",
+    "website": "https://dialogue.earth",
+    "country": "GB",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Medioambiente",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://dialogue.earth/en/feed/"
+    ]
+  },
+  {
+    "outlet_id": "climate-home-news",
+    "name": "Climate Home News",
+    "website": "https://www.climatechangenews.com",
+    "country": "GB",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Medioambiente",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.climatechangenews.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "rest-of-world-news",
+    "name": "Rest of World",
+    "website": "https://restofworld.org",
+    "country": "US",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Tecnología",
+      "Sociedad",
+      "Geopolítica"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://restofworld.org/feed/latest/"
+    ]
+  },
+  {
+    "outlet_id": "rsf",
+    "name": "Reporteros Sin Fronteras",
+    "website": "https://rsf.org",
+    "country": "FR",
+    "continent": "Global",
+    "language": "en",
+    "categories": [
+      "Derechos humanos",
+      "Sociedad"
+    ],
+    "scope": "global"
+  },
+  {
+    "outlet_id": "quanta-news",
+    "name": "Quanta Magazine",
+    "website": "https://www.quantamagazine.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Ciencia",
+      "Inteligencia artificial"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.quantamagazine.org/feed/"
+    ]
+  },
+  {
+    "outlet_id": "scientific-american",
+    "name": "Scientific American",
+    "website": "https://www.scientificamerican.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Ciencia",
+      "Medioambiente"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://rss.sciam.com/ScientificAmerican-Global"
+    ]
+  },
+  {
+    "outlet_id": "nature-news",
+    "name": "Nature News",
+    "website": "https://www.nature.com/news",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Ciencia"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.nature.com/nature.rss"
+    ]
+  },
+  {
+    "outlet_id": "science-mag",
+    "name": "Science",
+    "website": "https://www.science.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Ciencia"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.science.org/rss/news_current.xml"
+    ]
+  },
+  {
+    "outlet_id": "sciencedaily",
+    "name": "ScienceDaily",
+    "website": "https://www.sciencedaily.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Ciencia",
+      "Tecnología"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.sciencedaily.com/rss/all.xml"
+    ]
+  },
+  {
+    "outlet_id": "phys-org",
+    "name": "Phys.org",
+    "website": "https://phys.org",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Ciencia",
+      "Tecnología"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://phys.org/rss-feed/"
+    ]
+  },
+  {
+    "outlet_id": "new-scientist",
+    "name": "New Scientist",
+    "website": "https://www.newscientist.com",
+    "country": "GB",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Ciencia",
+      "Tecnología"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.newscientist.com/feed/home/"
+    ]
+  },
+  {
+    "outlet_id": "mit-tech-review-news",
+    "name": "MIT Technology Review",
+    "website": "https://www.technologyreview.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Tecnología",
+      "Inteligencia artificial"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.technologyreview.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "ars-technica",
+    "name": "Ars Technica",
+    "website": "https://arstechnica.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Tecnología",
+      "Ciencia",
+      "Inteligencia artificial"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://feeds.arstechnica.com/arstechnica/index"
+    ]
+  },
+  {
+    "outlet_id": "wired",
+    "name": "Wired",
+    "website": "https://www.wired.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Tecnología",
+      "Inteligencia artificial",
+      "Cultura"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.wired.com/feed/rss"
+    ]
+  },
+  {
+    "outlet_id": "techcrunch",
+    "name": "TechCrunch",
+    "website": "https://techcrunch.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Tecnología",
+      "Inteligencia artificial",
+      "Economía"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://techcrunch.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "the-verge",
+    "name": "The Verge",
+    "website": "https://www.theverge.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Tecnología",
+      "Inteligencia artificial"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.theverge.com/rss/index.xml"
+    ]
+  },
+  {
+    "outlet_id": "ieee-spectrum-news",
+    "name": "IEEE Spectrum",
+    "website": "https://spectrum.ieee.org",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Tecnología",
+      "Inteligencia artificial"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://spectrum.ieee.org/feeds/feed.rss"
+    ]
+  },
+  {
+    "outlet_id": "venturebeat",
+    "name": "VentureBeat",
+    "website": "https://venturebeat.com",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Inteligencia artificial",
+      "Tecnología"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://venturebeat.com/feed/"
+    ]
+  },
+  {
+    "outlet_id": "404-media",
+    "name": "404 Media",
+    "website": "https://www.404media.co",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Tecnología",
+      "Sociedad"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.404media.co/rss/"
+    ]
+  },
+  {
+    "outlet_id": "xataka-mx",
+    "name": "Xataka México",
+    "website": "https://www.xataka.com.mx",
+    "country": "MX",
+    "continent": "América del Norte",
+    "language": "es",
+    "categories": [
+      "Tecnología",
+      "Inteligencia artificial",
+      "Ciencia"
+    ],
+    "scope": "national",
+    "rss_hints": [
+      "https://www.xataka.com.mx/feedburner.xml"
+    ]
+  },
+  {
+    "outlet_id": "nasa",
+    "name": "NASA",
+    "website": "https://www.nasa.gov",
+    "country": "US",
+    "continent": "América del Norte",
+    "language": "en",
+    "categories": [
+      "Ciencia",
+      "Tecnología"
+    ],
+    "scope": "global",
+    "rss_hints": [
+      "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+    ]
+  },
+  {
+    "outlet_id": "esa",
+    "name": "ESA",
+    "website": "https://www.esa.int",
+    "country": "FR",
+    "continent": "Europa",
+    "language": "en",
+    "categories": [
+      "Ciencia",
+      "Tecnología"
+    ],
+    "scope": "regional",
+    "rss_hints": [
+      "https://www.esa.int/rssfeed/Our_Activities/Space_News"
+    ]
+  }
+]

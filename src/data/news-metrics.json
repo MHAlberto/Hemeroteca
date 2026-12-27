@@ -1,0 +1,191 @@
+{
+  "checked_at": "2026-12-27T13:42:10Z",
+  "last_success_at": "2026-12-27T13:42:10Z",
+  "last_content_change_at": "2026-12-27T13:42:10Z",
+  "sources_registered": 279,
+  "sources_active": 187,
+  "sources_pending": 0,
+  "sources_queried": 25,
+  "sources_skipped_frequency": 0,
+  "sources_skipped_rollout": 162,
+  "sources_suspended": 0,
+  "http_200": 13,
+  "http_304": 11,
+  "http_403": 0,
+  "http_404": 0,
+  "http_410": 0,
+  "http_429": 0,
+  "network_errors": 0,
+  "security_errors": 0,
+  "robots_disallowed": 0,
+  "circuit_open_skips": 1,
+  "articles_new": 1,
+  "articles_duplicate": 245,
+  "bytes_downloaded": 734179,
+  "robots_fetches": 0,
+  "duration_seconds": 17.33,
+  "avg_ms_per_source": 2058.9,
+  "deploy_needed": true,
+  "top_domains": {
+    "bbc": {
+      "queries": 4,
+      "http_200": 4,
+      "http_304": 0,
+      "errors": 0,
+      "bytes": 17230,
+      "total_ms": 20490
+    },
+    "oem": {
+      "queries": 2,
+      "http_200": 2,
+      "http_304": 0,
+      "errors": 0,
+      "bytes": 31693,
+      "total_ms": 4863
+    },
+    "aljazeera.com": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 1048
+    },
+    "contralinea.com.mx": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 1725
+    },
+    "digitalguerrero.com.mx": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 1225
+    },
+    "eleconomista.com.mx": {
+      "queries": 1,
+      "http_200": 1,
+      "http_304": 0,
+      "errors": 0,
+      "bytes": 177855,
+      "total_ms": 1164
+    },
+    "elfinanciero.com.mx": {
+      "queries": 1,
+      "http_200": 1,
+      "http_304": 0,
+      "errors": 0,
+      "bytes": 168216,
+      "total_ms": 957
+    },
+    "elsiglodetorreon.com.mx": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 1033
+    },
+    "enfoqueinformativo.mx": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 1459
+    },
+    "excelsior.com.mx": {
+      "queries": 1,
+      "http_200": 1,
+      "http_304": 0,
+      "errors": 0,
+      "bytes": 99878,
+      "total_ms": 1702
+    },
+    "expansion.mx": {
+      "queries": 1,
+      "http_200": 1,
+      "http_304": 0,
+      "errors": 0,
+      "bytes": 97330,
+      "total_ms": 1609
+    },
+    "heraldodemexico.com.mx": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 1112
+    },
+    "jornada.com.mx": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 1566
+    },
+    "letraslibres.com": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 3484
+    },
+    "nexos.com.mx": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 1020
+    },
+    "piedepagina.mx": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 0,
+      "errors": 1,
+      "bytes": 0,
+      "total_ms": 0
+    },
+    "reforma.com": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 1185
+    },
+    "suracapulco.mx": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 1163
+    },
+    "vanguardia.com.mx": {
+      "queries": 1,
+      "http_200": 1,
+      "http_304": 0,
+      "errors": 0,
+      "bytes": 35999,
+      "total_ms": 1637
+    },
+    "xataka.com.mx": {
+      "queries": 1,
+      "http_200": 1,
+      "http_304": 0,
+      "errors": 0,
+      "bytes": 59189,
+      "total_ms": 1246
+    }
+  }
+}

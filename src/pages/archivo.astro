@@ -1,12 +1,22 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 import publicationsData from '../data/publications.json';
 import articlesData from '../data/articles.json';
+import newsData from '../data/news.json';
+import newsSourcesData from '../data/news-sources.json';
+import { languageLabel } from '../lib/news';
 import {
   CATEGORIES,
   type ArticlesHistoryPayload,
   type Publication,
 } from '../types/publication';
+import {
+  NEWS_CATEGORIES,
+  type NewsFrontendPayload,
+  type NewsSource,
+} from '../types/news';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL
@@ -17,7 +27,8 @@ const spanishCollator = new Intl.Collator('es', {
   numeric: true,
 });
 
-function resolveFavicon(favicon: string): string {
+function resolveFavicon(favicon?: string | null): string {
+  if (!favicon) return '';
   if (favicon.startsWith('http://') || favicon.startsWith('https://')) {
     return favicon;
   }
@@ -61,143 +72,172 @@ const timeFormatter = new Intl.DateTimeFormat('es-MX', {
 });
 
 const pubs = publicationsData as Publication[];
-const pubsById = new Map<string, Publication>();
-for (const pub of pubs) {
-  pubsById.set(pub.id, pub);
-}
-
+const pubsById = new Map(pubs.map((p) => [p.id, p]));
 const history = articlesData as ArticlesHistoryPayload;
 
-const archivePubMeta: Record<
-  string,
-  { name: string; url: string; favicon: string; categories: string[]; language: string }
-> = {};
-for (const pub of pubs) {
-  archivePubMeta[pub.id] = {
-    name: pub.name,
-    url: pub.url,
-    favicon: resolveFavicon(pub.favicon),
-    categories: pub.categories,
-    language: pub.language,
-  };
+const newsPayload = newsData as NewsFrontendPayload;
+const newsSources = newsSourcesData as NewsSource[];
+const newsSourceById = new Map(newsSources.map((s) => [s.id, s]));
+
+interface ArchiveSourceMeta {
+  kind: 'revista' | 'noticia';
+  name: string;
+  favicon: string;
+  language: string;
 }
+
+const sourceMeta: Record<string, ArchiveSourceMeta> = {};
+const journalOptions = new Map<string, string>();
+const newsOptions = new Map<string, string>();
 
 const dayLabels: Record<string, string> = {};
 const dayOptionLabels: Record<string, string> = {};
 const dayCounts = new Map<string, number>();
-const categoryArticleCounts = new Map<string, number>();
-const activePubIds = new Set<string>();
+const categoryCounts = new Map<string, number>();
+const languageSet = new Set<string>();
 
-const preparedArticles = [...(history.articles ?? [])]
-  .sort((a, b) => new Date(b.published_at).getTime() - new Date(a.published_at).getTime())
-  .map((art) => {
-    const pub = pubsById.get(art.publication_id);
-    const date = new Date(art.published_at);
-    const dayKey = Number.isNaN(date.getTime()) ? 'sin-fecha' : dayKeyFormatter.format(date);
+interface UnifiedArchiveItem {
+  id: string;
+  kind: 'revista' | 'noticia';
+  sourceKey: string;
+  title: string;
+  url: string;
+  categories: string[];
+  language: string;
+  publishedAt: string;
+  dayKey: string;
+  timeLabel: string;
+  searchBlob: string;
+}
 
-    if (!dayLabels[dayKey] && !Number.isNaN(date.getTime())) {
-      dayLabels[dayKey] = dayHeadingFormatter.format(date);
-      dayOptionLabels[dayKey] = dayOptionFormatter.format(date);
-    }
-    dayCounts.set(dayKey, (dayCounts.get(dayKey) ?? 0) + 1);
-    activePubIds.add(art.publication_id);
+const preparedItems: UnifiedArchiveItem[] = [];
 
-    if (pub) {
-      for (const cat of pub.categories) {
-        categoryArticleCounts.set(cat, (categoryArticleCounts.get(cat) ?? 0) + 1);
-      }
-    }
+// 1. Artículos históricos de revistas
+for (const art of history.articles ?? []) {
+  const pub = pubsById.get(art.publication_id);
+  const sourceKey = `revista:${art.publication_id}`;
+  const sourceName = pub?.name ?? art.publication_id;
+  const lang = pub?.language ?? 'Español';
+  const cats = pub?.categories?.length ? pub.categories : ['Multidisciplinario'];
 
-    return {
-      id: art.id,
-      pubId: art.publication_id,
-      title: art.title,
-      url: art.url,
-      publishedAt: art.published_at,
-      dayKey,
-      timeLabel: Number.isNaN(date.getTime()) ? '' : `${timeFormatter.format(date)} CDMX`,
-      searchBlob: normalizeForSearch(
-        [art.title, pub?.name ?? '', pub?.categories.join(' ') ?? '', pub?.language ?? ''].join(' ')
-      ),
+  if (!sourceMeta[sourceKey]) {
+    sourceMeta[sourceKey] = {
+      kind: 'revista',
+      name: sourceName,
+      favicon: resolveFavicon(pub?.favicon),
+      language: lang,
     };
+  }
+  journalOptions.set(sourceKey, sourceName);
+
+  const date = new Date(art.published_at);
+  const dayKey = Number.isNaN(date.getTime()) ? 'sin-fecha' : dayKeyFormatter.format(date);
+  if (!dayLabels[dayKey] && !Number.isNaN(date.getTime())) {
+    dayLabels[dayKey] = dayHeadingFormatter.format(date);
+    dayOptionLabels[dayKey] = dayOptionFormatter.format(date);
+  }
+  dayCounts.set(dayKey, (dayCounts.get(dayKey) ?? 0) + 1);
+  languageSet.add(lang);
+  for (const cat of cats) {
+    categoryCounts.set(cat, (categoryCounts.get(cat) ?? 0) + 1);
+  }
+
+  preparedItems.push({
+    id: `j-${art.id}`,
+    kind: 'revista',
+    sourceKey,
+    title: art.title,
+    url: art.url,
+    categories: cats,
+    language: lang,
+    publishedAt: art.published_at,
+    dayKey,
+    timeLabel: Number.isNaN(date.getTime()) ? '' : `${timeFormatter.format(date)} CDMX`,
+    searchBlob: normalizeForSearch([art.title, sourceName, cats.join(' '), lang, 'revista'].join(' ')),
   });
+}
 
-const extraCategories = Array.from(
-  new Set(pubs.flatMap((pub) => pub.categories))
-)
-  .filter((cat) => !CATEGORIES.includes(cat))
-  .sort((a, b) => spanishCollator.compare(a, b));
+// 2. Noticias recientes archivadas (desde news.json para mantener carga rápida)
+for (const art of newsPayload.articles ?? []) {
+  const src = newsSourceById.get(art.source_id);
+  const sourceKey = `noticia:${art.outlet_id}`;
+  const lang = languageLabel(art.language);
+  const cats = art.categories?.length ? art.categories : ['Noticias generales'];
 
-const allCategories = [...CATEGORIES, ...extraCategories];
+  if (!sourceMeta[sourceKey]) {
+    sourceMeta[sourceKey] = {
+      kind: 'noticia',
+      name: art.source_name,
+      favicon: resolveFavicon(src?.favicon),
+      language: lang,
+    };
+  }
+  newsOptions.set(sourceKey, art.source_name);
 
-const languages = Array.from(new Set(pubs.map((pub) => pub.language))).sort((a, b) =>
-  spanishCollator.compare(a, b)
-);
+  const date = new Date(art.published_at);
+  const dayKey = Number.isNaN(date.getTime()) ? 'sin-fecha' : dayKeyFormatter.format(date);
+  if (!dayLabels[dayKey] && !Number.isNaN(date.getTime())) {
+    dayLabels[dayKey] = dayHeadingFormatter.format(date);
+    dayOptionLabels[dayKey] = dayOptionFormatter.format(date);
+  }
+  dayCounts.set(dayKey, (dayCounts.get(dayKey) ?? 0) + 1);
+  languageSet.add(lang);
+  for (const cat of cats) {
+    categoryCounts.set(cat, (categoryCounts.get(cat) ?? 0) + 1);
+  }
 
+  preparedItems.push({
+    id: `n-${art.id}`,
+    kind: 'noticia',
+    sourceKey,
+    title: art.title,
+    url: art.url,
+    categories: cats,
+    language: lang,
+    publishedAt: art.published_at,
+    dayKey,
+    timeLabel: Number.isNaN(date.getTime()) ? '' : `${timeFormatter.format(date)} CDMX`,
+    searchBlob: normalizeForSearch([art.title, art.source_name, cats.join(' '), lang, 'noticia'].join(' ')),
+  });
+}
+
+preparedItems.sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+
+const journalsTotal = preparedItems.filter((i) => i.kind === 'revista').length;
+const newsTotal = preparedItems.filter((i) => i.kind === 'noticia').length;
+
+const orderedCategories = Array.from(
+  new Set([...CATEGORIES, ...NEWS_CATEGORIES, ...Array.from(categoryCounts.keys())])
+).filter((c) => (categoryCounts.get(c) ?? 0) > 0);
+
+const languages = Array.from(languageSet).sort((a, b) => spanishCollator.compare(a, b));
 const orderedDays = Array.from(dayCounts.keys()).sort((a, b) => b.localeCompare(a));
+const journalOptionsSorted = Array.from(journalOptions.entries()).sort((a, b) =>
+  spanishCollator.compare(a[1], b[1])
+);
+const newsOptionsSorted = Array.from(newsOptions.entries()).sort((a, b) =>
+  spanishCollator.compare(a[1], b[1])
+);
 
 const archivePayload = {
   baseUrl,
-  publications: archivePubMeta,
+  sources: sourceMeta,
   dayLabels,
-  articles: preparedArticles,
+  articles: preparedItems,
 };
 ---
 
 <Layout
   title="Archivo — Hemeroteca"
-  description="Archivo histórico por día de artículos recopilados en Hemeroteca, con búsqueda por título, categoría e idioma."
+  description="Archivo histórico por día de revistas académicas y noticias recopiladas en Hemeroteca, con búsqueda y filtros por tipo, fuente, categoría e idioma."
   canonicalPath="archivo/"
 >
   <div class="w-full px-5 sm:px-8 lg:px-10 xl:px-12">
-    <header class="pt-9 pb-7 sm:pt-12 sm:pb-10">
-      <div class="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
-        <div>
-          <h1 class="text-3xl font-medium tracking-tight text-neutral-950 sm:text-4xl">
-            <a href={baseUrl} class="hover:underline underline-offset-4 decoration-neutral-400">
-              Hemeroteca
-            </a>
-          </h1>
-          <p class="mt-1.5 text-base text-neutral-600 sm:text-lg">
-            Archivo histórico por día
-          </p>
-        </div>
-
-        <div class="flex flex-col gap-1.5 lg:items-end">
-          <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-x-5 gap-y-1 text-[14px]">
-            <a
-              href={baseUrl}
-              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-            >
-              Directorio
-            </a>
-            <a
-              href={`${baseUrl}hoy/`}
-              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-            >
-              Portada del día
-            </a>
-            <a
-              href={`${baseUrl}archivo/`}
-              aria-current="page"
-              class="font-medium text-neutral-950 underline underline-offset-4 decoration-neutral-400"
-            >
-              Archivo
-            </a>
-            <a
-              href={`${baseUrl}rss.xml`}
-              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-            >
-              RSS
-            </a>
-          </nav>
-
-          <p class="text-[12.5px] text-neutral-500 lg:text-right">
-            {preparedArticles.length} artículos · {orderedDays.length} días · {activePubIds.size} publicaciones
-          </p>
-        </div>
-      </div>
-    </header>
+    <SiteHeader active="archivo" subtitle="Archivo histórico por día · Revistas y noticias">
+      <p slot="meta" class="text-[13px] text-neutral-500 lg:text-right">
+        {journalsTotal} artículos de revistas · {newsTotal} noticias recientes · {orderedDays.length} días
+      </p>
+    </SiteHeader>
 
     <div class="lg:flex lg:items-start lg:gap-10 xl:gap-12">
       <!-- Barra lateral izquierda de categorías (computadora) -->
@@ -218,10 +258,10 @@ const archivePayload = {
                 class="flex w-full cursor-pointer items-center justify-between border-l-2 border-neutral-900 py-1.5 pl-3 pr-1 text-left font-medium text-neutral-950 hover:text-neutral-950"
               >
                 <span>Todas</span>
-                <span class="text-[12px] font-normal tabular-nums text-neutral-500">{preparedArticles.length}</span>
+                <span class="text-[12px] font-normal tabular-nums text-neutral-500">{preparedItems.length}</span>
               </button>
             </li>
-            {allCategories.map((category) => (
+            {orderedCategories.map((category) => (
               <li>
                 <button
                   type="button"
@@ -231,7 +271,7 @@ const archivePayload = {
                 >
                   <span class="truncate pr-2">{category}</span>
                   <span class="text-[12px] tabular-nums text-neutral-500">
-                    {categoryArticleCounts.get(category) ?? 0}
+                    {categoryCounts.get(category) ?? 0}
                   </span>
                 </button>
               </li>
@@ -242,11 +282,41 @@ const archivePayload = {
 
       <!-- Área principal del archivo -->
       <main class="min-w-0 flex-1">
+        <!-- Selector Todo / Solo revistas / Solo noticias -->
+        <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
+          <div class="inline-flex flex-wrap border border-neutral-300 bg-white" role="group" aria-label="Filtrar archivo por tipo">
+            <button
+              type="button"
+              data-archive-kind="all"
+              aria-pressed="true"
+              class="min-h-[40px] cursor-pointer bg-neutral-900 px-3.5 text-[14px] font-medium text-white"
+            >
+              Todo <span class="ml-1 text-[12px] tabular-nums opacity-80">({preparedItems.length})</span>
+            </button>
+            <button
+              type="button"
+              data-archive-kind="revista"
+              aria-pressed="false"
+              class="min-h-[40px] cursor-pointer border-l border-neutral-300 bg-white px-3.5 text-[14px] text-neutral-700 hover:bg-neutral-50 hover:text-neutral-950"
+            >
+              Solo revistas <span class="ml-1 text-[12px] tabular-nums text-neutral-500">({journalsTotal})</span>
+            </button>
+            <button
+              type="button"
+              data-archive-kind="noticia"
+              aria-pressed="false"
+              class="min-h-[40px] cursor-pointer border-l border-neutral-300 bg-white px-3.5 text-[14px] text-neutral-700 hover:bg-neutral-50 hover:text-neutral-950"
+            >
+              Solo noticias <span class="ml-1 text-[12px] tabular-nums text-neutral-500">({newsTotal})</span>
+            </button>
+          </div>
+        </div>
+
         <section aria-label="Búsqueda y filtros del archivo" class="mb-7 sm:mb-8">
-          <div class="grid grid-cols-2 gap-2.5 sm:gap-3 lg:flex lg:items-center">
-            <!-- Buscador por título o publicación -->
-            <div class="relative col-span-2 lg:flex-1">
-              <label for="archive-search" class="sr-only">Buscar artículos por título o revista</label>
+          <div class="grid grid-cols-2 gap-2.5 sm:gap-3 lg:grid-cols-12">
+            <!-- Buscador por título, revista o periódico -->
+            <div class="relative col-span-2 lg:col-span-4">
+              <label for="archive-search" class="sr-only">Buscar por título, revista o periódico</label>
               <svg
                 class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-neutral-500"
                 viewBox="0 0 20 20"
@@ -263,7 +333,7 @@ const archivePayload = {
                 type="search"
                 autocomplete="off"
                 spellcheck="false"
-                placeholder="Buscar por título o revista…"
+                placeholder="Buscar por título, revista o medio…"
                 class="h-11 w-full border border-neutral-200 bg-white pl-10 pr-10 text-base text-neutral-900 placeholder:text-neutral-500 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
               />
               <button
@@ -285,28 +355,47 @@ const archivePayload = {
                 class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
               >
                 <option value="all">Todas las categorías</option>
-                {allCategories.map((category) => (
+                {orderedCategories.map((category) => (
                   <option value={category}>
-                    {category} ({categoryArticleCounts.get(category) ?? 0})
+                    {category} ({categoryCounts.get(category) ?? 0})
                   </option>
                 ))}
               </select>
-              <svg
-                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600"
-                viewBox="0 0 12 12"
-                fill="none"
-                aria-hidden="true"
+              <svg class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <!-- Selector de revista o medio -->
+            <div class="relative col-span-2 sm:col-span-2 lg:col-span-4">
+              <label for="archive-source" class="sr-only">Filtrar por revista o medio</label>
+              <select
+                id="archive-source"
+                class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[14.5px]"
               >
+                <option value="all">Todas las revistas y medios</option>
+                <optgroup label="Revistas académicas">
+                  {journalOptionsSorted.map(([key, label]) => (
+                    <option value={key}>{label}</option>
+                  ))}
+                </optgroup>
+                <optgroup label="Medios de noticias">
+                  {newsOptionsSorted.map(([key, label]) => (
+                    <option value={key}>{label}</option>
+                  ))}
+                </optgroup>
+              </select>
+              <svg class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600" viewBox="0 0 12 12" fill="none" aria-hidden="true">
                 <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </div>
 
             <!-- Selector de día -->
-            <div class="relative col-span-1 lg:w-48 lg:shrink-0">
+            <div class="relative col-span-1 lg:col-span-2">
               <label for="archive-day" class="sr-only">Filtrar por día</label>
               <select
                 id="archive-day"
-                class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+                class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[14.5px]"
               >
                 <option value="all">Todos los días</option>
                 {orderedDays.map((dayKey) => (
@@ -315,34 +404,24 @@ const archivePayload = {
                   </option>
                 ))}
               </select>
-              <svg
-                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600"
-                viewBox="0 0 12 12"
-                fill="none"
-                aria-hidden="true"
-              >
+              <svg class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600" viewBox="0 0 12 12" fill="none" aria-hidden="true">
                 <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </div>
 
             <!-- Selector de idioma -->
-            <div class="relative col-span-1 lg:w-40 lg:shrink-0">
+            <div class="relative col-span-1 lg:col-span-2">
               <label for="archive-language" class="sr-only">Filtrar por idioma</label>
               <select
                 id="archive-language"
-                class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+                class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[14.5px]"
               >
                 <option value="all">Idiomas</option>
                 {languages.map((language) => (
                   <option value={language}>{language}</option>
                 ))}
               </select>
-              <svg
-                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600"
-                viewBox="0 0 12 12"
-                fill="none"
-                aria-hidden="true"
-              >
+              <svg class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600" viewBox="0 0 12 12" fill="none" aria-hidden="true">
                 <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </div>
@@ -350,7 +429,7 @@ const archivePayload = {
 
           <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-[13.5px] text-neutral-600">
             <p id="archive-counter" aria-live="polite">
-              {preparedArticles.length} artículos en archivo
+              {preparedItems.length} registros en archivo
             </p>
             <button
               id="archive-reset"
@@ -364,7 +443,7 @@ const archivePayload = {
         </section>
 
         <!-- Lista agrupada por día -->
-        <div id="archive-groups" aria-label="Artículos archivados por fecha"></div>
+        <div id="archive-groups" aria-label="Registros archivados por fecha"></div>
 
         <div id="archive-load-more-wrap" hidden class="mt-8 text-center">
           <button
@@ -372,13 +451,13 @@ const archivePayload = {
             type="button"
             class="min-h-[44px] cursor-pointer border border-neutral-300 bg-white px-5 py-2.5 text-[14px] text-neutral-900 hover:border-neutral-900"
           >
-            Mostrar más artículos
+            Mostrar más registros
           </button>
         </div>
 
         <div id="archive-empty" hidden class="py-16 text-center">
           <p class="text-base text-neutral-600">
-            No se encontraron artículos archivados con los criterios seleccionados.
+            No se encontraron artículos ni noticias con los criterios seleccionados.
           </p>
           <button
             id="archive-empty-reset"
@@ -391,14 +470,7 @@ const archivePayload = {
       </main>
     </div>
 
-    <footer class="mt-16 pb-12 sm:mt-20 sm:pb-14">
-      <p class="text-[13px] text-neutral-500">
-        Hemeroteca · Archivo histórico permanente ·{' '}
-        <a href={baseUrl} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
-          Volver al directorio
-        </a>
-      </p>
-    </footer>
+    <SiteFooter contextNote="Archivo histórico unificado de revistas y noticias" />
   </div>
 
   <script

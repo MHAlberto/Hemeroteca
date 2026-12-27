@@ -1,0 +1,44 @@
+---
+interface Props {
+  contextNote?: string;
+}
+
+const { contextNote = 'Catálogo digital de acceso al conocimiento humano' } = Astro.props;
+
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+---
+
+<footer class="mt-16 pb-12 sm:mt-20 sm:pb-14">
+  <p class="text-[13px] leading-relaxed text-neutral-500">
+    Hemeroteca · {contextNote} ·{' '}
+    <a href={baseUrl} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+      Revistas
+    </a>{' '}
+    ·{' '}
+    <a href={`${baseUrl}noticias/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+      Noticias
+    </a>{' '}
+    ·{' '}
+    <a href={`${baseUrl}hoy/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+      Portada del día
+    </a>{' '}
+    ·{' '}
+    <a href={`${baseUrl}archivo/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+      Archivo
+    </a>{' '}
+    ·{' '}
+    <a href={`${baseUrl}estado/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+      Estado
+    </a>{' '}
+    ·{' '}
+    <a href={`${baseUrl}bot/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+      HemerotecaBot
+    </a>{' '}
+    ·{' '}
+    <a href={`${baseUrl}rss.xml`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+      RSS
+    </a>
+  </p>
+</footer>

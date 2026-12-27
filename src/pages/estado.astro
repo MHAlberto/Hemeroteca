@@ -1,0 +1,189 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import metricsData from '../data/news-metrics.json';
+import statusData from '../data/news-status.json';
+import updatesData from '../data/updates.json';
+import type { NewsMetricsPayload, NewsStatusPayload } from '../types/news';
+import type { UpdatesPayload } from '../types/publication';
+
+const metrics = metricsData as NewsMetricsPayload;
+const status = statusData as NewsStatusPayload;
+const updates = updatesData as UpdatesPayload;
+
+const dateFmt = new Intl.DateTimeFormat('es-MX', {
+  timeZone: 'America/Mexico_City',
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  hour: '2-digit',
+  minute: '2-digit',
+  hour12: false,
+});
+
+function formatTs(iso?: string | null): string {
+  if (!iso) return 'Sin registro';
+  const dt = new Date(iso);
+  if (Number.isNaN(dt.getTime())) return 'Sin registro';
+  return `${dateFmt.format(dt)} (CDMX)`;
+}
+
+const kbDownloaded = (metrics.bytes_downloaded / 1024).toFixed(1);
+const totalHttpSuccess = metrics.http_200 + metrics.http_304;
+const cacheHitPct =
+  totalHttpSuccess > 0 ? Math.round((metrics.http_304 / totalHttpSuccess) * 100) : 0;
+
+const summary = status.summary;
+const journalSummary = updates.summary;
+---
+
+<Layout
+  title="Estado del agregador — Hemeroteca"
+  description="Salud operativa, métricas agregadas y última comprobación de los recolectores RSS de Hemeroteca."
+  canonicalPath="estado/"
+>
+  <div class="w-full px-5 sm:px-8 lg:px-10 xl:px-12">
+    <SiteHeader active="estado" subtitle="Estado operativo del agregador RSS y revistas" />
+
+    <main class="max-w-5xl space-y-10 pb-8">
+      <!-- Cronología honesta del último corte publicado -->
+      <section aria-label="Marcas temporales del sistema">
+        <h2 class="text-xl font-medium text-neutral-950">Último corte publicado (Noticias RSS)</h2>
+        <p class="mt-1.5 text-[14px] text-neutral-600">
+          El sitio solo se recompila y despliega cuando existen cambios visibles; el estado operativo
+          (ETag, <code class="text-[13px]">Last-Modified</code> y frecuencias adaptativas) se guarda de forma independiente.
+        </p>
+
+        <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] uppercase tracking-wider text-neutral-500">Última comprobación</p>
+            <p class="mt-1.5 text-[15px] font-medium text-neutral-950">{formatTs(metrics.checked_at)}</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] uppercase tracking-wider text-neutral-500">Última recolección satisfactoria</p>
+            <p class="mt-1.5 text-[15px] font-medium text-neutral-950">{formatTs(metrics.last_success_at)}</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] uppercase tracking-wider text-neutral-500">Último cambio de contenido</p>
+            <p class="mt-1.5 text-[15px] font-medium text-neutral-950">{formatTs(metrics.last_content_change_at)}</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cobertura de fuentes -->
+      <section aria-label="Cobertura y planificación de fuentes">
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 class="text-xl font-medium text-neutral-950">Fuentes de noticias RSS</h2>
+          {summary.rollout_phase && (
+            <p class="text-[13px] text-neutral-600">
+              Fase progresiva {summary.rollout_phase} (límite {summary.rollout_limit ?? 200} canales)
+            </p>
+          )}
+        </div>
+
+        <div class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Registradas</p>
+            <p class="mt-1 text-2xl font-medium tabular-nums text-neutral-950">{metrics.sources_registered}</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Activas</p>
+            <p class="mt-1 text-2xl font-medium tabular-nums text-neutral-950">{metrics.sources_active}</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Consultadas</p>
+            <p class="mt-1 text-2xl font-medium tabular-nums text-neutral-950">{metrics.sources_queried}</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Omitidas (frecuencia)</p>
+            <p class="mt-1 text-2xl font-medium tabular-nums text-neutral-950">{metrics.sources_skipped_frequency}</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Suspendidas</p>
+            <p class="mt-1 text-2xl font-medium tabular-nums text-neutral-950">{metrics.sources_suspended}</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Pendientes</p>
+            <p class="mt-1 text-2xl font-medium tabular-nums text-neutral-950">{metrics.sources_pending}</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Eficiencia HTTP y red -->
+      <section aria-label="Métricas HTTP y rendimiento">
+        <h2 class="text-xl font-medium text-neutral-950">Respuestas HTTP y eficiencia</h2>
+        <div class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">HTTP 200 OK</p>
+            <p class="mt-1 text-2xl font-medium tabular-nums text-neutral-950">{metrics.http_200}</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">HTTP 304 (sin cambios)</p>
+            <p class="mt-1 text-2xl font-medium tabular-nums text-neutral-950">
+              {metrics.http_304}
+              <span class="ml-1 text-[13px] font-normal text-neutral-500">({cacheHitPct}%)</span>
+            </p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">HTTP 401/403 · 429</p>
+            <p class="mt-1 text-2xl font-medium tabular-nums text-neutral-950">
+              {metrics.http_403} · {metrics.http_429}
+            </p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Errores de red / 5xx</p>
+            <p class="mt-1 text-2xl font-medium tabular-nums text-neutral-950">{metrics.network_errors}</p>
+          </div>
+        </div>
+
+        <div class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Artículos nuevos (corte)</p>
+            <p class="mt-1 text-xl font-medium tabular-nums text-neutral-950">{metrics.articles_new}</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Volumen descargado</p>
+            <p class="mt-1 text-xl font-medium tabular-nums text-neutral-950">{kbDownloaded} KiB</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Duración · promedio</p>
+            <p class="mt-1 text-xl font-medium tabular-nums text-neutral-950">
+              {metrics.duration_seconds} s · {Math.round(metrics.avg_ms_per_source)} ms
+            </p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Descargas robots.txt</p>
+            <p class="mt-1 text-xl font-medium tabular-nums text-neutral-950">{metrics.robots_fetches}</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Estado de revistas académicas -->
+      <section aria-label="Estado del directorio de revistas">
+        <h2 class="text-xl font-medium text-neutral-950">Directorio de revistas académicas (corte diario)</h2>
+        <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Última actualización diaria</p>
+            <p class="mt-1.5 text-[15px] font-medium text-neutral-950">{formatTs(journalSummary?.updated_at)}</p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Publicaciones monitorizadas OK</p>
+            <p class="mt-1.5 text-[15px] font-medium tabular-nums text-neutral-950">
+              {journalSummary?.sources_succeeded ?? 0} de {journalSummary?.sources_monitored ?? 0}
+              {' '}(errores: {journalSummary?.sources_error ?? 0})
+            </p>
+          </div>
+          <div class="border border-neutral-200 bg-white p-4">
+            <p class="text-[12px] text-neutral-500">Artículos en la edición diaria</p>
+            <p class="mt-1.5 text-[15px] font-medium tabular-nums text-neutral-950">
+              {journalSummary?.total_new_articles ?? 0}
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <SiteFooter contextNote="Salud pública del sistema de recolección" />
+  </div>
+</Layout>

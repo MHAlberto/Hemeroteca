@@ -1,0 +1,920 @@
+{
+  "generated_at": "2026-12-27T13:22:19Z",
+  "candidates_investigated": 264,
+  "total_channels_evaluated": 279,
+  "active_outlets": 172,
+  "active_channels": 187,
+  "by_status": {
+    "active": 187,
+    "blocked": 45,
+    "not_found": 36,
+    "inactive": 11
+  },
+  "active_by_continent": {
+    "América del Norte": 53,
+    "Europa": 45,
+    "Asia": 37,
+    "América del Sur": 21,
+    "África": 13,
+    "América Central": 7,
+    "Oceanía": 6,
+    "Global": 5
+  },
+  "active_by_country": {
+    "US": 33,
+    "GB": 22,
+    "MX": 20,
+    "FR": 11,
+    "ES": 6,
+    "AR": 4,
+    "AU": 4,
+    "BR": 4,
+    "DE": 4,
+    "IN": 4,
+    "KR": 4,
+    "ZA": 4,
+    "CO": 3,
+    "HK": 3,
+    "NG": 3,
+    "BE": 2,
+    "CA": 2,
+    "CL": 2,
+    "CU": 2,
+    "IR": 2,
+    "LV": 2,
+    "NL": 2,
+    "NZ": 2,
+    "PE": 2,
+    "PH": 2,
+    "PK": 2,
+    "SG": 2,
+    "TR": 2,
+    "UY": 2,
+    "AE": 1,
+    "BO": 1,
+    "CG": 1,
+    "CH": 1,
+    "CN": 1,
+    "CR": 1,
+    "DO": 1,
+    "EC": 1,
+    "GT": 1,
+    "IE": 1,
+    "IL": 1,
+    "INT": 1,
+    "IT": 1,
+    "JM": 1,
+    "JP": 1,
+    "MM": 1,
+    "MY": 1,
+    "NI": 1,
+    "PL": 1,
+    "PT": 1,
+    "QA": 1,
+    "RU": 1,
+    "SD": 1,
+    "SE": 1,
+    "SY": 1,
+    "TH": 1,
+    "TW": 1,
+    "UA": 1,
+    "VE": 1,
+    "VN": 1
+  },
+  "active_by_scope": {
+    "local": 4,
+    "national": 99,
+    "regional": 31,
+    "global": 53
+  },
+  "discarded": [
+    {
+      "id": "quadratin-guerrero",
+      "name": "Quadratín Guerrero",
+      "website": "https://guerrero.quadratin.com.mx",
+      "country": "MX",
+      "region": "Guerrero",
+      "status": "blocked",
+      "note": "Feed RSS comprometido con spam de terceros (1xbet/1win); desactivado por calidad editorial"
+    },
+    {
+      "id": "new-scientist",
+      "name": "New Scientist",
+      "website": "https://www.newscientist.com",
+      "country": "GB",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt en /feed/"
+    },
+    {
+      "id": "redaccion-acapulco",
+      "name": "Acapulco News / Quadratín Acapulco",
+      "website": "https://acapulco.quadratin.com.mx",
+      "country": "MX",
+      "region": "Acapulco",
+      "status": "not_found",
+      "note": "Error al consultar portada: HTTPSConnectionPool(host='acapulco.quadratin.com.mx', port=443): Max retries exceeded with url: / (C"
+    },
+    {
+      "id": "amapola-periodismo",
+      "name": "Amapola Periodismo",
+      "website": "https://amapolaperiodismo.com",
+      "country": "MX",
+      "region": "Guerrero",
+      "status": "inactive",
+      "note": "RSS válido pero desactualizado (última entrada: 2026-11-06)"
+    },
+    {
+      "id": "bajo-palabra",
+      "name": "Bajo Palabra",
+      "website": "https://bajopalabra.com.mx",
+      "country": "MX",
+      "region": "Guerrero",
+      "status": "not_found",
+      "note": "Error al consultar portada: HTTPSConnectionPool(host='bajopalabra.com.mx', port=443): Max retries exceeded with url: / (Caused b"
+    },
+    {
+      "id": "diario-de-guerrero",
+      "name": "Diario de Guerrero",
+      "website": "https://diariodeguerrero.com.mx",
+      "country": "MX",
+      "region": "Guerrero",
+      "status": "inactive",
+      "note": "RSS válido pero desactualizado (última entrada: 2026-02-13)"
+    },
+    {
+      "id": "novedades-acapulco",
+      "name": "Novedades Acapulco",
+      "website": "https://novedadesaca.mx",
+      "country": "MX",
+      "region": "Acapulco",
+      "status": "not_found",
+      "note": "Error al consultar portada: HTTPSConnectionPool(host='novedadesaca.mx', port=443): Max retries exceeded with url: / (Caused by S"
+    },
+    {
+      "id": "sintesis-de-guerrero",
+      "name": "Síntesis de Guerrero",
+      "website": "https://sintesisdeguerrero.com.mx",
+      "country": "MX",
+      "region": "Guerrero",
+      "status": "not_found",
+      "note": "Error al consultar portada: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    {
+      "id": "agora-guerrero",
+      "name": "Ágora Guerrero",
+      "website": "https://agoraguerrero.com",
+      "country": "MX",
+      "region": "Guerrero",
+      "status": "inactive",
+      "note": "RSS válido pero desactualizado (última entrada: 2026-03-16)"
+    },
+    {
+      "id": "abc-color",
+      "name": "ABC Color",
+      "website": "https://www.abc.com.py",
+      "country": "PY",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "addis-standard",
+      "name": "Addis Standard",
+      "website": "https://addisstandard.com",
+      "country": "ET",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "ahram-online",
+      "name": "Ahram Online",
+      "website": "https://english.ahram.org.eg",
+      "country": "EG",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "animal-politico",
+      "name": "Animal Político",
+      "website": "https://animalpolitico.com",
+      "country": "MX",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "aristegui-noticias",
+      "name": "Aristegui Noticias",
+      "website": "https://aristeguinoticias.com",
+      "country": "MX",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "website": "https://www.axios.com",
+      "country": "US",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "cbc-news",
+      "name": "CBC News",
+      "website": "https://www.cbc.ca/news",
+      "country": "CA",
+      "region": null,
+      "status": "not_found",
+      "note": "Error al consultar portada: HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "id": "china-daily",
+      "name": "China Daily",
+      "website": "https://www.chinadaily.com.cn",
+      "country": "CN",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "corriere-della-sera",
+      "name": "Corriere della Sera",
+      "website": "https://www.corriere.it",
+      "country": "IT",
+      "region": null,
+      "status": "inactive",
+      "note": "RSS válido pero desactualizado (última entrada: 2024-05-13)"
+    },
+    {
+      "id": "die-zeit",
+      "name": "Die Zeit",
+      "website": "https://www.zeit.de",
+      "country": "DE",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "efecto-cocuyo",
+      "name": "Efecto Cocuyo",
+      "website": "https://efectococuyo.com",
+      "country": "VE",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "el-mercurio",
+      "name": "El Mercurio",
+      "website": "https://www.emol.com",
+      "country": "CL",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "el-pais",
+      "name": "El País",
+      "website": "https://elpais.com",
+      "country": "ES",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "el-pais-uy",
+      "name": "El País Uruguay",
+      "website": "https://www.elpais.com.uy",
+      "country": "UY",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "el-universal",
+      "name": "El Universal",
+      "website": "https://www.eluniversal.com.mx",
+      "country": "MX",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "fiji-times",
+      "name": "Fiji Times",
+      "website": "https://www.fijitimes.com.fj",
+      "country": "FJ",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "focus-taiwan",
+      "name": "Focus Taiwan",
+      "website": "https://focustaiwan.tw",
+      "country": "TW",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "gatopardo",
+      "name": "Gatopardo",
+      "website": "https://gatopardo.com",
+      "country": "MX",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "haaretz",
+      "name": "Haaretz",
+      "website": "https://www.haaretz.com",
+      "country": "IL",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "kathmandu-post",
+      "name": "Kathmandu Post",
+      "website": "https://kathmandupost.com",
+      "country": "NP",
+      "region": null,
+      "status": "inactive",
+      "note": "RSS válido pero sin fechas verificables recientes"
+    },
+    {
+      "id": "lorient-today",
+      "name": "L'Orient Today",
+      "website": "https://today.lorientlejour.com",
+      "country": "LB",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "la-prensa-pa",
+      "name": "La Prensa Panamá",
+      "website": "https://www.prensa.com",
+      "country": "PA",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "la-silla-rota",
+      "name": "La Silla Rota",
+      "website": "https://lasillarota.com",
+      "country": "MX",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "milenio",
+      "name": "Milenio",
+      "website": "https://www.milenio.com",
+      "country": "MX",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "morocco-world-news",
+      "name": "Morocco World News",
+      "website": "https://www.moroccoworldnews.com",
+      "country": "MA",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "nmas",
+      "name": "N+",
+      "website": "https://www.nmas.com.mx",
+      "country": "MX",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "new-zimbabwe",
+      "name": "New Zimbabwe",
+      "website": "https://www.newzimbabwe.com",
+      "country": "ZW",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "nhk-world",
+      "name": "NHK World",
+      "website": "https://www3.nhk.or.jp/nhkworld/",
+      "country": "JP",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "ojo-publico",
+      "name": "OjoPúblico",
+      "website": "https://ojo-publico.com",
+      "country": "PE",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "primicias",
+      "name": "Primicias",
+      "website": "https://www.primicias.ec",
+      "country": "EC",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "proceso",
+      "name": "Proceso",
+      "website": "https://www.proceso.com.mx",
+      "country": "MX",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "publico-es",
+      "name": "Público",
+      "website": "https://www.publico.es",
+      "country": "ES",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "reporte-indigo",
+      "name": "Reporte Índigo",
+      "website": "https://www.reporteindigo.com",
+      "country": "MX",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "sbs-news",
+      "name": "SBS News",
+      "website": "https://www.sbs.com.au/news",
+      "country": "AU",
+      "region": null,
+      "status": "inactive",
+      "note": "RSS válido pero desactualizado (última entrada: 2026-08-26)"
+    },
+    {
+      "id": "sinembargo",
+      "name": "SinEmbargo",
+      "website": "https://www.sinembargo.mx",
+      "country": "MX",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "sudan-tribune",
+      "name": "Sudan Tribune",
+      "website": "https://sudantribune.com",
+      "country": "SD",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "asahi-shimbun",
+      "name": "The Asahi Shimbun",
+      "website": "https://www.asahi.com/ajw/",
+      "country": "JP",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "daily-star-bd",
+      "name": "The Daily Star",
+      "website": "https://www.thedailystar.net",
+      "country": "BD",
+      "region": null,
+      "status": "inactive",
+      "note": "RSS válido pero desactualizado (última entrada: 2022-07-22)"
+    },
+    {
+      "id": "globe-and-mail",
+      "name": "The Globe and Mail",
+      "website": "https://www.theglobeandmail.com",
+      "country": "CA",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "jakarta-post",
+      "name": "The Jakarta Post",
+      "website": "https://www.thejakartapost.com",
+      "country": "ID",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "japan-times",
+      "name": "The Japan Times",
+      "website": "https://www.japantimes.co.jp",
+      "country": "JP",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "the-namibian",
+      "name": "The Namibian",
+      "website": "https://www.namibian.com.na",
+      "country": "NA",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "times-of-israel",
+      "name": "The Times of Israel",
+      "website": "https://www.timesofisrael.com",
+      "country": "IL",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "tolonews",
+      "name": "TOLOnews",
+      "website": "https://tolonews.com",
+      "country": "AF",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "toronto-star",
+      "name": "Toronto Star",
+      "website": "https://www.thestar.com",
+      "country": "CA",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 429)"
+    },
+    {
+      "id": "ukrainska-pravda",
+      "name": "Ukrainska Pravda",
+      "website": "https://www.pravda.com.ua",
+      "country": "UA",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "wafa",
+      "name": "WAFA",
+      "website": "https://english.wafa.ps",
+      "country": "PS",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "xinhua",
+      "name": "Xinhua",
+      "website": "https://english.news.cn",
+      "country": "CN",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "al-arabiya",
+      "name": "Al Arabiya",
+      "website": "https://english.alarabiya.net",
+      "country": "AE",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "arab-news",
+      "name": "Arab News",
+      "website": "https://www.arabnews.com",
+      "country": "SA",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "el-faro",
+      "name": "El Faro",
+      "website": "https://elfaro.net",
+      "country": "SV",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "eurasianet",
+      "name": "Eurasianet",
+      "website": "https://eurasianet.org",
+      "country": "US",
+      "region": null,
+      "status": "inactive",
+      "note": "RSS válido pero sin fechas verificables recientes"
+    },
+    {
+      "id": "nation-ke",
+      "name": "Nation",
+      "website": "https://nation.africa",
+      "country": "KE",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "nikkei-asia",
+      "name": "Nikkei Asia",
+      "website": "https://asia.nikkei.com",
+      "country": "JP",
+      "region": null,
+      "status": "inactive",
+      "note": "RSS válido pero sin fechas verificables recientes"
+    },
+    {
+      "id": "palestine-chronicle",
+      "name": "Palestine Chronicle",
+      "website": "https://www.palestinechronicle.com",
+      "country": "PS",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 429)"
+    },
+    {
+      "id": "politico-europe",
+      "name": "Politico Europe",
+      "website": "https://www.politico.eu",
+      "country": "BE",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "rudaw",
+      "name": "Rudaw",
+      "website": "https://www.rudaw.net/english",
+      "country": "IQ",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "the-continent",
+      "name": "The Continent",
+      "website": "https://www.thecontinent.org",
+      "country": "ZA",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "the-eastafrican",
+      "name": "The EastAfrican",
+      "website": "https://www.theeastafrican.co.ke",
+      "country": "KE",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "the-national-ae",
+      "name": "The National",
+      "website": "https://www.thenationalnews.com",
+      "country": "AE",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "unhcr",
+      "name": "ACNUR",
+      "website": "https://www.unhcr.org",
+      "country": "CH",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "agencia-efe",
+      "name": "Agencia EFE",
+      "website": "https://efe.com",
+      "country": "ES",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "ap-news",
+      "name": "Associated Press",
+      "website": "https://apnews.com",
+      "country": "US",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "bloomberg",
+      "name": "Bloomberg",
+      "website": "https://www.bloomberg.com",
+      "country": "US",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "brookings",
+      "name": "Brookings Institution",
+      "website": "https://www.brookings.edu",
+      "country": "US",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "carnegie-endowment",
+      "name": "Carnegie Endowment",
+      "website": "https://carnegieendowment.org",
+      "country": "US",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "chatham-house",
+      "name": "Chatham House",
+      "website": "https://www.chathamhouse.org",
+      "country": "GB",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "climate-home-news",
+      "name": "Climate Home News",
+      "website": "https://www.climatechangenews.com",
+      "country": "GB",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "website": "https://edition.cnn.com",
+      "country": "US",
+      "region": null,
+      "status": "inactive",
+      "note": "RSS válido pero desactualizado (última entrada: 2023-09-18)"
+    },
+    {
+      "id": "csis",
+      "name": "CSIS",
+      "website": "https://www.csis.org",
+      "country": "US",
+      "region": null,
+      "status": "inactive",
+      "note": "RSS válido pero desactualizado (última entrada: 2016-03-03)"
+    },
+    {
+      "id": "hrw",
+      "name": "Human Rights Watch",
+      "website": "https://www.hrw.org",
+      "country": "US",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "iiss",
+      "name": "IISS",
+      "website": "https://www.iiss.org",
+      "country": "GB",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "isw",
+      "name": "Institute for the Study of War",
+      "website": "https://www.understandingwar.org",
+      "country": "US",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 403)"
+    },
+    {
+      "id": "crisis-group",
+      "name": "International Crisis Group",
+      "website": "https://www.crisisgroup.org",
+      "country": "BE",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "nature-news",
+      "name": "Nature News",
+      "website": "https://www.nature.com/news",
+      "country": "GB",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "ilo",
+      "name": "OIT",
+      "website": "https://www.ilo.org",
+      "country": "CH",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "rand",
+      "name": "RAND Corporation",
+      "website": "https://www.rand.org",
+      "country": "US",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "reliefweb",
+      "name": "ReliefWeb",
+      "website": "https://reliefweb.int",
+      "country": "INT",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "rsf",
+      "name": "Reporteros Sin Fronteras",
+      "website": "https://rsf.org",
+      "country": "FR",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "website": "https://www.reuters.com",
+      "country": "GB",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "wsj",
+      "name": "The Wall Street Journal",
+      "website": "https://www.wsj.com",
+      "country": "US",
+      "region": null,
+      "status": "blocked",
+      "note": "Bloqueado por robots.txt"
+    },
+    {
+      "id": "unicef",
+      "name": "UNICEF",
+      "website": "https://www.unicef.org",
+      "country": "INT",
+      "region": null,
+      "status": "not_found",
+      "note": "No se encontró canal RSS/Atom válido"
+    },
+    {
+      "id": "venturebeat",
+      "name": "VentureBeat",
+      "website": "https://venturebeat.com",
+      "country": "US",
+      "region": null,
+      "status": "blocked",
+      "note": "Acceso restringido (HTTP 429)"
+    }
+  ]
+}

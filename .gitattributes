@@ -1,5 +1,7 @@
 # Mantener Astro como lenguaje principal en las estadísticas del repositorio
-scripts/*.py linguist-detectable=false
-scripts/*.txt linguist-detectable=false
-tests/*.py linguist-detectable=false
-src/data/*.json linguist-generated=true
+scripts/** linguist-detectable=false
+tests/** linguist-detectable=false
+docs/** linguist-documentation=true
+config/*.json linguist-generated=true
+state/*.json linguist-generated=true
+src/data/**/*.json linguist-generated=true
