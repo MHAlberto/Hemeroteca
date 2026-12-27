@@ -1,0 +1,408 @@
+---
+import Layout from '../layouts/Layout.astro';
+import publicationsData from '../data/publications.json';
+import articlesData from '../data/articles.json';
+import {
+  CATEGORIES,
+  type ArticlesHistoryPayload,
+  type Publication,
+} from '../types/publication';
+
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
+const spanishCollator = new Intl.Collator('es', {
+  sensitivity: 'base',
+  numeric: true,
+});
+
+function resolveFavicon(favicon: string): string {
+  if (favicon.startsWith('http://') || favicon.startsWith('https://')) {
+    return favicon;
+  }
+  return `${baseUrl}${favicon.replace(/^\//, '')}`;
+}
+
+function normalizeForSearch(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+}
+
+const dayKeyFormatter = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'America/Mexico_City',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+});
+
+const dayHeadingFormatter = new Intl.DateTimeFormat('es-MX', {
+  timeZone: 'America/Mexico_City',
+  weekday: 'long',
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+
+const dayOptionFormatter = new Intl.DateTimeFormat('es-MX', {
+  timeZone: 'America/Mexico_City',
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+});
+
+const timeFormatter = new Intl.DateTimeFormat('es-MX', {
+  timeZone: 'America/Mexico_City',
+  hour: '2-digit',
+  minute: '2-digit',
+  hour12: false,
+});
+
+const pubs = publicationsData as Publication[];
+const pubsById = new Map<string, Publication>();
+for (const pub of pubs) {
+  pubsById.set(pub.id, pub);
+}
+
+const history = articlesData as ArticlesHistoryPayload;
+
+const archivePubMeta: Record<
+  string,
+  { name: string; url: string; favicon: string; categories: string[]; language: string }
+> = {};
+for (const pub of pubs) {
+  archivePubMeta[pub.id] = {
+    name: pub.name,
+    url: pub.url,
+    favicon: resolveFavicon(pub.favicon),
+    categories: pub.categories,
+    language: pub.language,
+  };
+}
+
+const dayLabels: Record<string, string> = {};
+const dayOptionLabels: Record<string, string> = {};
+const dayCounts = new Map<string, number>();
+const categoryArticleCounts = new Map<string, number>();
+const activePubIds = new Set<string>();
+
+const preparedArticles = [...(history.articles ?? [])]
+  .sort((a, b) => new Date(b.published_at).getTime() - new Date(a.published_at).getTime())
+  .map((art) => {
+    const pub = pubsById.get(art.publication_id);
+    const date = new Date(art.published_at);
+    const dayKey = Number.isNaN(date.getTime()) ? 'sin-fecha' : dayKeyFormatter.format(date);
+
+    if (!dayLabels[dayKey] && !Number.isNaN(date.getTime())) {
+      dayLabels[dayKey] = dayHeadingFormatter.format(date);
+      dayOptionLabels[dayKey] = dayOptionFormatter.format(date);
+    }
+    dayCounts.set(dayKey, (dayCounts.get(dayKey) ?? 0) + 1);
+    activePubIds.add(art.publication_id);
+
+    if (pub) {
+      for (const cat of pub.categories) {
+        categoryArticleCounts.set(cat, (categoryArticleCounts.get(cat) ?? 0) + 1);
+      }
+    }
+
+    return {
+      id: art.id,
+      pubId: art.publication_id,
+      title: art.title,
+      url: art.url,
+      publishedAt: art.published_at,
+      dayKey,
+      timeLabel: Number.isNaN(date.getTime()) ? '' : `${timeFormatter.format(date)} CDMX`,
+      searchBlob: normalizeForSearch(
+        [art.title, pub?.name ?? '', pub?.categories.join(' ') ?? '', pub?.language ?? ''].join(' ')
+      ),
+    };
+  });
+
+const extraCategories = Array.from(
+  new Set(pubs.flatMap((pub) => pub.categories))
+)
+  .filter((cat) => !CATEGORIES.includes(cat))
+  .sort((a, b) => spanishCollator.compare(a, b));
+
+const allCategories = [...CATEGORIES, ...extraCategories];
+
+const languages = Array.from(new Set(pubs.map((pub) => pub.language))).sort((a, b) =>
+  spanishCollator.compare(a, b)
+);
+
+const orderedDays = Array.from(dayCounts.keys()).sort((a, b) => b.localeCompare(a));
+
+const archivePayload = {
+  baseUrl,
+  publications: archivePubMeta,
+  dayLabels,
+  articles: preparedArticles,
+};
+---
+
+<Layout
+  title="Archivo — Hemeroteca"
+  description="Archivo histórico por día de artículos recopilados en Hemeroteca, con búsqueda por título, categoría e idioma."
+  canonicalPath="archivo/"
+>
+  <div class="w-full px-5 sm:px-8 lg:px-10 xl:px-12">
+    <header class="pt-9 pb-7 sm:pt-12 sm:pb-10">
+      <div class="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
+        <div>
+          <h1 class="text-3xl font-medium tracking-tight text-neutral-950 sm:text-4xl">
+            <a href={baseUrl} class="hover:underline underline-offset-4 decoration-neutral-400">
+              Hemeroteca
+            </a>
+          </h1>
+          <p class="mt-1.5 text-base text-neutral-600 sm:text-lg">
+            Archivo histórico por día
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-1.5 lg:items-end">
+          <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-x-5 gap-y-1 text-[14px]">
+            <a
+              href={baseUrl}
+              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+            >
+              Directorio
+            </a>
+            <a
+              href={`${baseUrl}archivo/`}
+              aria-current="page"
+              class="font-medium text-neutral-950 underline underline-offset-4 decoration-neutral-400"
+            >
+              Archivo
+            </a>
+            <a
+              href={`${baseUrl}rss.xml`}
+              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+            >
+              RSS
+            </a>
+          </nav>
+
+          <p class="text-[12.5px] text-neutral-500 lg:text-right">
+            {preparedArticles.length} artículos · {orderedDays.length} días · {activePubIds.size} publicaciones
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <div class="lg:flex lg:items-start lg:gap-10 xl:gap-12">
+      <!-- Barra lateral izquierda de categorías (computadora) -->
+      <aside
+        class="hidden lg:sticky lg:top-8 lg:block lg:max-h-[calc(100dvh-4rem)] lg:w-56 lg:shrink-0 lg:overflow-y-auto lg:pr-1"
+        aria-label="Filtrar archivo por categoría"
+      >
+        <p class="mb-4 pl-3 text-[11px] font-medium uppercase tracking-[0.14em] text-neutral-500">
+          Categorías
+        </p>
+        <nav>
+          <ul class="space-y-0.5 text-[14px]">
+            <li>
+              <button
+                type="button"
+                data-archive-category="all"
+                aria-pressed="true"
+                class="flex w-full cursor-pointer items-center justify-between border-l-2 border-neutral-900 py-1.5 pl-3 pr-1 text-left font-medium text-neutral-950 hover:text-neutral-950"
+              >
+                <span>Todas</span>
+                <span class="text-[12px] font-normal tabular-nums text-neutral-500">{preparedArticles.length}</span>
+              </button>
+            </li>
+            {allCategories.map((category) => (
+              <li>
+                <button
+                  type="button"
+                  data-archive-category={category}
+                  aria-pressed="false"
+                  class="flex w-full cursor-pointer items-center justify-between border-l border-transparent py-1.5 pl-3 pr-1 text-left text-neutral-600 hover:text-neutral-950"
+                >
+                  <span class="truncate pr-2">{category}</span>
+                  <span class="text-[12px] tabular-nums text-neutral-500">
+                    {categoryArticleCounts.get(category) ?? 0}
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Área principal del archivo -->
+      <main class="min-w-0 flex-1">
+        <section aria-label="Búsqueda y filtros del archivo" class="mb-7 sm:mb-8">
+          <div class="grid grid-cols-2 gap-2.5 sm:gap-3 lg:flex lg:items-center">
+            <!-- Buscador por título o publicación -->
+            <div class="relative col-span-2 lg:flex-1">
+              <label for="archive-search" class="sr-only">Buscar artículos por título o revista</label>
+              <svg
+                class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-neutral-500"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                aria-hidden="true"
+              >
+                <circle cx="9" cy="9" r="5.75" />
+                <path d="M13.5 13.5L17 17" stroke-linecap="round" />
+              </svg>
+              <input
+                id="archive-search"
+                type="search"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Buscar por título o revista…"
+                class="h-11 w-full border border-neutral-200 bg-white pl-10 pr-10 text-base text-neutral-900 placeholder:text-neutral-500 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+              />
+              <button
+                id="archive-clear-search"
+                type="button"
+                hidden
+                aria-label="Borrar búsqueda"
+                class="absolute right-0 top-0 flex h-11 w-10 cursor-pointer items-center justify-center text-lg text-neutral-500 hover:text-neutral-900"
+              >
+                ×
+              </button>
+            </div>
+
+            <!-- Selector compacto de categorías (móvil) -->
+            <div class="relative col-span-2 lg:hidden">
+              <label for="archive-mobile-category" class="sr-only">Filtrar por categoría</label>
+              <select
+                id="archive-mobile-category"
+                class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+              >
+                <option value="all">Todas las categorías</option>
+                {allCategories.map((category) => (
+                  <option value={category}>
+                    {category} ({categoryArticleCounts.get(category) ?? 0})
+                  </option>
+                ))}
+              </select>
+              <svg
+                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600"
+                viewBox="0 0 12 12"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <!-- Selector de día -->
+            <div class="relative col-span-1 lg:w-48 lg:shrink-0">
+              <label for="archive-day" class="sr-only">Filtrar por día</label>
+              <select
+                id="archive-day"
+                class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+              >
+                <option value="all">Todos los días</option>
+                {orderedDays.map((dayKey) => (
+                  <option value={dayKey}>
+                    {dayOptionLabels[dayKey] ?? dayKey} ({dayCounts.get(dayKey) ?? 0})
+                  </option>
+                ))}
+              </select>
+              <svg
+                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600"
+                viewBox="0 0 12 12"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <!-- Selector de idioma -->
+            <div class="relative col-span-1 lg:w-40 lg:shrink-0">
+              <label for="archive-language" class="sr-only">Filtrar por idioma</label>
+              <select
+                id="archive-language"
+                class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+              >
+                <option value="all">Idiomas</option>
+                {languages.map((language) => (
+                  <option value={language}>{language}</option>
+                ))}
+              </select>
+              <svg
+                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600"
+                viewBox="0 0 12 12"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-[13.5px] text-neutral-600">
+            <p id="archive-counter" aria-live="polite">
+              {preparedArticles.length} artículos en archivo
+            </p>
+            <button
+              id="archive-reset"
+              type="button"
+              hidden
+              class="min-h-[32px] cursor-pointer text-neutral-700 underline underline-offset-4 decoration-neutral-400 hover:text-neutral-950"
+            >
+              Limpiar filtros
+            </button>
+          </div>
+        </section>
+
+        <!-- Lista agrupada por día -->
+        <div id="archive-groups" aria-label="Artículos archivados por fecha"></div>
+
+        <div id="archive-load-more-wrap" hidden class="mt-8 text-center">
+          <button
+            id="archive-load-more"
+            type="button"
+            class="min-h-[44px] cursor-pointer border border-neutral-300 bg-white px-5 py-2.5 text-[14px] text-neutral-900 hover:border-neutral-900"
+          >
+            Mostrar más artículos
+          </button>
+        </div>
+
+        <div id="archive-empty" hidden class="py-16 text-center">
+          <p class="text-base text-neutral-600">
+            No se encontraron artículos archivados con los criterios seleccionados.
+          </p>
+          <button
+            id="archive-empty-reset"
+            type="button"
+            class="mt-4 min-h-[44px] cursor-pointer border border-neutral-300 px-4 py-2 text-[14px] text-neutral-900 hover:border-neutral-900"
+          >
+            Mostrar todo el archivo
+          </button>
+        </div>
+      </main>
+    </div>
+
+    <footer class="mt-16 pb-12 sm:mt-20 sm:pb-14">
+      <p class="text-[13px] text-neutral-500">
+        Hemeroteca · Archivo histórico de los últimos {history.retention_days ?? 90} días ·{' '}
+        <a href={baseUrl} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+          Volver al directorio
+        </a>
+      </p>
+    </footer>
+  </div>
+
+  <script
+    id="archive-data"
+    type="application/json"
+    set:html={JSON.stringify(archivePayload).replace(/</g, '\\u003c')}
+  />
+
+  <script>
+    import { initArchive } from '../scripts/archive';
+    initArchive();
+  </script>
+</Layout>

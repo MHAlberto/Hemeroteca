@@ -22,6 +22,19 @@ export interface ArticleItem {
   published_at: string;
 }
 
+export interface ArchivedArticle extends ArticleItem {
+  publication_id: string;
+  detected_at?: string;
+  edition_date?: string;
+}
+
+export interface ArticlesHistoryPayload {
+  updated_at: string;
+  retention_days: number;
+  count: number;
+  articles: ArchivedArticle[];
+}
+
 export interface PublicationUpdate {
   id: string;
   new_count: number;
@@ -34,6 +47,9 @@ export interface PublicationUpdate {
 
 export interface UpdatesSummary {
   updated_at: string;
+  edition_date?: string;
+  detection_mode?: string;
+  max_age_days?: number;
   window_start: string;
   window_end: string;
   timezone: string;

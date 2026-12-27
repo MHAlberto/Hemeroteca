@@ -3,7 +3,7 @@
     "id": "1000-word-philosophy",
     "name": "1000-Word Philosophy",
     "url": "https://1000wordphilosophy.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=1000wordphilosophy.com&sz=64",
+    "favicon": "favicons/1000-word-philosophy.jpg",
     "description": "Antología introductoria de ensayos filosóficos breves escritos por académicos sobre ética, epistemología, metafísica e historia de la filosofía.",
     "categories": [
       "Filosofía",
@@ -16,7 +16,7 @@
     "id": "aeon",
     "name": "Aeon",
     "url": "https://aeon.co",
-    "favicon": "https://www.google.com/s2/favicons?domain=aeon.co&sz=64",
+    "favicon": "favicons/aeon.png",
     "description": "Revista digital dedicada a ensayos profundos sobre filosofía, ciencia, psicología, historia y grandes preguntas sobre la condición humana.",
     "categories": [
       "Filosofía",
@@ -31,7 +31,7 @@
     "id": "agencia-sinc",
     "name": "Agencia SINC",
     "url": "https://www.agenciasinc.es",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.agenciasinc.es&sz=64",
+    "favicon": "favicons/agencia-sinc.png",
     "description": "Servicio público de información y noticias científicas en español con reportajes verificados sobre biología, física, astronomía y medio ambiente.",
     "categories": [
       "Biología",
@@ -47,7 +47,7 @@
     "id": "agenda-estado-de-derecho",
     "name": "Agenda Estado de Derecho",
     "url": "https://agendaestadodederecho.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=agendaestadodederecho.com&sz=64",
+    "favicon": "favicons/agenda-estado-de-derecho.png",
     "description": "Plataforma académica iberoamericana de análisis jurídico sobre derecho constitucional, derechos humanos, democracia y justicia.",
     "categories": [
       "Derecho",
@@ -60,7 +60,7 @@
     "id": "allegra-lab",
     "name": "Allegra Lab",
     "url": "https://allegralaboratory.net",
-    "favicon": "https://www.google.com/s2/favicons?domain=allegralaboratory.net&sz=64",
+    "favicon": "favicons/allegra-lab.png",
     "description": "Publicación colectiva de antropología, derecho y ciencias sociales que difunde etnografías, reseñas y debates contemporáneos.",
     "categories": [
       "Antropología",
@@ -74,7 +74,7 @@
     "id": "archdaily",
     "name": "ArchDaily",
     "url": "https://www.archdaily.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.archdaily.com&sz=64",
+    "favicon": "favicons/archdaily.png",
     "description": "Archivo y revista global de arquitectura, urbanismo y diseño con documentación de obras, ensayos críticos y teoría espacial.",
     "categories": [
       "Arquitectura",
@@ -87,7 +87,7 @@
     "id": "asimov-press",
     "name": "Asimov Press",
     "url": "https://press.asimov.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=press.asimov.com&sz=64",
+    "favicon": "favicons/asimov-press.png",
     "description": "Revista científica dedicada a reportajes extensos sobre biología moderna, biotecnología, historia de la ciencia e innovación.",
     "categories": [
       "Biología",
@@ -101,7 +101,7 @@
     "id": "asterisk-magazine",
     "name": "Asterisk Magazine",
     "url": "https://asteriskmag.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=asteriskmag.com&sz=64",
+    "favicon": "favicons/asterisk-magazine.png",
     "description": "Revista trimestral de acceso abierto que publica ensayos y reportajes analíticos sobre ciencia, inteligencia artificial, biología y economía.",
     "categories": [
       "Multidisciplinario",
@@ -116,7 +116,7 @@
     "id": "astrobites",
     "name": "Astrobites",
     "url": "https://astrobites.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=astrobites.org&sz=64",
+    "favicon": "favicons/astrobites.png",
     "description": "Publicación diaria redactada por investigadores de posgrado que resume artículos recientes de astrofísica y astronomía observacional.",
     "categories": [
       "Astronomía",
@@ -130,7 +130,7 @@
     "id": "atlas-obscura",
     "name": "Atlas Obscura",
     "url": "https://www.atlasobscura.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.atlasobscura.com&sz=64",
+    "favicon": "favicons/atlas-obscura.png",
     "description": "Compendio editorial sobre lugares insólitos, historia cultural, geografía humana y patrimonio poco conocido alrededor del mundo.",
     "categories": [
       "Geografía",
@@ -145,7 +145,7 @@
     "id": "biographic",
     "name": "bioGraphic",
     "url": "https://www.biographic.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.biographic.com&sz=64",
+    "favicon": "favicons/biographic.png",
     "description": "Revista multimedia de la Academia de Ciencias de California dedicada a la biodiversidad, la biología evolutiva y la conservación ambiental.",
     "categories": [
       "Biología",
@@ -159,7 +159,7 @@
     "id": "books-and-ideas",
     "name": "Books & Ideas",
     "url": "https://booksandideas.net",
-    "favicon": "https://www.google.com/s2/favicons?domain=booksandideas.net&sz=64",
+    "favicon": "favicons/books-and-ideas.png",
     "description": "Edición en inglés de La Vie des Idées con ensayos críticos, debates intelectuales y reseñas de ciencias sociales e historia.",
     "categories": [
       "Historia",
@@ -174,7 +174,7 @@
     "id": "boston-review",
     "name": "Boston Review",
     "url": "https://www.bostonreview.net",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.bostonreview.net&sz=64",
+    "favicon": "favicons/boston-review.png",
     "description": "Foro político y literario de larga trayectoria que publica ensayos críticos, debates intelectuales, poesía y reseñas de libros.",
     "categories": [
       "Política",
@@ -189,7 +189,7 @@
     "id": "brainfacts",
     "name": "BrainFacts",
     "url": "https://www.brainfacts.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.brainfacts.org&sz=64",
+    "favicon": "favicons/brainfacts.png",
     "description": "Iniciativa educativa de la Society for Neuroscience con artículos revisados por especialistas sobre el cerebro y el sistema nervioso.",
     "categories": [
       "Neurociencia",
@@ -203,7 +203,7 @@
     "id": "carbon-brief",
     "name": "Carbon Brief",
     "url": "https://www.carbonbrief.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.carbonbrief.org&sz=64",
+    "favicon": "favicons/carbon-brief.png",
     "description": "Publicación especializada en ciencia climática, política energética y análisis de datos sobre el cambio climático global.",
     "categories": [
       "Medio ambiente",
@@ -217,7 +217,7 @@
     "id": "cern-courier",
     "name": "CERN Courier",
     "url": "https://cerncourier.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=cerncourier.com&sz=64",
+    "favicon": "favicons/cern-courier.jpg",
     "description": "Revista internacional del CERN dedicada a la física de altas energías, física de partículas, aceleradores y cosmología experimental.",
     "categories": [
       "Física",
@@ -230,7 +230,7 @@
     "id": "chalkdust",
     "name": "Chalkdust",
     "url": "https://chalkdustmagazine.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=chalkdustmagazine.com&sz=64",
+    "favicon": "favicons/chalkdust.png",
     "description": "Revista de divulgación matemática editada en University College London con artículos accesibles, problemas y entrevistas.",
     "categories": [
       "Matemáticas",
@@ -243,7 +243,7 @@
     "id": "chemical-and-engineering-news",
     "name": "Chemical & Engineering News",
     "url": "https://cen.acs.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=cen.acs.org&sz=64",
+    "favicon": "favicons/chemical-and-engineering-news.png",
     "description": "Publicación de la American Chemical Society que cubre avances científicos, industria química, materiales y sostenibilidad.",
     "categories": [
       "Química",
@@ -257,7 +257,7 @@
     "id": "ciencia-del-sur",
     "name": "Ciencia del Sur",
     "url": "https://cienciadelsur.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=cienciadelsur.com&sz=64",
+    "favicon": "favicons/ciencia-del-sur.png",
     "description": "Medio sudamericano de periodismo y divulgación científica con artículos de física, astronomía, biología y política científica.",
     "categories": [
       "Física",
@@ -272,7 +272,7 @@
     "id": "como-ves",
     "name": "¿Cómo ves?",
     "url": "https://www.comoves.unam.mx",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.comoves.unam.mx&sz=64",
+    "favicon": "favicons/como-ves.png",
     "description": "Revista de divulgación de la ciencia de la UNAM con artículos sobre física, biología, química, astronomía y salud.",
     "categories": [
       "Física",
@@ -288,7 +288,7 @@
     "id": "compound-interest",
     "name": "Compound Interest",
     "url": "https://www.compoundchem.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.compoundchem.com&sz=64",
+    "favicon": "favicons/compound-interest.png",
     "description": "Proyecto de divulgación química que explica la composición y las reacciones de sustancias cotidianas y descubrimientos recientes.",
     "categories": [
       "Química",
@@ -301,7 +301,7 @@
     "id": "ctxt",
     "name": "CTXT",
     "url": "https://ctxt.es",
-    "favicon": "https://www.google.com/s2/favicons?domain=ctxt.es&sz=64",
+    "favicon": "favicons/ctxt.png",
     "description": "Revista española independiente de análisis político, economía, sociología y cultura con reportajes de fondo y columnas de ensayo.",
     "categories": [
       "Política",
@@ -316,7 +316,7 @@
     "id": "cuaderno-de-cultura-cientifica",
     "name": "Cuaderno de Cultura Científica",
     "url": "https://culturacientifica.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=culturacientifica.com&sz=64",
+    "favicon": "favicons/cuaderno-de-cultura-cientifica.jpg",
     "description": "Publicación de la Cátedra de Cultura Científica de la UPV/EHU con artículos diarios de matemáticas, física, química y biología.",
     "categories": [
       "Matemáticas",
@@ -332,7 +332,7 @@
     "id": "cuadernos-hispanoamericanos",
     "name": "Cuadernos Hispanoamericanos",
     "url": "https://cuadernoshispanoamericanos.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=cuadernoshispanoamericanos.com&sz=64",
+    "favicon": "favicons/cuadernos-hispanoamericanos.png",
     "description": "Revista literaria y cultural fundada en 1948, dedicada al ensayo, la crítica literaria, la historia y el pensamiento iberoamericano.",
     "categories": [
       "Literatura",
@@ -346,7 +346,7 @@
     "id": "daily-nous",
     "name": "Daily Nous",
     "url": "https://dailynous.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=dailynous.com&sz=64",
+    "favicon": "favicons/daily-nous.jpg",
     "description": "Publicación de referencia para la comunidad filosófica internacional con debates, noticias académicas y ensayos de actualidad.",
     "categories": [
       "Filosofía",
@@ -359,7 +359,7 @@
     "id": "dissent-magazine",
     "name": "Dissent Magazine",
     "url": "https://dissentmagazine.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=dissentmagazine.org&sz=64",
+    "favicon": "favicons/dissent-magazine.png",
     "description": "Revista trimestral fundada en 1954 dedicada al ensayo político, la historia social, la teoría democrática y la crítica cultural.",
     "categories": [
       "Política",
@@ -373,7 +373,7 @@
     "id": "e-flux",
     "name": "e-flux",
     "url": "https://www.e-flux.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.e-flux.com&sz=64",
+    "favicon": "favicons/e-flux.png",
     "description": "Plataforma y revista crítica internacional de arte contemporáneo, teoría estética, filosofía y arquitectura.",
     "categories": [
       "Arte y cultura",
@@ -387,7 +387,7 @@
     "id": "earthsky",
     "name": "EarthSky",
     "url": "https://earthsky.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=earthsky.org&sz=64",
+    "favicon": "favicons/earthsky.png",
     "description": "Medio de divulgación enfocado en astronomía, observación del cielo, ciencias de la Tierra y fenómenos ambientales.",
     "categories": [
       "Astronomía",
@@ -401,7 +401,7 @@
     "id": "edutopia",
     "name": "Edutopia",
     "url": "https://www.edutopia.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.edutopia.org&sz=64",
+    "favicon": "favicons/edutopia.png",
     "description": "Publicación de la Fundación Educativa George Lucas dedicada a pedagogía basada en evidencia, aprendizaje y psicología escolar.",
     "categories": [
       "Educación",
@@ -414,7 +414,7 @@
     "id": "el-gato-y-la-caja",
     "name": "El Gato y la Caja",
     "url": "https://elgatoylacaja.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=elgatoylacaja.com&sz=64",
+    "favicon": "favicons/el-gato-y-la-caja.png",
     "description": "Proyecto editorial argentino de comunicación científica con ensayos rigurosos sobre neurociencia, biología, psicología y sociedad.",
     "categories": [
       "Neurociencia",
@@ -429,7 +429,7 @@
     "id": "el-malpensante",
     "name": "El Malpensante",
     "url": "https://elmalpensante.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=elmalpensante.com&sz=64",
+    "favicon": "favicons/el-malpensante.png",
     "description": "Revista cultural colombiana reconocida por sus crónicas, ensayos literarios, crítica de arte e historia contemporánea.",
     "categories": [
       "Literatura",
@@ -443,7 +443,7 @@
     "id": "el-orden-mundial",
     "name": "El Orden Mundial",
     "url": "https://elordenmundial.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=elordenmundial.com&sz=64",
+    "favicon": "favicons/el-orden-mundial.png",
     "description": "Medio de análisis divulgativo en español especializado en geopolítica, relaciones internacionales, cartografía e historia.",
     "categories": [
       "Geopolítica",
@@ -458,7 +458,7 @@
     "id": "epoch-ai",
     "name": "Epoch AI",
     "url": "https://epoch.ai",
-    "favicon": "https://www.google.com/s2/favicons?domain=epoch.ai&sz=64",
+    "favicon": "favicons/epoch-ai.png",
     "description": "Instituto de investigación que publica estudios empíricos y análisis sobre tendencias, cómputo e impacto económico de la inteligencia artificial.",
     "categories": [
       "Inteligencia artificial",
@@ -472,7 +472,7 @@
     "id": "failed-architecture",
     "name": "Failed Architecture",
     "url": "https://failedarchitecture.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=failedarchitecture.com&sz=64",
+    "favicon": "favicons/failed-architecture.png",
     "description": "Plataforma de investigación y crítica arquitectónica que examina la dimensión política, social y urbana del entorno construido.",
     "categories": [
       "Arquitectura",
@@ -486,7 +486,7 @@
     "id": "filosofia-y-co",
     "name": "Filosofía & Co.",
     "url": "https://filco.es",
-    "favicon": "https://www.google.com/s2/favicons?domain=filco.es&sz=64",
+    "favicon": "favicons/filosofia-y-co.png",
     "description": "Revista y plataforma en español dedicada a la difusión de la filosofía clásica y contemporánea, el pensamiento crítico y la cultura.",
     "categories": [
       "Filosofía",
@@ -500,7 +500,7 @@
     "id": "foreign-policy-in-focus",
     "name": "Foreign Policy in Focus",
     "url": "https://fpif.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=fpif.org&sz=64",
+    "favicon": "favicons/foreign-policy-in-focus.png",
     "description": "Proyecto del Institute for Policy Studies que publica análisis de acceso abierto sobre geopolítica, diplomacia y asuntos globales.",
     "categories": [
       "Geopolítica",
@@ -513,7 +513,7 @@
     "id": "fronterad",
     "name": "FronteraD",
     "url": "https://www.fronterad.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.fronterad.com&sz=64",
+    "favicon": "favicons/fronterad.jpg",
     "description": "Revista digital española de reportajes, historia, literatura, ensayo político y crítica cultural de largo aliento.",
     "categories": [
       "Historia",
@@ -528,7 +528,7 @@
     "id": "greater-good-magazine",
     "name": "Greater Good Magazine",
     "url": "https://greatergood.berkeley.edu",
-    "favicon": "https://www.google.com/s2/favicons?domain=greatergood.berkeley.edu&sz=64",
+    "favicon": "favicons/greater-good-magazine.png",
     "description": "Publicación del Greater Good Science Center de UC Berkeley sobre psicología del bienestar, empatía, neurociencia social y educación.",
     "categories": [
       "Psicología",
@@ -542,7 +542,7 @@
     "id": "hyperallergic",
     "name": "Hyperallergic",
     "url": "https://hyperallergic.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=hyperallergic.com&sz=64",
+    "favicon": "favicons/hyperallergic.png",
     "description": "Publicación independiente de crítica, noticias y ensayos sobre arte visual, museos, arquitectura y cultura contemporánea.",
     "categories": [
       "Arte y cultura",
@@ -555,7 +555,7 @@
     "id": "ieee-spectrum",
     "name": "IEEE Spectrum",
     "url": "https://spectrum.ieee.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=spectrum.ieee.org&sz=64",
+    "favicon": "favicons/ieee-spectrum.png",
     "description": "Revista insignia del IEEE con reportajes técnicos y análisis sobre ingeniería, computación, robótica e inteligencia artificial.",
     "categories": [
       "Tecnología",
@@ -569,7 +569,7 @@
     "id": "internet-encyclopedia-of-philosophy",
     "name": "Internet Encyclopedia of Philosophy",
     "url": "https://iep.utm.edu",
-    "favicon": "https://www.google.com/s2/favicons?domain=iep.utm.edu&sz=64",
+    "favicon": "favicons/internet-encyclopedia-of-philosophy.png",
     "description": "Enciclopedia académica arbitrada y de acceso abierto sobre corrientes, problemas y autores de la filosofía y la filosofía de la religión.",
     "categories": [
       "Filosofía",
@@ -582,7 +582,7 @@
     "id": "jacobin-america-latina",
     "name": "Jacobin América Latina",
     "url": "https://jacobinlat.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=jacobinlat.com&sz=64",
+    "favicon": "favicons/jacobin-america-latina.png",
     "description": "Edición latinoamericana dedicada al análisis político, historia económica, teoría social y debates contemporáneos de la región.",
     "categories": [
       "Política",
@@ -597,7 +597,7 @@
     "id": "jot-down",
     "name": "Jot Down",
     "url": "https://www.jotdown.es",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.jotdown.es&sz=64",
+    "favicon": "favicons/jot-down.png",
     "description": "Revista cultural española célebre por sus entrevistas extensas y ensayos de largo aliento sobre literatura, historia, cine y pensamiento.",
     "categories": [
       "Arte y cultura",
@@ -612,7 +612,7 @@
     "id": "jstor-daily",
     "name": "JSTOR Daily",
     "url": "https://daily.jstor.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=daily.jstor.org&sz=64",
+    "favicon": "favicons/jstor-daily.jpg",
     "description": "Revista digital que contextualiza acontecimientos y temas culturales a partir de investigaciones académicas archivadas en JSTOR.",
     "categories": [
       "Historia",
@@ -627,7 +627,7 @@
     "id": "just-security",
     "name": "Just Security",
     "url": "https://www.justsecurity.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.justsecurity.org&sz=64",
+    "favicon": "favicons/just-security.png",
     "description": "Foro jurídico basado en la Universidad de Nueva York centrado en derecho internacional, derechos humanos y política exterior.",
     "categories": [
       "Derecho",
@@ -641,7 +641,7 @@
     "id": "knowable-magazine",
     "name": "Knowable Magazine",
     "url": "https://knowablemagazine.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=knowablemagazine.org&sz=64",
+    "favicon": "favicons/knowable-magazine.png",
     "description": "Revista científica de Annual Reviews que traduce revisiones académicas clave en artículos claros sobre biología, mente y entorno.",
     "categories": [
       "Biología",
@@ -656,7 +656,7 @@
     "id": "la-vie-des-idees",
     "name": "La Vie des Idées",
     "url": "https://laviedesidees.fr",
-    "favicon": "https://www.google.com/s2/favicons?domain=laviedesidees.fr&sz=64",
+    "favicon": "favicons/la-vie-des-idees.png",
     "description": "Revista intelectual francesa vinculada al Collège de France que publica ensayos y debates sobre sociología, historia, filosofía y política.",
     "categories": [
       "Filosofía",
@@ -671,7 +671,7 @@
     "id": "laphams-quarterly",
     "name": "Lapham's Quarterly",
     "url": "https://www.laphamsquarterly.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.laphamsquarterly.org&sz=64",
+    "favicon": "favicons/laphams-quarterly.png",
     "description": "Revista de historia e ideas que reúne fuentes primarias, ensayos históricos y textos clásicos organizados en torno a grandes temas.",
     "categories": [
       "Historia",
@@ -685,7 +685,7 @@
     "id": "letras-libres",
     "name": "Letras Libres",
     "url": "https://letraslibres.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=letraslibres.com&sz=64",
+    "favicon": "favicons/letras-libres.png",
     "description": "Revista mexicana y española de ensayo, literatura, crítica cultural y análisis político con colaboradores de todo el mundo hispanohablante.",
     "categories": [
       "Literatura",
@@ -700,7 +700,7 @@
     "id": "longreads",
     "name": "Longreads",
     "url": "https://longreads.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=longreads.com&sz=64",
+    "favicon": "favicons/longreads.png",
     "description": "Publicación y curaduría dedicada al ensayo narrativo, la crónica extensa y el periodismo de profundidad en distintas disciplinas.",
     "categories": [
       "Literatura",
@@ -714,7 +714,7 @@
     "id": "los-angeles-review-of-books",
     "name": "Los Angeles Review of Books",
     "url": "https://lareviewofbooks.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=lareviewofbooks.org&sz=64",
+    "favicon": "favicons/los-angeles-review-of-books.png",
     "description": "Publicación literaria y cultural sin fines de lucro dedicada a reseñas extensas, ensayos críticos y entrevistas sobre libros e ideas.",
     "categories": [
       "Literatura",
@@ -729,7 +729,7 @@
     "id": "marginalia-review-of-books",
     "name": "Marginalia Review of Books",
     "url": "https://themarginaliareview.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=themarginaliareview.com&sz=64",
+    "favicon": "favicons/marginalia-review-of-books.png",
     "description": "Revista académica dedicada a reseñas y ensayos sobre historia de las religiones, filosofía, mitología y estudios culturales.",
     "categories": [
       "Religión y mitología",
@@ -743,7 +743,7 @@
     "id": "mit-technology-review",
     "name": "MIT Technology Review",
     "url": "https://www.technologyreview.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64",
+    "favicon": "favicons/mit-technology-review.png",
     "description": "Publicación del Instituto Tecnológico de Massachusetts que analiza tecnologías emergentes, inteligencia artificial, biotecnología y energía.",
     "categories": [
       "Tecnología",
@@ -757,7 +757,7 @@
     "id": "mongabay",
     "name": "Mongabay",
     "url": "https://news.mongabay.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=news.mongabay.com&sz=64",
+    "favicon": "favicons/mongabay.jpg",
     "description": "Organización periodística independiente especializada en ciencia de la conservación, biodiversidad, bosques y geografía ambiental.",
     "categories": [
       "Medio ambiente",
@@ -771,7 +771,7 @@
     "id": "nada-es-gratis",
     "name": "Nada es Gratis",
     "url": "https://nadaesgratis.es",
-    "favicon": "https://nadaesgratis.es/wp-content/plugins/multicons/images/favicon.ico",
+    "favicon": "favicons/nada-es-gratis.ico",
     "description": "Publicación de la Asociación de Economía Nada es Gratis con análisis académicos accesibles sobre economía pública, mercados y educación.",
     "categories": [
       "Economía",
@@ -785,7 +785,7 @@
     "id": "nautilus",
     "name": "Nautilus",
     "url": "https://nautil.us",
-    "favicon": "https://www.google.com/s2/favicons?domain=nautil.us&sz=64",
+    "favicon": "favicons/nautilus.png",
     "description": "Revista científica que conecta la física, la biología y la neurociencia con la filosofía y la cultura mediante relatos temáticos.",
     "categories": [
       "Física",
@@ -800,7 +800,7 @@
     "id": "neuroscience-news",
     "name": "Neuroscience News",
     "url": "https://neurosciencenews.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=neurosciencenews.com&sz=64",
+    "favicon": "favicons/neuroscience-news.jpg",
     "description": "Revista independiente de divulgación que reúne investigaciones recientes en neurociencia, psicología cognitiva e inteligencia artificial.",
     "categories": [
       "Neurociencia",
@@ -814,7 +814,7 @@
     "id": "nexos",
     "name": "Nexos",
     "url": "https://www.nexos.com.mx",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.nexos.com.mx&sz=64",
+    "favicon": "favicons/nexos.png",
     "description": "Revista mexicana de sociedad, ciencia, política e historia con ensayos, debates públicos y secciones especializadas en economía y derecho.",
     "categories": [
       "Política",
@@ -829,7 +829,7 @@
     "id": "noema",
     "name": "Noema",
     "url": "https://www.noemamag.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.noemamag.com&sz=64",
+    "favicon": "favicons/noema.jpg",
     "description": "Revista del Instituto Berggruen que explora las transformaciones contemporáneas en filosofía, geopolítica, tecnología y gobernanza.",
     "categories": [
       "Filosofía",
@@ -844,7 +844,7 @@
     "id": "nrich",
     "name": "NRICH",
     "url": "https://nrich.maths.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=nrich.maths.org&sz=64",
+    "favicon": "favicons/nrich.png",
     "description": "Iniciativa de la Universidad de Cambridge con artículos, problemas abiertos y recursos para profundizar en el pensamiento matemático.",
     "categories": [
       "Matemáticas",
@@ -857,7 +857,7 @@
     "id": "nueva-sociedad",
     "name": "Nueva Sociedad",
     "url": "https://nuso.org",
-    "favicon": "https://static.nuso.org/static/images/favicon.ico",
+    "favicon": "favicons/nueva-sociedad.ico",
     "description": "Revista latinoamericana de ciencias sociales dedicada al análisis político, económico, sociológico y geopolítico de la región.",
     "categories": [
       "Política",
@@ -872,7 +872,7 @@
     "id": "observatorio-ife",
     "name": "Observatorio del Instituto para el Futuro de la Educación",
     "url": "https://observatorio.tec.mx",
-    "favicon": "https://www.google.com/s2/favicons?domain=observatorio.tec.mx&sz=64",
+    "favicon": "favicons/observatorio-ife.png",
     "description": "Publicación del Tecnológico de Monterrey enfocada en innovación pedagógica, tendencias educativas y tecnología aplicada al aprendizaje.",
     "categories": [
       "Educación",
@@ -886,7 +886,7 @@
     "id": "open-culture",
     "name": "Open Culture",
     "url": "https://www.openculture.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.openculture.com&sz=64",
+    "favicon": "favicons/open-culture.png",
     "description": "Directorio y revista editorial que difunde ensayos, cursos universitarios gratuitos, literatura, filosofía y patrimonio cultural abierto.",
     "categories": [
       "Arte y cultura",
@@ -901,7 +901,7 @@
     "id": "our-world-in-data",
     "name": "Our World in Data",
     "url": "https://ourworldindata.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=ourworldindata.org&sz=64",
+    "favicon": "favicons/our-world-in-data.png",
     "description": "Publicación científica de acceso abierto con artículos y datos empíricos sobre desarrollo económico, salud global, demografía y medio ambiente.",
     "categories": [
       "Economía",
@@ -916,7 +916,7 @@
     "id": "physics-magazine",
     "name": "Physics Magazine",
     "url": "https://physics.aps.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=physics.aps.org&sz=64",
+    "favicon": "favicons/physics-magazine.png",
     "description": "Revista en línea de la American Physical Society que destaca y explica hallazgos sobresalientes en física teórica, experimental y astrofísica.",
     "categories": [
       "Física",
@@ -929,7 +929,7 @@
     "id": "places-journal",
     "name": "Places Journal",
     "url": "https://placesjournal.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=placesjournal.org&sz=64",
+    "favicon": "favicons/places-journal.png",
     "description": "Revista académica pública dedicada a la arquitectura, el paisaje, el urbanismo y la geografía cultural del espacio construido.",
     "categories": [
       "Arquitectura",
@@ -944,7 +944,7 @@
     "id": "plus-magazine",
     "name": "Plus Magazine",
     "url": "https://plus.maths.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=plus.maths.org&sz=64",
+    "favicon": "favicons/plus-magazine.png",
     "description": "Revista digital de la Universidad de Cambridge que acerca las matemáticas puras y aplicadas, la física y sus aplicaciones cotidianas.",
     "categories": [
       "Matemáticas",
@@ -958,7 +958,7 @@
     "id": "politica-exterior",
     "name": "Política Exterior",
     "url": "https://www.politicaexterior.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.politicaexterior.com&sz=64",
+    "favicon": "favicons/politica-exterior.png",
     "description": "Revista española de relaciones internacionales, geopolítica y economía global con ensayos firmados por diplomáticos y académicos.",
     "categories": [
       "Geopolítica",
@@ -972,7 +972,7 @@
     "id": "principia",
     "name": "Principia",
     "url": "https://principia.io",
-    "favicon": "https://www.google.com/s2/favicons?domain=principia.io&sz=64",
+    "favicon": "favicons/principia.png",
     "description": "Revista española de divulgación que tiende puentes entre las ciencias naturales y las humanidades mediante relatos rigurosos y accesibles.",
     "categories": [
       "Biología",
@@ -987,7 +987,7 @@
     "id": "project-syndicate",
     "name": "Project Syndicate",
     "url": "https://www.project-syndicate.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.project-syndicate.org&sz=64",
+    "favicon": "favicons/project-syndicate.png",
     "description": "Foro internacional de análisis en el que economistas, académicos y líderes públicos escriben sobre economía global y geopolítica.",
     "categories": [
       "Economía",
@@ -1001,7 +1001,7 @@
     "id": "psyche",
     "name": "Psyche",
     "url": "https://psyche.co",
-    "favicon": "https://www.google.com/s2/favicons?domain=psyche.co&sz=64",
+    "favicon": "favicons/psyche.png",
     "description": "Revista hermana de Aeon dedicada a la vida interior, con ensayos y guías prácticas sobre psicología, filosofía mental y neurociencia.",
     "categories": [
       "Psicología",
@@ -1015,7 +1015,7 @@
     "id": "public-books",
     "name": "Public Books",
     "url": "https://www.publicbooks.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.publicbooks.org&sz=64",
+    "favicon": "favicons/public-books.png",
     "description": "Revista en línea de crítica literaria, humanidades y ciencias sociales escrita por investigadores para un público amplio.",
     "categories": [
       "Literatura",
@@ -1030,7 +1030,7 @@
     "id": "quanta-magazine",
     "name": "Quanta Magazine",
     "url": "https://www.quantamagazine.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.quantamagazine.org&sz=64",
+    "favicon": "favicons/quanta-magazine.png",
     "description": "Publicación de la Fundación Simons especializada en avances fundamentales de matemáticas, física teórica, biología y ciencias de la computación.",
     "categories": [
       "Matemáticas",
@@ -1045,7 +1045,7 @@
     "id": "rest-of-world",
     "name": "Rest of World",
     "url": "https://restofworld.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=restofworld.org&sz=64",
+    "favicon": "favicons/rest-of-world.png",
     "description": "Publicación periodística sin fines de lucro que documenta el impacto de la tecnología, la economía digital y la geopolítica fuera de Occidente.",
     "categories": [
       "Tecnología",
@@ -1059,7 +1059,7 @@
     "id": "revista-anfibia",
     "name": "Revista Anfibia",
     "url": "https://www.revistaanfibia.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.revistaanfibia.com&sz=64",
+    "favicon": "favicons/revista-anfibia.png",
     "description": "Revista digital de la Universidad Nacional de San Martín que combina crónica narrativa con rigor académico en sociología y antropología.",
     "categories": [
       "Sociología",
@@ -1074,7 +1074,7 @@
     "id": "revista-ciencia",
     "name": "Revista Ciencia",
     "url": "https://www.revistaciencia.amc.edu.mx",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.revistaciencia.amc.edu.mx&sz=64",
+    "favicon": "favicons/revista-ciencia.png",
     "description": "Órgano de divulgación de la Academia Mexicana de Ciencias con números monográficos sobre física, química, biología y matemáticas.",
     "categories": [
       "Física",
@@ -1089,7 +1089,7 @@
     "id": "revista-de-la-universidad-de-mexico",
     "name": "Revista de la Universidad de México",
     "url": "https://www.revistadelauniversidad.mx",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.revistadelauniversidad.mx&sz=64",
+    "favicon": "favicons/revista-de-la-universidad-de-mexico.png",
     "description": "Publicación cultural de la UNAM con ensayos literarios, filosóficos, científicos y artísticos organizados en dossiers mensuales.",
     "categories": [
       "Literatura",
@@ -1104,7 +1104,7 @@
     "id": "sapiens",
     "name": "SAPIENS",
     "url": "https://www.sapiens.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.sapiens.org&sz=64",
+    "favicon": "favicons/sapiens.png",
     "description": "Revista digital respaldada por la Fundación Wenner-Gren dedicada a divulgar hallazgos de antropología cultural, arqueología y evolución humana.",
     "categories": [
       "Antropología",
@@ -1118,7 +1118,7 @@
     "id": "scotusblog",
     "name": "SCOTUSblog",
     "url": "https://www.scotusblog.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.scotusblog.com&sz=64",
+    "favicon": "favicons/scotusblog.png",
     "description": "Publicación jurídica de referencia dedicada al análisis riguroso e independiente de los casos y precedentes de la Corte Suprema estadounidense.",
     "categories": [
       "Derecho",
@@ -1131,7 +1131,7 @@
     "id": "stanford-encyclopedia-of-philosophy",
     "name": "Stanford Encyclopedia of Philosophy",
     "url": "https://plato.stanford.edu",
-    "favicon": "https://www.google.com/s2/favicons?domain=plato.stanford.edu&sz=64",
+    "favicon": "favicons/stanford-encyclopedia-of-philosophy.png",
     "description": "Obra de referencia filosófica dinámica y arbitrada de la Universidad de Stanford, considerada la principal fuente abierta de la disciplina.",
     "categories": [
       "Filosofía"
@@ -1143,7 +1143,7 @@
     "id": "the-conversation",
     "name": "The Conversation",
     "url": "https://theconversation.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=theconversation.com&sz=64",
+    "favicon": "favicons/the-conversation.jpg",
     "description": "Red internacional de divulgación donde investigadores y profesores universitarios escriben artículos de acceso abierto sobre temas actuales.",
     "categories": [
       "Multidisciplinario",
@@ -1158,7 +1158,7 @@
     "id": "the-diplomat",
     "name": "The Diplomat",
     "url": "https://thediplomat.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=thediplomat.com&sz=64",
+    "favicon": "favicons/the-diplomat.png",
     "description": "Publicación especializada en política internacional, geopolítica, seguridad y economía de la región de Asia-Pacífico.",
     "categories": [
       "Geopolítica",
@@ -1172,7 +1172,7 @@
     "id": "the-gradient",
     "name": "The Gradient",
     "url": "https://thegradient.pub",
-    "favicon": "https://www.google.com/s2/favicons?domain=thegradient.pub&sz=64",
+    "favicon": "favicons/the-gradient.png",
     "description": "Publicación digital editada por investigadores que ofrece análisis técnicos, perspectivas históricas y debates sobre inteligencia artificial.",
     "categories": [
       "Inteligencia artificial",
@@ -1185,7 +1185,7 @@
     "id": "the-hechinger-report",
     "name": "The Hechinger Report",
     "url": "https://hechingerreport.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=hechingerreport.org&sz=64",
+    "favicon": "favicons/the-hechinger-report.jpg",
     "description": "Medio sin fines de lucro del Teachers College de la Universidad de Columbia enfocado en desigualdad, políticas públicas e innovación educativa.",
     "categories": [
       "Educación",
@@ -1198,7 +1198,7 @@
     "id": "the-immanent-frame",
     "name": "The Immanent Frame",
     "url": "https://tif.ssrc.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=tif.ssrc.org&sz=64",
+    "favicon": "favicons/the-immanent-frame.png",
     "description": "Foro del Social Science Research Council dedicado a ensayos académicos sobre secularismo, religión, ética y esfera pública.",
     "categories": [
       "Religión y mitología",
@@ -1213,7 +1213,7 @@
     "id": "the-marginalian",
     "name": "The Marginalian",
     "url": "https://www.themarginalian.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.themarginalian.org&sz=64",
+    "favicon": "favicons/the-marginalian.png",
     "description": "Archivo ensayístico de Maria Popova dedicado a la intersección entre literatura, filosofía, ciencia, arte y búsqueda de sentido.",
     "categories": [
       "Filosofía",
@@ -1228,7 +1228,7 @@
     "id": "the-markup",
     "name": "The Markup",
     "url": "https://themarkup.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=themarkup.org&sz=64",
+    "favicon": "favicons/the-markup.png",
     "description": "Redacción investigativa sin fines de lucro que examina el impacto social, jurídico y algorítmico de la tecnología y la inteligencia artificial.",
     "categories": [
       "Tecnología",
@@ -1243,7 +1243,7 @@
     "id": "the-mit-press-reader",
     "name": "The MIT Press Reader",
     "url": "https://thereader.mitpress.mit.edu",
-    "favicon": "https://www.google.com/s2/favicons?domain=thereader.mitpress.mit.edu&sz=64",
+    "favicon": "favicons/the-mit-press-reader.png",
     "description": "Revista digital de MIT Press con ensayos y extractos accesibles sobre ciencia, tecnología, filosofía, arte y pensamiento contemporáneo.",
     "categories": [
       "Multidisciplinario",
@@ -1258,7 +1258,7 @@
     "id": "the-public-domain-review",
     "name": "The Public Domain Review",
     "url": "https://publicdomainreview.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=publicdomainreview.org&sz=64",
+    "favicon": "favicons/the-public-domain-review.png",
     "description": "Revista en línea dedicada a explorar obras curiosas y notables de la historia del arte, la literatura y la ciencia en dominio público.",
     "categories": [
       "Historia",
@@ -1272,7 +1272,7 @@
     "id": "the-revealer",
     "name": "The Revealer",
     "url": "https://therevealer.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=therevealer.org&sz=64",
+    "favicon": "favicons/the-revealer.png",
     "description": "Revista del Center for Religion and Media de la Universidad de Nueva York sobre religión, mitología, medios y cultura contemporánea.",
     "categories": [
       "Religión y mitología",
@@ -1286,7 +1286,7 @@
     "id": "the-society-pages",
     "name": "The Society Pages",
     "url": "https://thesocietypages.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=thesocietypages.org&sz=64",
+    "favicon": "favicons/the-society-pages.png",
     "description": "Proyecto editorial de ciencias sociales de la Universidad de Minnesota que difunde investigación sociológica y antropológica para público general.",
     "categories": [
       "Sociología",
@@ -1299,7 +1299,7 @@
     "id": "the-transmitter",
     "name": "The Transmitter",
     "url": "https://www.thetransmitter.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.thetransmitter.org&sz=64",
+    "favicon": "favicons/the-transmitter.png",
     "description": "Publicación de la Fundación Simons que reúne noticias, ensayos y análisis en profundidad para la comunidad internacional de neurociencia.",
     "categories": [
       "Neurociencia",
@@ -1313,7 +1313,7 @@
     "id": "undark-magazine",
     "name": "Undark Magazine",
     "url": "https://undark.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=undark.org&sz=64",
+    "favicon": "favicons/undark-magazine.png",
     "description": "Revista digital del programa Knight Science Journalism del MIT enfocada en la compleja intersección entre ciencia y sociedad.",
     "categories": [
       "Multidisciplinario",
@@ -1328,7 +1328,7 @@
     "id": "universe-today",
     "name": "Universe Today",
     "url": "https://www.universetoday.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.universetoday.com&sz=64",
+    "favicon": "favicons/universe-today.png",
     "description": "Publicación de divulgación astronómica con cobertura diaria sobre exploración espacial, astrofísica, telescopios y ciencia planetaria.",
     "categories": [
       "Astronomía",
@@ -1341,7 +1341,7 @@
     "id": "verfassungsblog",
     "name": "Verfassungsblog",
     "url": "https://verfassungsblog.de",
-    "favicon": "https://www.google.com/s2/favicons?domain=verfassungsblog.de&sz=64",
+    "favicon": "favicons/verfassungsblog.png",
     "description": "Revista y foro académico de acceso abierto especializado en derecho constitucional, teoría del Estado y jurisprudencia europea e internacional.",
     "categories": [
       "Derecho",
@@ -1354,7 +1354,7 @@
     "id": "war-on-the-rocks",
     "name": "War on the Rocks",
     "url": "https://warontherocks.com",
-    "favicon": "https://www.google.com/s2/favicons?domain=warontherocks.com&sz=64",
+    "favicon": "favicons/war-on-the-rocks.png",
     "description": "Plataforma de ensayos y análisis estratégicos sobre geopolítica, seguridad internacional, historia militar y política exterior.",
     "categories": [
       "Geopolítica",
@@ -1368,7 +1368,7 @@
     "id": "words-without-borders",
     "name": "Words Without Borders",
     "url": "https://wordswithoutborders.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=wordswithoutborders.org&sz=64",
+    "favicon": "favicons/words-without-borders.png",
     "description": "Revista dedicada a la literatura internacional en traducción, con ficción, poesía, ensayo y reseñas de autores de todo el mundo.",
     "categories": [
       "Literatura",
@@ -1381,7 +1381,7 @@
     "id": "works-in-progress",
     "name": "Works in Progress",
     "url": "https://worksinprogress.co",
-    "favicon": "https://www.google.com/s2/favicons?domain=worksinprogress.co&sz=64",
+    "favicon": "favicons/works-in-progress.png",
     "description": "Revista ilustrada de ensayo histórico y económico sobre progreso científico, tecnología, urbanismo, arquitectura e instituciones.",
     "categories": [
       "Historia",
@@ -1396,7 +1396,7 @@
     "id": "world-history-encyclopedia",
     "name": "World History Encyclopedia",
     "url": "https://www.worldhistory.org",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.worldhistory.org&sz=64",
+    "favicon": "favicons/world-history-encyclopedia.png",
     "description": "Enciclopedia histórica sin fines de lucro revisada editorialmente, con artículos documentados sobre civilizaciones, mitología y geografía histórica.",
     "categories": [
       "Historia",
@@ -1410,7 +1410,7 @@
     "id": "yale-environment-360",
     "name": "Yale Environment 360",
     "url": "https://e360.yale.edu",
-    "favicon": "https://www.google.com/s2/favicons?domain=e360.yale.edu&sz=64",
+    "favicon": "favicons/yale-environment-360.png",
     "description": "Revista en línea de la Yale School of the Environment con reportajes, ensayos y entrevistas sobre ecología, clima y política ambiental.",
     "categories": [
       "Medio ambiente",

@@ -74,13 +74,67 @@ export function initDirectory(): void {
     document.querySelectorAll<HTMLButtonElement>('[data-articles-trigger]')
   );
 
+  const validCategories = new Set(
+    desktopCategoryButtons
+      .map((btn) => btn.dataset.desktopCategory || '')
+      .filter((c) => c && c !== 'all')
+  );
+  const validLanguages = new Set(
+    languageSelect
+      ? Array.from(languageSelect.options)
+          .map((opt) => opt.value)
+          .filter((v) => v !== 'all')
+      : []
+  );
+
   const totalCount = cards.length;
   let activeCategory = 'all';
   let activeLanguage = 'all';
   let activeQuery = '';
   let lastFocusedTrigger: HTMLElement | null = null;
 
-  // Graceful fallback if an external favicon fails to load
+  // Restaurar filtros desde la URL (?categoria=...&idioma=...&q=...)
+  function loadStateFromUrl(): void {
+    const params = new URLSearchParams(window.location.search);
+    const urlCat = params.get('categoria');
+    const urlLang = params.get('idioma');
+    const urlQuery = params.get('q');
+
+    activeCategory = urlCat && validCategories.has(urlCat) ? urlCat : 'all';
+    activeLanguage = urlLang && validLanguages.has(urlLang) ? urlLang : 'all';
+    activeQuery = urlQuery ?? '';
+
+    if (searchInput) searchInput.value = activeQuery;
+    if (languageSelect) languageSelect.value = activeLanguage;
+    if (mobileCategorySelect) mobileCategorySelect.value = activeCategory;
+  }
+
+  function syncUrlWithState(): void {
+    const url = new URL(window.location.href);
+    if (activeCategory !== 'all') {
+      url.searchParams.set('categoria', activeCategory);
+    } else {
+      url.searchParams.delete('categoria');
+    }
+    if (activeLanguage !== 'all') {
+      url.searchParams.set('idioma', activeLanguage);
+    } else {
+      url.searchParams.delete('idioma');
+    }
+    const trimmedQuery = activeQuery.trim();
+    if (trimmedQuery) {
+      url.searchParams.set('q', trimmedQuery);
+    } else {
+      url.searchParams.delete('q');
+    }
+    const nextHref = `${url.pathname}${url.search}${url.hash}`;
+    const currentHref = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+    if (nextHref !== currentHref) {
+      window.history.replaceState(null, '', nextHref);
+    }
+  }
+
+  // Respaldo tipográfico si falla algún favicon
   const faviconImages = document.querySelectorAll<HTMLImageElement>('[data-favicon-img]');
   faviconImages.forEach((img) => {
     const replaceWithInitial = () => {
@@ -108,8 +162,8 @@ export function initDirectory(): void {
     const count = entry.articles.length;
     dialogSubtitle.textContent =
       count === 1
-        ? '1 artículo nuevo en la última actualización diaria'
-        : `${count} artículos nuevos en la última actualización diaria`;
+        ? '1 artículo nuevo en la última actualización'
+        : `${count} artículos nuevos en la última actualización`;
 
     dialogList.innerHTML = '';
     dialogList.scrollTop = 0;
@@ -126,7 +180,7 @@ export function initDirectory(): void {
       link.textContent = article.title;
 
       const meta = document.createElement('div');
-      meta.className = 'mt-2 flex flex-wrap items-center justify-between gap-2 text-[12.5px] text-neutral-500';
+      meta.className = 'mt-2 flex flex-wrap items-center justify-between gap-2 text-[12.5px] text-neutral-600';
 
       const timeEl = document.createElement('time');
       timeEl.dateTime = article.published_at;
@@ -181,7 +235,6 @@ export function initDirectory(): void {
     lastFocusedTrigger = null;
   });
 
-  // Close when clicking the backdrop outside the dialog box
   dialog?.addEventListener('click', (event) => {
     if (event.target === dialog) {
       closeArticlesDialog();
@@ -221,7 +274,7 @@ export function initDirectory(): void {
     });
   }
 
-  function applyFilters(): void {
+  function applyFilters(syncUrl = true): void {
     const normalizedQuery = normalizeText(activeQuery);
     const terms = normalizedQuery ? normalizedQuery.split(/\s+/).filter(Boolean) : [];
     let visibleCount = 0;
@@ -269,6 +322,9 @@ export function initDirectory(): void {
     }
 
     syncCategoryControls();
+    if (syncUrl) {
+      syncUrlWithState();
+    }
   }
 
   function setCategory(category: string): void {
@@ -355,5 +411,11 @@ export function initDirectory(): void {
   resetFiltersBtn?.addEventListener('click', resetAll);
   emptyResetBtn?.addEventListener('click', resetAll);
 
-  applyFilters();
+  window.addEventListener('popstate', () => {
+    loadStateFromUrl();
+    applyFilters(false);
+  });
+
+  loadStateFromUrl();
+  applyFilters(false);
 }

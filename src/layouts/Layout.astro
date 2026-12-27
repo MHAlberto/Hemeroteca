@@ -1,19 +1,27 @@
 ---
+import '@fontsource/lora/400.css';
+import '@fontsource/lora/400-italic.css';
+import '@fontsource/lora/500.css';
+import '@fontsource/lora/600.css';
 import '../styles/global.css';
 
 interface Props {
   title?: string;
   description?: string;
+  canonicalPath?: string;
 }
 
 const {
   title = 'Hemeroteca — Una ventana al conocimiento humano',
   description = 'Directorio digital de revistas, publicaciones y artículos gratuitos sobre distintas disciplinas del conocimiento humano.',
+  canonicalPath = '',
 } = Astro.props;
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
+
+const canonicalUrl = `https://mhalberto.github.io${baseUrl}${canonicalPath.replace(/^\//, '')}`;
 ---
 
 <!doctype html>
@@ -31,14 +39,15 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     <meta property="og:locale" content="es_MX" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content="https://mhalberto.github.io/Hemeroteca/" />
+    <meta property="og:url" content={canonicalUrl} />
+    <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/svg+xml" href={`${baseUrl}favicon.svg`} />
     <link rel="apple-touch-icon" href={`${baseUrl}favicon.svg`} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"
-      rel="stylesheet"
+      rel="alternate"
+      type="application/rss+xml"
+      title="Hemeroteca — RSS de artículos nuevos"
+      href={`${baseUrl}rss.xml`}
     />
     <title>{title}</title>
   </head>

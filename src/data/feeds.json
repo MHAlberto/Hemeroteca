@@ -25,8 +25,7 @@
   },
   "asimov-press": {
     "method": "rss",
-    "feed_url": "https://www.asimov.press/feed",
-    "browser_headers": true
+    "feed_url": "https://www.asimov.press/feed"
   },
   "asterisk-magazine": {
     "method": "rss",
@@ -262,8 +261,7 @@
   },
   "physics-magazine": {
     "method": "rss",
-    "feed_url": "https://feeds.aps.org/rss/recent/physics.xml",
-    "browser_headers": true
+    "feed_url": "https://feeds.aps.org/rss/recent/physics.xml"
   },
   "places-journal": {
     "method": "none",

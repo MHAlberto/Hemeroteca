@@ -10,6 +10,10 @@ import {
   type UpdatesPayload,
 } from '../types/publication';
 
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
 const spanishCollator = new Intl.Collator('es', {
   sensitivity: 'base',
   numeric: true,
@@ -26,7 +30,6 @@ function getStatusTier(update?: PublicationUpdate): number {
   if (!update) return 2;
   if (update.status === 'ok_with_new' && update.new_count > 0) return 0;
   if (update.status === 'ok_no_new') return 1;
-  // Fuentes con error o sin monitorización al final
   return 2;
 }
 
@@ -40,7 +43,6 @@ const publications: Publication[] = [...(publicationsData as Publication[])].sor
     return tierA - tierB;
   }
 
-  // Dentro de las revistas con artículos nuevos: mayor a menor cantidad, desempate alfabético
   if (tierA === 0) {
     const countDiff = (updB?.new_count ?? 0) - (updA?.new_count ?? 0);
     if (countDiff !== 0) {
@@ -51,7 +53,6 @@ const publications: Publication[] = [...(publicationsData as Publication[])].sor
   return spanishCollator.compare(sortKey(a.name), sortKey(b.name));
 });
 
-// Preserve canonical category order and dynamically include any extra category added to JSON
 const extraCategories = Array.from(
   new Set(publications.flatMap((pub) => pub.categories))
 )
@@ -74,7 +75,6 @@ const languages = Array.from(new Set(publications.map((pub) => pub.language))).s
   spanishCollator.compare(a, b)
 );
 
-// Serializar únicamente las publicaciones con artículos nuevos para la ventana emergente
 const dailyArticlesModalMap: Record<
   string,
   { name: string; url: string; articles: PublicationUpdate['new_articles'] }
@@ -107,30 +107,54 @@ const formattedUpdatedAt = summary?.updated_at
 <Layout>
   <div class="w-full px-5 sm:px-8 lg:px-10 xl:px-12">
     <header class="pt-9 pb-7 sm:pt-12 sm:pb-10">
-      <div class="flex flex-col gap-2 lg:flex-row lg:items-baseline lg:justify-between">
+      <div class="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
         <div>
           <h1 class="text-3xl font-medium tracking-tight text-neutral-950 sm:text-4xl">
             Hemeroteca
           </h1>
-          <p class="mt-1.5 text-base text-neutral-500 sm:text-lg">
+          <p class="mt-1.5 text-base text-neutral-600 sm:text-lg">
             Una ventana al conocimiento humano
           </p>
         </div>
 
-        {formattedUpdatedAt && (
-          <p class="text-[12.5px] text-neutral-400 lg:text-right">
-            Actualizado: {formattedUpdatedAt} (CDMX) · {summary.sources_succeeded} de {summary.sources_total} fuentes consultadas
-            {summary.total_new_articles > 0 && (
-              <>
-                {' '}·{' '}
-                <span class="text-neutral-600">
-                  {summary.total_new_articles}{' '}
-                  {summary.total_new_articles === 1 ? 'artículo nuevo' : 'artículos nuevos'}
-                </span>
-              </>
-            )}
-          </p>
-        )}
+        <div class="flex flex-col gap-1.5 lg:items-end">
+          <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-x-5 gap-y-1 text-[14px]">
+            <a
+              href={baseUrl}
+              aria-current="page"
+              class="font-medium text-neutral-950 underline underline-offset-4 decoration-neutral-400"
+            >
+              Directorio
+            </a>
+            <a
+              href={`${baseUrl}archivo/`}
+              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+            >
+              Archivo
+            </a>
+            <a
+              href={`${baseUrl}rss.xml`}
+              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+            >
+              RSS
+            </a>
+          </nav>
+
+          {formattedUpdatedAt && (
+            <p class="text-[12.5px] text-neutral-500 lg:text-right">
+              Actualizado: {formattedUpdatedAt} (CDMX) · {summary.sources_succeeded} de {summary.sources_total} fuentes consultadas
+              {summary.total_new_articles > 0 && (
+                <>
+                  {' '}·{' '}
+                  <span class="text-neutral-700 font-medium">
+                    {summary.total_new_articles}{' '}
+                    {summary.total_new_articles === 1 ? 'artículo nuevo' : 'artículos nuevos'}
+                  </span>
+                </>
+              )}
+            </p>
+          )}
+        </div>
       </div>
     </header>
 
@@ -140,7 +164,7 @@ const formattedUpdatedAt = summary?.updated_at
         class="hidden lg:sticky lg:top-8 lg:block lg:max-h-[calc(100dvh-4rem)] lg:w-56 lg:shrink-0 lg:overflow-y-auto lg:pr-1"
         aria-label="Filtrar por categoría"
       >
-        <p class="mb-4 pl-3 text-[11px] font-medium uppercase tracking-[0.14em] text-neutral-400">
+        <p class="mb-4 pl-3 text-[11px] font-medium uppercase tracking-[0.14em] text-neutral-500">
           Categorías
         </p>
         <nav>
@@ -153,7 +177,7 @@ const formattedUpdatedAt = summary?.updated_at
                 class="flex w-full cursor-pointer items-center justify-between border-l-2 border-neutral-900 py-1.5 pl-3 pr-1 text-left font-medium text-neutral-950 hover:text-neutral-950"
               >
                 <span>Todas</span>
-                <span class="text-[12px] font-normal tabular-nums text-neutral-400">{publications.length}</span>
+                <span class="text-[12px] font-normal tabular-nums text-neutral-500">{publications.length}</span>
               </button>
             </li>
             {allCategories.map((category) => (
@@ -165,7 +189,7 @@ const formattedUpdatedAt = summary?.updated_at
                   class="flex w-full cursor-pointer items-center justify-between border-l border-transparent py-1.5 pl-3 pr-1 text-left text-neutral-600 hover:text-neutral-950"
                 >
                   <span class="truncate pr-2">{category}</span>
-                  <span class="text-[12px] tabular-nums text-neutral-400">{categoryCounts.get(category) ?? 0}</span>
+                  <span class="text-[12px] tabular-nums text-neutral-500">{categoryCounts.get(category) ?? 0}</span>
                 </button>
               </li>
             ))}
@@ -181,7 +205,7 @@ const formattedUpdatedAt = summary?.updated_at
             <div class="relative col-span-2 lg:flex-1">
               <label for="search-input" class="sr-only">Buscar publicaciones</label>
               <svg
-                class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-neutral-400"
+                class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-neutral-500"
                 viewBox="0 0 20 20"
                 fill="none"
                 stroke="currentColor"
@@ -197,14 +221,14 @@ const formattedUpdatedAt = summary?.updated_at
                 autocomplete="off"
                 spellcheck="false"
                 placeholder="Buscar publicaciones…"
-                class="h-11 w-full border border-neutral-200 bg-white pl-10 pr-10 text-base text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+                class="h-11 w-full border border-neutral-200 bg-white pl-10 pr-10 text-base text-neutral-900 placeholder:text-neutral-500 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
               />
               <button
                 id="clear-search"
                 type="button"
                 hidden
                 aria-label="Borrar búsqueda"
-                class="absolute right-0 top-0 flex h-11 w-10 cursor-pointer items-center justify-center text-lg text-neutral-400 hover:text-neutral-900"
+                class="absolute right-0 top-0 flex h-11 w-10 cursor-pointer items-center justify-center text-lg text-neutral-500 hover:text-neutral-900"
               >
                 ×
               </button>
@@ -225,7 +249,7 @@ const formattedUpdatedAt = summary?.updated_at
                 ))}
               </select>
               <svg
-                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-500"
+                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600"
                 viewBox="0 0 12 12"
                 fill="none"
                 aria-hidden="true"
@@ -247,7 +271,7 @@ const formattedUpdatedAt = summary?.updated_at
                 ))}
               </select>
               <svg
-                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-500"
+                class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600"
                 viewBox="0 0 12 12"
                 fill="none"
                 aria-hidden="true"
@@ -258,7 +282,7 @@ const formattedUpdatedAt = summary?.updated_at
           </div>
 
           <!-- Contador de publicaciones y resultados -->
-          <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-[13.5px] text-neutral-500">
+          <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-[13.5px] text-neutral-600">
             <p id="results-counter" aria-live="polite">
               {publications.length} publicaciones
             </p>
@@ -266,7 +290,7 @@ const formattedUpdatedAt = summary?.updated_at
               id="reset-filters"
               type="button"
               hidden
-              class="min-h-[32px] cursor-pointer text-neutral-700 underline underline-offset-4 decoration-neutral-300 hover:text-neutral-950"
+              class="min-h-[32px] cursor-pointer text-neutral-700 underline underline-offset-4 decoration-neutral-400 hover:text-neutral-950"
             >
               Limpiar filtros
             </button>
@@ -301,8 +325,15 @@ const formattedUpdatedAt = summary?.updated_at
     </div>
 
     <footer class="mt-16 pb-12 sm:mt-20 sm:pb-14">
-      <p class="text-[13px] text-neutral-400">
-        Hemeroteca · Catálogo digital de acceso al conocimiento humano · Actualización diaria a las 06:00 (hora del centro de México).
+      <p class="text-[13px] text-neutral-500">
+        Hemeroteca · Catálogo digital de acceso al conocimiento humano ·{' '}
+        <a href={`${baseUrl}archivo/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+          Archivo histórico
+        </a>{' '}
+        ·{' '}
+        <a href={`${baseUrl}rss.xml`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+          RSS
+        </a>
       </p>
     </footer>
   </div>
@@ -320,13 +351,13 @@ const formattedUpdatedAt = summary?.updated_at
             id="articles-dialog-title"
             class="text-xl font-medium leading-snug text-neutral-950"
           ></h2>
-          <p id="articles-dialog-subtitle" class="mt-1 text-[13px] text-neutral-500"></p>
+          <p id="articles-dialog-subtitle" class="mt-1 text-[13px] text-neutral-600"></p>
         </div>
         <button
           id="articles-dialog-close"
           type="button"
           aria-label="Cerrar ventana"
-          class="-mt-1 -mr-1 flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center text-2xl leading-none text-neutral-500 hover:text-neutral-950"
+          class="-mt-1 -mr-1 flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center text-2xl leading-none text-neutral-600 hover:text-neutral-950"
         >
           ×
         </button>

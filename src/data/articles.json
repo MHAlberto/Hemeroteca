@@ -1,8 +1,143 @@
 {
-  "updated_at": "2026-12-26T11:06:19-06:00",
+  "updated_at": "2026-12-27T06:39:49-06:00",
   "retention_days": 90,
-  "count": 1395,
+  "count": 1418,
   "articles": [
+    {
+      "id": "583fdec04baf188d",
+      "publication_id": "ctxt",
+      "title": "La engreída grosería",
+      "url": "https://ctxt.es/es/20261201/Firmas/56098/Vanessa-Damiano-lenguas-oficiales-Cayetana-Alvarez-de-Toledo-ultraderecha-contra-la-diversidad-idiomas.htm",
+      "published_at": "2026-12-27T05:01:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "7155ec7d651ca63f",
+      "publication_id": "cuaderno-de-cultura-cientifica",
+      "title": "La inquietante evolución de las malas tecnologías",
+      "url": "https://culturacientifica.com/2026/12/27/la-inquietante-evolucion-de-las-malas-tecnologias",
+      "published_at": "2026-12-27T05:00:58-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "5827ee2406e9117d",
+      "publication_id": "ctxt",
+      "title": "“Queremos una escuela a la que den ganas de ir”",
+      "url": "https://ctxt.es/es/20261201/Politica/56086/entrevista-amador-fernandez-savater-profesoras-huelga-educacion-madrid-escuela-austeridad-recortes.htm",
+      "published_at": "2026-12-27T04:03:32-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "edaf5863f0ecb12e",
+      "publication_id": "earthsky",
+      "title": "Aries the Ram is best viewed in December. Have you seen it?",
+      "url": "https://earthsky.org/constellations/aries-heres-your-constellation",
+      "published_at": "2026-12-27T04:00:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "98d7be85ca6c17c0",
+      "publication_id": "ctxt",
+      "title": "Lo de la concordia",
+      "url": "https://ctxt.es/es/20261201/Politica/56096/Guillem-Martinez-concordia-Felipe-VI-discurso-rey-democracia-monarquia.htm",
+      "published_at": "2026-12-27T03:53:40-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "0994c0cb75f75ac4",
+      "publication_id": "the-public-domain-review",
+      "title": "Top 10 Most Read Pieces from 2026",
+      "url": "https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026",
+      "published_at": "2026-12-27T03:49:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "b783d61865038718",
+      "publication_id": "jot-down",
+      "title": "La maldición del Gólem. Mono no aware",
+      "url": "https://www.jotdown.es/2026/12/la-maldicion-del-golem-mono-no-aware",
+      "published_at": "2026-12-27T03:26:19-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "eee79c6598282efa",
+      "publication_id": "jot-down",
+      "title": "¿Podrías reconocer la localización de estas películas?",
+      "url": "https://www.jotdown.es/2026/12/reconocer-localizacion-peliculas",
+      "published_at": "2026-12-27T01:00:32-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "4e72d9af28897edf",
+      "publication_id": "jot-down",
+      "title": "Rebeldía. Crisis, representación y postureos",
+      "url": "https://www.jotdown.es/2026/12/rebeldia-ultraderecha-capitalismo",
+      "published_at": "2026-12-27T00:00:14-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "85405f24121b02bb",
+      "publication_id": "archdaily",
+      "title": "CITE LEOPARD / LOCALARCHITECTURE",
+      "url": "https://www.archdaily.com/1189955/cite-leopard-localarchitecture",
+      "published_at": "2026-12-27T00:00:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "694c139d077e11d0",
+      "publication_id": "universe-today",
+      "title": "Anatomy of a Mission Concept I: Venus Phantom",
+      "url": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
+      "published_at": "2026-12-26T22:52:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "755de4fb0787a41a",
+      "publication_id": "universe-today",
+      "title": "A Crucial Building Block for Life Just Turned Up in Titan’s Clouds",
+      "url": "https://www.universetoday.com/articles/a-crucial-building-block-for-life-just-turned-up-in-titans-clouds",
+      "published_at": "2026-12-26T16:58:36-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "293400db068659a6",
+      "publication_id": "archdaily",
+      "title": "Côté Bougie Flagship Store / Benhamou Studio",
+      "url": "https://www.archdaily.com/1190574/cote-bougie-flagship-store-benhamou-studio",
+      "published_at": "2026-12-26T15:00:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "8dc1481a6c9f26b5",
+      "publication_id": "universe-today",
+      "title": "The Rise of Sociology: Lessons for Lunar Living and Hibernation Research",
+      "url": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
+      "published_at": "2026-12-26T12:09:37-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "77bad53630ef512b",
+      "publication_id": "archdaily",
+      "title": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
+      "url": "https://www.archdaily.com/1189922/floating-forms-house-muaz-rahman-architects",
+      "published_at": "2026-12-26T11:00:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
     {
       "id": "bfc891a102a943b7",
       "publication_id": "jacobin-america-latina",
@@ -11,11 +146,47 @@
       "published_at": "2026-12-26T10:46:25-06:00"
     },
     {
+      "id": "9407bca817a76ec7",
+      "publication_id": "archdaily",
+      "title": "Calasanz Apartment / Iterare arquitectos",
+      "url": "https://www.archdaily.com/1190890/calasanz-apartment-iterare-arquitectos",
+      "published_at": "2026-12-26T10:00:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "15367631abce337d",
+      "publication_id": "archdaily",
+      "title": "Maree House / Circle Studio Architects",
+      "url": "https://www.archdaily.com/1034333/maree-house-circle-studio-architects",
+      "published_at": "2026-12-26T09:00:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
       "id": "8bc643b15f833e71",
       "publication_id": "nautilus",
       "title": "750-Year-Old Key Lime Found in Ancient Cave",
       "url": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874",
       "published_at": "2026-12-26T07:00:00-06:00"
+    },
+    {
+      "id": "67783ad384669c02",
+      "publication_id": "archdaily",
+      "title": "Casamirador Catarina Building / Gisele Borges Arquitetura",
+      "url": "https://www.archdaily.com/1190679/casamirador-catarina-building-gisele-borges-arquitetura",
+      "published_at": "2026-12-26T07:00:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
+    },
+    {
+      "id": "a4cd8619f5bc48de",
+      "publication_id": "just-security",
+      "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+      "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew",
+      "published_at": "2026-12-26T06:52:32-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
     },
     {
       "id": "e2ae3bdeece4b430",
@@ -44,6 +215,15 @@
       "title": "The Balm of Inspiration",
       "url": "https://hyperallergic.com/the-balm-of-inspiration",
       "published_at": "2026-12-26T05:00:00-06:00"
+    },
+    {
+      "id": "fbf53d16c345d962",
+      "publication_id": "archdaily",
+      "title": "Casa Roca / PPAA",
+      "url": "https://www.archdaily.com/1036822/casa-roca-ppaa",
+      "published_at": "2026-12-26T05:00:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
     },
     {
       "id": "14885adee678ba82",
@@ -79,6 +259,15 @@
       "title": "Reuse, Systems, and Everyday Needs: What Architecture Awards Reward Today",
       "url": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today",
       "published_at": "2026-12-26T01:30:00-06:00"
+    },
+    {
+      "id": "607280a33b0e20c2",
+      "publication_id": "agencia-sinc",
+      "title": "No arranques musgo para tu belén: podría guardar ADN de tejones, sapos y aves",
+      "url": "https://www.agenciasinc.es/Noticias/no-arranques-musgo-para-tu-belen-podria-guardar-adn-de-tejones-sapos-y-aves",
+      "published_at": "2026-12-26T01:00:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00",
+      "edition_date": "2026-12-27"
     },
     {
       "id": "40ae22bb0d976003",
@@ -6542,6 +6731,14 @@
       "published_at": "2026-12-14T12:28:25-06:00"
     },
     {
+      "id": "6a97b7ad5483d253",
+      "publication_id": "edutopia",
+      "title": "Leading With Resilient Optimism",
+      "url": "https://www.edutopia.org/article/leading-schools-resilient-optimism",
+      "published_at": "2026-12-14T11:56:46-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00"
+    },
+    {
       "id": "fbd3405f192a166d",
       "publication_id": "greater-good-magazine",
       "title": "The Top Six Insights for Parents and Families from the “Science of a Meaningful Life” in 2026",
@@ -8801,6 +8998,14 @@
       "title": "A tree with many branches",
       "url": "https://tif.ssrc.org/2026/12/02/a-tree-with-many-branches",
       "published_at": "2026-12-02T13:48:41-06:00"
+    },
+    {
+      "id": "1bf3621b949e0508",
+      "publication_id": "edutopia",
+      "title": "Teaching Upper Elementary Students About Immigration With an Inquiry Unit",
+      "url": "https://www.edutopia.org/article/teaching-immigration-upper-elementary-grades",
+      "published_at": "2026-12-02T13:00:00-06:00",
+      "detected_at": "2026-12-27T06:39:49-06:00"
     },
     {
       "id": "9c47eaf0737c0512",
