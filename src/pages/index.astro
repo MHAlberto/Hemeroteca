@@ -127,6 +127,12 @@ const formattedUpdatedAt = summary?.updated_at
               Directorio
             </a>
             <a
+              href={`${baseUrl}hoy/`}
+              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+            >
+              Portada del día
+            </a>
+            <a
               href={`${baseUrl}archivo/`}
               class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
             >
@@ -141,7 +147,7 @@ const formattedUpdatedAt = summary?.updated_at
           </nav>
 
           {formattedUpdatedAt && (
-            <p class="text-[12.5px] text-neutral-500 lg:text-right">
+            <p class="text-[13.5px] text-neutral-500 lg:text-right">
               Actualizado: {formattedUpdatedAt} (CDMX) · {summary.sources_succeeded} de {summary.sources_total} fuentes consultadas
               {summary.total_new_articles > 0 && (
                 <>
@@ -161,10 +167,10 @@ const formattedUpdatedAt = summary?.updated_at
     <div class="lg:flex lg:items-start lg:gap-10 xl:gap-12">
       <!-- Barra lateral izquierda de categorías (computadora) -->
       <aside
-        class="hidden lg:sticky lg:top-8 lg:block lg:max-h-[calc(100dvh-4rem)] lg:w-56 lg:shrink-0 lg:overflow-y-auto lg:pr-1"
+        class="hidden lg:sticky lg:top-8 lg:block lg:max-h-[calc(100dvh-4rem)] lg:w-56 lg:shrink-0 lg:overflow-y-auto lg:pr-2 [scrollbar-width:thin]"
         aria-label="Filtrar por categoría"
       >
-        <p class="mb-4 pl-3 text-[11px] font-medium uppercase tracking-[0.14em] text-neutral-500">
+        <p class="mb-3 pl-3 text-[14px] font-medium text-neutral-950">
           Categorías
         </p>
         <nav>
@@ -282,7 +288,15 @@ const formattedUpdatedAt = summary?.updated_at
           </div>
 
           <!-- Contador de publicaciones y resultados -->
-          <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-[13.5px] text-neutral-600">
+          <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-[13.5px] text-neutral-600">
+            <button
+              id="only-new"
+              type="button"
+              aria-pressed="false"
+              class="min-h-[36px] cursor-pointer border border-neutral-300 px-3 text-neutral-900 hover:border-neutral-900 aria-pressed:bg-neutral-900 aria-pressed:text-white"
+            >
+              Solo con novedades
+            </button>
             <p id="results-counter" aria-live="polite">
               {publications.length} publicaciones
             </p>

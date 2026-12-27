@@ -9,6 +9,7 @@
 Hemeroteca es un directorio digital estático, minimalista y de estética académica construido principalmente con **Astro**, **Tailwind CSS** y **TypeScript**. Reúne **100 revistas y publicaciones abiertas**, un **archivo histórico consultable por día**, un **feed RSS propio** y un sistema automático diario de detección de artículos nuevos.
 
 - **Sitio en vivo:** https://mhalberto.github.io/Hemeroteca/
+- **Portada del día:** https://mhalberto.github.io/Hemeroteca/hoy/
 - **Archivo histórico:** https://mhalberto.github.io/Hemeroteca/archivo/
 - **Feed RSS propio:** https://mhalberto.github.io/Hemeroteca/rss.xml
 - **Autor y mantenedor:** [M.H. Alberto (@MHAlberto)](https://github.com/MHAlberto)
@@ -16,9 +17,9 @@ Hemeroteca es un directorio digital estático, minimalista y de estética acadé
 ## Características
 
 - **100 % estática y autosuficiente:** generada con Astro (sin React, sin backend, sin bases de datos externas), con la tipografía **Lora** (`@fontsource/lora`) y los **100 favicons hospedados localmente** en el repositorio.
-- **Diseño académico a pantalla completa:** fondo blanco puro, alto contraste WCAG, bordes discretos, sin líneas horizontales, con filtros sincronizados en la URL (`?categoria=Historia&idioma=Español`) y optimizado para iPhone.
-- **Detección robusta por IDs no vistos:** identifica cada artículo cuyo identificador estable aún no existía en el historial (`src/data/articles.json`) con un límite de 7 días (24 h al incorporar una fuente nueva), evitando perder artículos por retrasos de los feeds o de GitHub Actions.
-- **Archivo histórico y RSS propio:** vista [`/archivo/`](https://mhalberto.github.io/Hemeroteca/archivo/) agrupada por día con búsqueda por título, categoría, idioma y fecha, además de [`/rss.xml`](https://mhalberto.github.io/Hemeroteca/rss.xml) listo para cualquier lector RSS.
+- **Diseño académico a pantalla completa con modo oscuro automático:** adapta la paleta neutra según la preferencia del sistema (`prefers-color-scheme: dark`), alto contraste WCAG AA, filtro **Solo con novedades**, filtros sincronizados en la URL (`?categoria=Historia&idioma=Español&nuevos=1`) y optimizado para iPhone.
+- **Detección robusta por IDs no vistos:** marca como nuevo lo que aún no estaba en el historial con hasta **3 días** de antigüedad (`detected_on`), sin perder novedades al repetir ejecuciones el mismo día. El historial nunca se borra y si `articles.json` está dañado el recolector falla de inmediato para evitar pérdida de datos.
+- **Portada del día, archivo histórico y RSS propio:** vista [`/hoy/`](https://mhalberto.github.io/Hemeroteca/hoy/) con novedades agrupadas por categoría, vista [`/archivo/`](https://mhalberto.github.io/Hemeroteca/archivo/) agrupada por día con búsqueda por título, categoría, idioma y fecha, además de [`/rss.xml`](https://mhalberto.github.io/Hemeroteca/rss.xml).
 - **Recolección respetuosa y probada:** verifica `robots.txt`, no suplanta navegadores ante bloqueos 403, lee múltiples sub-sitemaps recientes exigiendo fechas reales de publicación y cuenta con suite de pruebas en `pytest`.
 
 ## Arquitectura de archivos

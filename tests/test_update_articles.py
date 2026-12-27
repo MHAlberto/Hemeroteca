@@ -1,12 +1,15 @@
 import json
+import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
+from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 import pytest
 import requests
 
-from scripts import update_articles as ua
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import update_articles as ua
 
 
 class TestNormalizeUrl:
@@ -51,107 +54,66 @@ class TestParseVerifiableDatetime:
         assert ua.parse_verifiable_datetime(None) is None
 
 
-class TestEditionContextAndUnseenDetection:
-    def test_compute_edition_context_for_reference_date(self):
-        now_mx, edition_date, w_start, w_end = ua.compute_edition_context("2026-12-27")
-        assert edition_date == "2026-12-27"
-        assert now_mx.tzinfo == ua.MEXICO_TZ
+class TestHistoryAndEdition:
+    def test_compute_daily_window_for_reference_date(self):
+        w_start, w_end = ua.compute_daily_window("2026-12-27")
+        assert w_end.tzinfo == ua.MEXICO_TZ
         assert w_end - w_start == timedelta(days=1)
         assert w_start.hour == 6 and w_end.hour == 6
 
-    def test_unseen_detection_catches_delayed_article_and_skips_seen(self):
-        now_mx = datetime(2026, 12, 27, 6, 0, tzinfo=ua.MEXICO_TZ)
-        edition_date = "2026-12-27"
-
-        seen_url = "https://aeon.co/essays/old-seen"
-        seen_id = ua.stable_article_id("aeon", seen_url)
-        delayed_url = "https://aeon.co/essays/delayed-3-days"
-        too_old_url = "https://aeon.co/essays/ancient"
-
-        items = [
-            {
-                "id": seen_id,
-                "title": "Already seen yesterday",
-                "url": seen_url,
-                "published_at": now_mx - timedelta(days=1),
-            },
-            {
-                "id": ua.stable_article_id("aeon", delayed_url),
-                "title": "Published 3 days ago, appeared late in feed",
-                "url": delayed_url,
-                "published_at": now_mx - timedelta(days=3),
-            },
-            {
-                "id": ua.stable_article_id("aeon", too_old_url),
-                "title": "Published 20 days ago",
-                "url": too_old_url,
-                "published_at": now_mx - timedelta(days=20),
-            },
-        ]
-
-        existing_by_id = {
-            seen_id: {
-                "id": seen_id,
-                "publication_id": "aeon",
-                "url": seen_url,
-                "edition_date": "2026-12-26",
-            }
+    def test_history_never_deletes_old_records(self):
+        end = datetime(2026, 12, 27, 6, tzinfo=ua.MEXICO_TZ)
+        run_iso = "2026-12-27T07:00:00-06:00"
+        very_old = {
+            "id": "ancient1",
+            "publication_id": "aeon",
+            "title": "Ancient Essay",
+            "url": "https://aeon.co/essays/ancient",
+            "published_at": "2024-01-15T10:00:00-06:00",
         }
-        existing_pub_urls = {("aeon", seen_url)}
+        merged = ua.merge_article_history([very_old], [], end, run_iso)
+        assert len(merged) == 1
+        assert merged[0]["id"] == "ancient1"
+        assert "detected_on" not in merged[0]
 
-        result = ua.select_new_articles_by_unseen_id(
-            pub_id="aeon",
-            deduped_items=items,
-            existing_by_id=existing_by_id,
-            existing_pub_urls=existing_pub_urls,
-            pub_has_history=True,
-            now_mx=now_mx,
-            edition_date=edition_date,
-        )
-
-        assert [r["url"] for r in result] == [delayed_url]
-
-    def test_same_day_rerun_is_idempotent(self):
-        now_mx = datetime(2026, 12, 27, 9, 0, tzinfo=ua.MEXICO_TZ)
-        edition_date = "2026-12-27"
-        url = "https://aeon.co/essays/today"
-        aid = ua.stable_article_id("aeon", url)
-
-        items = [{"id": aid, "title": "Today essay", "url": url, "published_at": now_mx - timedelta(hours=3)}]
-        existing_by_id = {
-            aid: {"id": aid, "publication_id": "aeon", "url": url, "edition_date": "2026-12-27"}
+    def test_three_day_boundary_for_new_articles(self):
+        end = datetime(2026, 12, 27, 6, tzinfo=ua.MEXICO_TZ)
+        run_iso = "2026-12-27T06:30:00-06:00"
+        within_3d = {
+            "id": "within3",
+            "publication_id": "aeon",
+            "title": "Within 3 days",
+            "url": "https://aeon.co/essays/within-3",
+            "published_at": "2026-12-24T07:00:00-06:00",
         }
+        beyond_3d = {
+            "id": "beyond3",
+            "publication_id": "aeon",
+            "title": "Beyond 3 days",
+            "url": "https://aeon.co/essays/beyond-3",
+            "published_at": "2026-12-24T05:59:59-06:00",
+        }
+        merged = ua.merge_article_history([], [within_3d, beyond_3d], end, run_iso)
+        by_id = {r["id"]: r.get("detected_on") for r in merged}
+        assert by_id == {"within3": "2026-12-27", "beyond3": None}
 
-        result = ua.select_new_articles_by_unseen_id(
-            pub_id="aeon",
-            deduped_items=items,
-            existing_by_id=existing_by_id,
-            existing_pub_urls={("aeon", url)},
-            pub_has_history=True,
-            now_mx=now_mx,
-            edition_date=edition_date,
-        )
-        assert len(result) == 1 and result[0]["id"] == aid
+    def test_corrupted_articles_json_fails_hard(self, tmp_path, monkeypatch):
+        bad_articles = tmp_path / "articles.json"
+        bad_articles.write_text("{corrupt json", encoding="utf-8")
+        pubs = tmp_path / "publications.json"
+        pubs.write_text("[]", encoding="utf-8")
+        feeds = tmp_path / "feeds.json"
+        feeds.write_text("{}", encoding="utf-8")
+        updates = tmp_path / "updates.json"
 
-    def test_brand_new_source_caps_initial_articles_to_24h(self):
-        now_mx = datetime(2026, 12, 27, 6, 0, tzinfo=ua.MEXICO_TZ)
-        recent_url = "https://newmag.org/recent"
-        older_url = "https://newmag.org/3-days-ago"
-        items = [
-            {"id": ua.stable_article_id("newmag", recent_url), "title": "Recent", "url": recent_url, "published_at": now_mx - timedelta(hours=6)},
-            {"id": ua.stable_article_id("newmag", older_url), "title": "Older", "url": older_url, "published_at": now_mx - timedelta(days=3)},
-        ]
+        monkeypatch.setattr(ua, "ARTICLES_PATH", bad_articles)
+        monkeypatch.setattr(ua, "PUBLICATIONS_PATH", pubs)
+        monkeypatch.setattr(ua, "FEEDS_PATH", feeds)
+        monkeypatch.setattr(ua, "UPDATES_PATH", updates)
+        monkeypatch.setattr(sys, "argv", ["update_articles.py"])
 
-        result = ua.select_new_articles_by_unseen_id(
-            pub_id="newmag",
-            deduped_items=items,
-            existing_by_id={},
-            existing_pub_urls=set(),
-            pub_has_history=False,
-            now_mx=now_mx,
-            edition_date="2026-12-27",
-        )
-        assert [r["url"] for r in result] == [recent_url]
+        with pytest.raises(json.JSONDecodeError):
+            ua.main()
 
 
 class TestSitemapsAndRobots:
@@ -197,7 +159,7 @@ class TestSitemapsAndRobots:
                 pub_id="example",
                 feed_cfg={"feed_url": "https://example.org/sitemap.xml"},
                 base_url="https://example.org",
-                recency_cutoff=now_mx - timedelta(days=7),
+                recency_cutoff=now_mx - timedelta(days=3),
                 upper_bound=now_mx + timedelta(hours=12),
                 robots=None,
             )
@@ -229,7 +191,6 @@ class TestSitemapsAndRobots:
         with pytest.raises(requests.HTTPError):
             ua.http_get_with_retries(session, "https://example.org/feed/", robots=None)
 
-        # Solo 1 llamada (sin reintento ni suplantación de Chrome)
         assert session.get.call_count == 1
         sent_ua = session.get.call_args.kwargs["headers"]["User-Agent"]
         assert "HemerotecaBot" in sent_ua
@@ -246,9 +207,6 @@ class TestValidateOutputs:
         updates = {
             "summary": {
                 "updated_at": now_mx.isoformat(),
-                "edition_date": "2026-12-27",
-                "detection_mode": "unseen_id",
-                "max_age_days": 7,
                 "window_start": (now_mx - timedelta(days=1)).isoformat(),
                 "window_end": now_mx.isoformat(),
                 "timezone": "America/Mexico_City",
@@ -282,7 +240,6 @@ class TestValidateOutputs:
         }
         articles = {
             "updated_at": now_mx.isoformat(),
-            "retention_days": 90,
             "count": 1,
             "articles": [
                 {
@@ -291,7 +248,7 @@ class TestValidateOutputs:
                     "title": "Valid Essay",
                     "url": art_url,
                     "published_at": (now_mx - timedelta(hours=5)).isoformat(),
-                    "edition_date": "2026-12-27",
+                    "detected_on": "2026-12-27",
                 }
             ],
         }

@@ -172,6 +172,12 @@ const archivePayload = {
               Directorio
             </a>
             <a
+              href={`${baseUrl}hoy/`}
+              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+            >
+              Portada del día
+            </a>
+            <a
               href={`${baseUrl}archivo/`}
               aria-current="page"
               class="font-medium text-neutral-950 underline underline-offset-4 decoration-neutral-400"
@@ -196,10 +202,10 @@ const archivePayload = {
     <div class="lg:flex lg:items-start lg:gap-10 xl:gap-12">
       <!-- Barra lateral izquierda de categorías (computadora) -->
       <aside
-        class="hidden lg:sticky lg:top-8 lg:block lg:max-h-[calc(100dvh-4rem)] lg:w-56 lg:shrink-0 lg:overflow-y-auto lg:pr-1"
+        class="hidden lg:sticky lg:top-8 lg:block lg:max-h-[calc(100dvh-4rem)] lg:w-56 lg:shrink-0 lg:overflow-y-auto lg:pr-2 [scrollbar-width:thin]"
         aria-label="Filtrar archivo por categoría"
       >
-        <p class="mb-4 pl-3 text-[11px] font-medium uppercase tracking-[0.14em] text-neutral-500">
+        <p class="mb-3 pl-3 text-[14px] font-medium text-neutral-950">
           Categorías
         </p>
         <nav>
@@ -387,7 +393,7 @@ const archivePayload = {
 
     <footer class="mt-16 pb-12 sm:mt-20 sm:pb-14">
       <p class="text-[13px] text-neutral-500">
-        Hemeroteca · Archivo histórico de los últimos {history.retention_days ?? 90} días ·{' '}
+        Hemeroteca · Archivo histórico permanente ·{' '}
         <a href={baseUrl} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
           Volver al directorio
         </a>

@@ -24,13 +24,14 @@ export interface ArticleItem {
 
 export interface ArchivedArticle extends ArticleItem {
   publication_id: string;
+  detected_on?: string;
   detected_at?: string;
   edition_date?: string;
 }
 
 export interface ArticlesHistoryPayload {
   updated_at: string;
-  retention_days: number;
+  retention_days?: number;
   count: number;
   articles: ArchivedArticle[];
 }

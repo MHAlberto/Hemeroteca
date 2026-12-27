@@ -1,9 +1,6 @@
 {
   "summary": {
-    "updated_at": "2026-12-27T06:39:49-06:00",
-    "edition_date": "2026-12-27",
-    "detection_mode": "unseen_id",
-    "max_age_days": 7,
+    "updated_at": "2026-12-27T06:49:12-06:00",
     "window_start": "2026-12-26T06:00:00-06:00",
     "window_end": "2026-12-27T06:00:00-06:00",
     "timezone": "America/Mexico_City",
@@ -21,7 +18,7 @@
       "id": "1000-word-philosophy",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -30,7 +27,7 @@
       "id": "aeon",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -46,7 +43,7 @@
           "published_at": "2026-12-26T01:00:00-06:00"
         }
       ],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_with_new",
       "method": "sitemap",
       "error_message": null
@@ -55,7 +52,7 @@
       "id": "agenda-estado-de-derecho",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -64,7 +61,7 @@
       "id": "allegra-lab",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -116,7 +113,7 @@
           "published_at": "2026-12-26T05:00:00-06:00"
         }
       ],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -125,7 +122,7 @@
       "id": "asimov-press",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -134,7 +131,7 @@
       "id": "asterisk-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -143,7 +140,7 @@
       "id": "astrobites",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "api",
       "error_message": null
@@ -152,7 +149,7 @@
       "id": "atlas-obscura",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -161,7 +158,7 @@
       "id": "biographic",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -170,7 +167,7 @@
       "id": "books-and-ideas",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -179,7 +176,7 @@
       "id": "boston-review",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
@@ -188,7 +185,7 @@
       "id": "brainfacts",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
@@ -197,7 +194,7 @@
       "id": "carbon-brief",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -206,7 +203,7 @@
       "id": "cern-courier",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -215,7 +212,7 @@
       "id": "chalkdust",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -224,7 +221,7 @@
       "id": "chemical-and-engineering-news",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -242,7 +239,7 @@
       "id": "como-ves",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
@@ -251,7 +248,7 @@
       "id": "compound-interest",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -279,7 +276,7 @@
           "published_at": "2026-12-27T03:53:40-06:00"
         }
       ],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_with_new",
       "method": "sitemap",
       "error_message": null
@@ -295,7 +292,7 @@
           "published_at": "2026-12-27T05:00:58-06:00"
         }
       ],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -304,7 +301,7 @@
       "id": "cuadernos-hispanoamericanos",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -313,7 +310,7 @@
       "id": "daily-nous",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -322,7 +319,7 @@
       "id": "dissent-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -331,7 +328,7 @@
       "id": "e-flux",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -347,7 +344,7 @@
           "published_at": "2026-12-27T04:00:00-06:00"
         }
       ],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -356,7 +353,7 @@
       "id": "edutopia",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
@@ -365,7 +362,7 @@
       "id": "el-gato-y-la-caja",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -374,7 +371,7 @@
       "id": "el-malpensante",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -383,7 +380,7 @@
       "id": "el-orden-mundial",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -392,7 +389,7 @@
       "id": "epoch-ai",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "atom",
       "error_message": null
@@ -401,7 +398,7 @@
       "id": "failed-architecture",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -410,7 +407,7 @@
       "id": "filosofia-y-co",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -419,7 +416,7 @@
       "id": "foreign-policy-in-focus",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -428,7 +425,7 @@
       "id": "fronterad",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -437,7 +434,7 @@
       "id": "greater-good-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -446,7 +443,7 @@
       "id": "hyperallergic",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -455,7 +452,7 @@
       "id": "ieee-spectrum",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -464,7 +461,7 @@
       "id": "internet-encyclopedia-of-philosophy",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -501,7 +498,7 @@
           "published_at": "2026-12-27T00:00:14-06:00"
         }
       ],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -510,7 +507,7 @@
       "id": "jstor-daily",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -526,7 +523,7 @@
           "published_at": "2026-12-26T06:52:32-06:00"
         }
       ],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -535,7 +532,7 @@
       "id": "knowable-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -544,7 +541,7 @@
       "id": "la-vie-des-idees",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -562,7 +559,7 @@
       "id": "letras-libres",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -571,7 +568,7 @@
       "id": "longreads",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -589,7 +586,7 @@
       "id": "marginalia-review-of-books",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -598,7 +595,7 @@
       "id": "mit-technology-review",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -607,7 +604,7 @@
       "id": "mongabay",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -616,7 +613,7 @@
       "id": "nada-es-gratis",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -625,7 +622,7 @@
       "id": "nautilus",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -634,7 +631,7 @@
       "id": "neuroscience-news",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -643,7 +640,7 @@
       "id": "nexos",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -652,7 +649,7 @@
       "id": "noema",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -670,7 +667,7 @@
       "id": "nueva-sociedad",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "sitemap",
       "error_message": null
@@ -679,7 +676,7 @@
       "id": "observatorio-ife",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -688,7 +685,7 @@
       "id": "open-culture",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -697,7 +694,7 @@
       "id": "our-world-in-data",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "atom",
       "error_message": null
@@ -706,7 +703,7 @@
       "id": "physics-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -724,7 +721,7 @@
       "id": "plus-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -742,7 +739,7 @@
       "id": "principia",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -751,7 +748,7 @@
       "id": "project-syndicate",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -760,7 +757,7 @@
       "id": "psyche",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -778,7 +775,7 @@
       "id": "quanta-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -787,7 +784,7 @@
       "id": "rest-of-world",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -796,7 +793,7 @@
       "id": "revista-anfibia",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -823,7 +820,7 @@
       "id": "sapiens",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -832,7 +829,7 @@
       "id": "scotusblog",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -850,7 +847,7 @@
       "id": "the-conversation",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "atom",
       "error_message": null
@@ -859,7 +856,7 @@
       "id": "the-diplomat",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -868,7 +865,7 @@
       "id": "the-gradient",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -877,7 +874,7 @@
       "id": "the-hechinger-report",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -886,7 +883,7 @@
       "id": "the-immanent-frame",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -895,7 +892,7 @@
       "id": "the-marginalian",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -904,7 +901,7 @@
       "id": "the-markup",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -929,7 +926,7 @@
           "published_at": "2026-12-27T03:49:00-06:00"
         }
       ],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -938,7 +935,7 @@
       "id": "the-revealer",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -947,7 +944,7 @@
       "id": "the-society-pages",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -956,7 +953,7 @@
       "id": "the-transmitter",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -965,7 +962,7 @@
       "id": "undark-magazine",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -993,7 +990,7 @@
           "published_at": "2026-12-26T12:09:37-06:00"
         }
       ],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_with_new",
       "method": "rss",
       "error_message": null
@@ -1002,7 +999,7 @@
       "id": "verfassungsblog",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1011,7 +1008,7 @@
       "id": "war-on-the-rocks",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1020,7 +1017,7 @@
       "id": "words-without-borders",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1029,7 +1026,7 @@
       "id": "works-in-progress",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1038,7 +1035,7 @@
       "id": "world-history-encyclopedia",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null
@@ -1047,7 +1044,7 @@
       "id": "yale-environment-360",
       "new_count": 0,
       "new_articles": [],
-      "last_success_at": "2026-12-27T06:39:49-06:00",
+      "last_success_at": "2026-12-27T06:49:12-06:00",
       "status": "ok_no_new",
       "method": "rss",
       "error_message": null

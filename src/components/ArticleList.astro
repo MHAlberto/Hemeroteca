@@ -1,0 +1,27 @@
+---
+import { publicationById, type StoredArticle } from '../lib/articles';
+
+interface Props {
+  items: StoredArticle[];
+}
+
+const { items } = Astro.props;
+---
+
+<ul class="space-y-4">
+  {items.map((a) => (
+    <li>
+      <a
+        href={a.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-[17px] leading-snug text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+      >
+        {a.title}
+      </a>
+      <p class="mt-0.5 text-[13px] text-neutral-500">
+        {publicationById.get(a.publication_id)?.name ?? a.publication_id}
+      </p>
+    </li>
+  ))}
+</ul>

@@ -41,7 +41,7 @@ jobs:
       - name: 4. Ejecutar pruebas unitarias del recolector
         env:
           PYTHONPATH: .
-        run: pytest -v tests/test_update_articles.py
+        run: python -m pytest -v tests
 
       - name: 5. Ejecutar recopilación diaria de artículos
         run: python scripts/update_articles.py

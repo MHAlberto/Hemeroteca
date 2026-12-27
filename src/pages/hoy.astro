@@ -1,0 +1,102 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ArticleList from '../components/ArticleList.astro';
+import updates from '../data/updates.json';
+import { articles, publicationById, base, formatDay } from '../lib/articles';
+import { CATEGORIES, type UpdatesPayload } from '../types/publication';
+
+const updatesPayload = updates as UpdatesPayload;
+const edition = updatesPayload.summary.window_end.slice(0, 10);
+const newIds = new Set(
+  Object.values(updatesPayload.publications).flatMap((p) =>
+    p.new_articles.map((a) => a.id)
+  )
+);
+const today = articles.filter((a) => newIds.has(a.id));
+
+// Cada artículo aparece una vez, en la categoría principal de su publicación
+const groups = CATEGORIES.map((category) => ({
+  category,
+  items: today.filter(
+    (a) => publicationById.get(a.publication_id)?.categories[0] === category
+  ),
+})).filter((g) => g.items.length > 0);
+const formattedEdition = formatDay(edition);
+const editionLabel =
+  formattedEdition.charAt(0).toUpperCase() + formattedEdition.slice(1);
+---
+
+<Layout
+  title="Portada del día — Hemeroteca"
+  description="Artículos nuevos detectados en la edición diaria de Hemeroteca, organizados por categoría."
+  canonicalPath="hoy/"
+>
+  <main class="mx-auto max-w-2xl px-5 py-10 sm:py-12">
+    <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-x-5 gap-y-1 text-[14px]">
+      <a
+        href={`${base}/`}
+        class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+      >
+        Directorio
+      </a>
+      <a
+        href={`${base}/hoy/`}
+        aria-current="page"
+        class="font-medium text-neutral-950 underline underline-offset-4 decoration-neutral-400"
+      >
+        Portada del día
+      </a>
+      <a
+        href={`${base}/archivo/`}
+        class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+      >
+        Archivo
+      </a>
+      <a
+        href={`${base}/rss.xml`}
+        class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+      >
+        RSS
+      </a>
+    </nav>
+
+    <header class="mt-7">
+      <h1 class="text-3xl font-medium tracking-tight text-neutral-950 sm:text-4xl">
+        Portada del día
+      </h1>
+      <p class="mt-1.5 text-base text-neutral-500">
+        {editionLabel}
+        {today.length > 0 && (
+          <span>
+            {' '}· {today.length} {today.length === 1 ? 'artículo nuevo' : 'artículos nuevos'}
+          </span>
+        )}
+      </p>
+    </header>
+
+    {groups.length === 0 && (
+      <p class="mt-10 text-neutral-600">
+        Hoy no hay artículos nuevos. Puedes revisar el{' '}
+        <a class="text-neutral-950 underline underline-offset-4 decoration-neutral-400" href={`${base}/archivo/`}>
+          archivo
+        </a>.
+      </p>
+    )}
+
+    {groups.map((g) => (
+      <section class="mt-10">
+        <h2 class="mb-4 text-xl font-medium text-neutral-950">{g.category}</h2>
+        <ArticleList items={g.items} />
+      </section>
+    ))}
+
+    <footer class="mt-16 pb-8">
+      <p class="text-[13px] text-neutral-500">
+        Hemeroteca ·{' '}
+        <a href={`${base}/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+          Volver al directorio
+        </a>
+      </p>
+    </footer>
+  </main>
+</Layout>

@@ -138,7 +138,7 @@ export function initArchive(): void {
 
       if (isActive) {
         button.classList.add('border-l-2', 'border-neutral-900', 'pl-3', 'font-medium', 'text-neutral-950');
-        button.classList.remove('border-l', 'border-transparent', 'pl-3', 'text-neutral-600');
+        button.classList.remove('border-l', 'border-transparent', 'text-neutral-600');
       } else {
         button.classList.remove('border-l-2', 'border-neutral-900', 'font-medium', 'text-neutral-950');
         button.classList.add('border-l', 'border-transparent', 'pl-3', 'text-neutral-600');
@@ -167,7 +167,7 @@ export function initArchive(): void {
     pubWrap.className = 'flex min-w-0 items-center gap-2';
 
     const iconBox = document.createElement('span');
-    iconBox.className = 'flex h-5 w-5 shrink-0 items-center justify-center overflow-hidden border border-neutral-200 bg-white text-[10px] font-medium text-neutral-600';
+    iconBox.className = 'flex h-5 w-5 shrink-0 items-center justify-center overflow-hidden border border-neutral-200 bg-[#fff] text-[10px] font-medium text-[#404040]';
     iconBox.setAttribute('aria-hidden', 'true');
 
     if (faviconSrc) {
@@ -298,8 +298,9 @@ export function initArchive(): void {
       headingWrap.className = 'mb-4 flex flex-wrap items-baseline justify-between gap-2';
 
       const h2 = document.createElement('h2');
-      h2.className = 'text-lg font-medium text-neutral-950 capitalize';
-      h2.textContent = payload.dayLabels[dayKey] ?? dayKey;
+      h2.className = 'text-lg font-medium text-neutral-950';
+      const rawDayLabel = payload.dayLabels[dayKey] ?? dayKey;
+      h2.textContent = rawDayLabel.charAt(0).toUpperCase() + rawDayLabel.slice(1);
 
       const countSpan = document.createElement('span');
       countSpan.className = 'text-[12.5px] tabular-nums text-neutral-500';

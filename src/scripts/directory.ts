@@ -91,9 +91,11 @@ export function initDirectory(): void {
   let activeCategory = 'all';
   let activeLanguage = 'all';
   let activeQuery = '';
+  let onlyNew = false;
+  const onlyNewBtn = document.getElementById('only-new') as HTMLButtonElement | null;
   let lastFocusedTrigger: HTMLElement | null = null;
 
-  // Restaurar filtros desde la URL (?categoria=...&idioma=...&q=...)
+  // Restaurar filtros desde la URL (?categoria=...&idioma=...&q=...&nuevos=1)
   function loadStateFromUrl(): void {
     const params = new URLSearchParams(window.location.search);
     const urlCat = params.get('categoria');
@@ -103,6 +105,7 @@ export function initDirectory(): void {
     activeCategory = urlCat && validCategories.has(urlCat) ? urlCat : 'all';
     activeLanguage = urlLang && validLanguages.has(urlLang) ? urlLang : 'all';
     activeQuery = urlQuery ?? '';
+    onlyNew = params.get('nuevos') === '1';
 
     if (searchInput) searchInput.value = activeQuery;
     if (languageSelect) languageSelect.value = activeLanguage;
@@ -126,6 +129,11 @@ export function initDirectory(): void {
       url.searchParams.set('q', trimmedQuery);
     } else {
       url.searchParams.delete('q');
+    }
+    if (onlyNew) {
+      url.searchParams.set('nuevos', '1');
+    } else {
+      url.searchParams.delete('nuevos');
     }
     const nextHref = `${url.pathname}${url.search}${url.hash}`;
     const currentHref = `${window.location.pathname}${window.location.search}${window.location.hash}`;
@@ -253,7 +261,7 @@ export function initDirectory(): void {
 
       if (isActive) {
         button.classList.add('border-l-2', 'border-neutral-900', 'pl-3', 'font-medium', 'text-neutral-950');
-        button.classList.remove('border-l', 'border-transparent', 'pl-3', 'text-neutral-600');
+        button.classList.remove('border-l', 'border-transparent', 'text-neutral-600');
       } else {
         button.classList.remove('border-l-2', 'border-neutral-900', 'font-medium', 'text-neutral-950');
         button.classList.add('border-l', 'border-transparent', 'pl-3', 'text-neutral-600');
@@ -289,7 +297,11 @@ export function initDirectory(): void {
       const matchesQuery =
         terms.length === 0 || terms.every((term) => cardSearch.includes(term));
 
-      const isVisible = matchesCategory && matchesLanguage && matchesQuery;
+      const isVisible =
+        matchesCategory &&
+        matchesLanguage &&
+        matchesQuery &&
+        (!onlyNew || Number(card.dataset.newCount) > 0);
       card.hidden = !isVisible;
       if (isVisible) {
         visibleCount += 1;
@@ -297,7 +309,11 @@ export function initDirectory(): void {
     });
 
     const isFiltered =
-      activeCategory !== 'all' || activeLanguage !== 'all' || normalizedQuery.length > 0;
+      activeCategory !== 'all' ||
+      activeLanguage !== 'all' ||
+      normalizedQuery.length > 0 ||
+      onlyNew;
+    onlyNewBtn?.setAttribute('aria-pressed', String(onlyNew));
 
     if (resultsCounter) {
       if (!isFiltered) {
@@ -336,6 +352,7 @@ export function initDirectory(): void {
     activeCategory = 'all';
     activeLanguage = 'all';
     activeQuery = '';
+    onlyNew = false;
     if (searchInput) searchInput.value = '';
     if (languageSelect) languageSelect.value = 'all';
     if (mobileCategorySelect) mobileCategorySelect.value = 'all';
@@ -410,6 +427,10 @@ export function initDirectory(): void {
 
   resetFiltersBtn?.addEventListener('click', resetAll);
   emptyResetBtn?.addEventListener('click', resetAll);
+  onlyNewBtn?.addEventListener('click', () => {
+    onlyNew = !onlyNew;
+    applyFilters();
+  });
 
   window.addEventListener('popstate', () => {
     loadStateFromUrl();

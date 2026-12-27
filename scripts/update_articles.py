@@ -5,15 +5,11 @@ Hemeroteca — Sistema automático de detección diaria de nuevos artículos.
 Consulta las fuentes verificadas en src/data/feeds.json siguiendo el orden de prioridad:
 1. RSS / Atom (feedparser)
 2. APIs públicas (JSON / WordPress REST API)
-3. Sitemaps XML (leyendo sub-sitemaps más recientes y verificando fecha real de publicación)
+3. Sitemaps XML (sub-sitemaps más recientes verificando fecha real de publicación)
 4. Scraping HTML específico permitido (BeautifulSoup)
 
-Detección robusta por IDs no vistos (sin perder artículos por retrasos del feed o del cron):
-- Un artículo es nuevo si su identificador estable no existía en src/data/articles.json
-  (o si ya fue detectado en la edición diaria en curso, haciendo reintentos idempotentes).
-- Se exige una fecha real de publicación verificable dentro del límite de antigüedad
-  (7 días para fuentes existentes, 24 horas para fuentes recién añadidas).
-- Se respeta robots.txt y no se suplanta User-Agent ante bloqueos 403.
+Es nuevo lo que no estaba en el historial y tiene como máximo NEW_MAX_AGE_DAYS días.
+Cada edición diaria cierra a las 06:00 America/Mexico_City y el historial nunca se borra.
 """
 
 from __future__ import annotations
@@ -53,9 +49,7 @@ REQUEST_TIMEOUT = (6, 12)  # (connect, read) seconds
 ROBOTS_TIMEOUT = (4, 6)
 MAX_RETRIES = 2
 RETRY_STATUS_CODES = {429, 500, 502, 503, 504}
-HISTORY_RETENTION_DAYS = 90
-NEW_ARTICLE_MAX_AGE_DAYS = 7
-NEW_SOURCE_INITIAL_MAX_AGE_DAYS = 1
+NEW_MAX_AGE_DAYS = 3
 FUTURE_TOLERANCE_HOURS = 12
 MAX_CHILD_SITEMAPS = 3
 MAX_SITEMAP_CANDIDATES = 15
@@ -110,7 +104,6 @@ class RobotsCache:
                 parser.parse(resp.text.splitlines())
                 return parser
             if resp.status_code in (401, 403):
-                # Según RFC 9309, un 403 en robots.txt indica restricción completa
                 parser = RobotFileParser()
                 parser.set_url(robots_url)
                 parser.parse(["User-agent: *", "Disallow: /"])
@@ -135,26 +128,34 @@ class RobotsCache:
         return True if parser is None else parser.can_fetch(self._user_agent, url)
 
 
-def compute_edition_context(reference_iso: str | None = None) -> tuple[datetime, str, datetime, datetime]:
+def compute_daily_window(reference_iso: str | None = None) -> tuple[datetime, datetime]:
     """
-    Calcula la marca temporal de referencia, la fecha de edición diaria (YYYY-MM-DD)
-    y la ventana de referencia [ayer 06:00, hoy 06:00) en America/Mexico_City.
+    Calcula la ventana de edición diaria [ayer 06:00, hoy 06:00) en America/Mexico_City.
     """
     if reference_iso:
         if len(reference_iso) == 10:
-            now_mx = datetime.strptime(reference_iso, "%Y-%m-%d").replace(
+            base = datetime.strptime(reference_iso, "%Y-%m-%d").replace(
                 hour=6, minute=0, second=0, microsecond=0, tzinfo=MEXICO_TZ
             )
         else:
             parsed = datetime.fromisoformat(reference_iso.replace("Z", "+00:00"))
-            now_mx = parsed.astimezone(MEXICO_TZ) if parsed.tzinfo else parsed.replace(tzinfo=MEXICO_TZ)
+            base = parsed.astimezone(MEXICO_TZ) if parsed.tzinfo else parsed.replace(tzinfo=MEXICO_TZ)
+        window_end = base.replace(hour=6, minute=0, second=0, microsecond=0)
+        if base < window_end:
+            window_end -= timedelta(days=1)
     else:
-        now_mx = datetime.now(MEXICO_TZ).replace(microsecond=0)
+        now_mx = datetime.now(MEXICO_TZ)
+        today_06 = now_mx.replace(hour=6, minute=0, second=0, microsecond=0)
+        window_end = today_06 if now_mx >= today_06 else today_06 - timedelta(days=1)
 
-    edition_date = now_mx.strftime("%Y-%m-%d")
-    window_end = now_mx.replace(hour=6, minute=0, second=0, microsecond=0)
     window_start = window_end - timedelta(days=1)
-    return now_mx, edition_date, window_start, window_end
+    return window_start, window_end
+
+
+def recent_range(window_end: datetime, run_iso: str) -> tuple[datetime, datetime]:
+    """Rango de fechas de publicación que todavía puede contar como novedad."""
+    end = max(window_end, datetime.fromisoformat(run_iso))
+    return window_end - timedelta(days=NEW_MAX_AGE_DAYS), end
 
 
 def normalize_url(raw_url: str, base_url: str | None = None) -> str:
@@ -592,7 +593,6 @@ def collect_sitemap(
             title = clean_title(news_title)
             final_dt = pub_dt
         else:
-            # Exigir fecha real de publicación en el HTML; nunca usar lastmod como fecha de publicación
             title, verified_pub_dt = fetch_html_article_meta(session, norm_url, robots=robots)
             if verified_pub_dt is None:
                 continue
@@ -666,61 +666,11 @@ def dedupe_articles(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return unique
 
 
-def select_new_articles_by_unseen_id(
-    pub_id: str,
-    deduped_items: list[dict[str, Any]],
-    existing_by_id: dict[str, dict[str, Any]],
-    existing_pub_urls: set[tuple[str, str]],
-    pub_has_history: bool,
-    now_mx: datetime,
-    edition_date: str,
-) -> list[dict[str, Any]]:
-    """
-    Determina los artículos nuevos de una publicación sin perder artículos retrasados:
-    - Nuevo si su ID/URL no existía en el historial previo (articles.json), dentro de
-      `NEW_ARTICLE_MAX_AGE_DAYS` (7 días) para fuentes ya conocidas o `NEW_SOURCE_INITIAL_MAX_AGE_DAYS`
-      (24h) para fuentes recién incorporadas.
-    - Idempotente dentro del mismo día: si un artículo ya fue marcado en la misma
-      `edition_date`, se conserva en los nuevos de hoy.
-    """
-    max_age_days = NEW_ARTICLE_MAX_AGE_DAYS if pub_has_history else NEW_SOURCE_INITIAL_MAX_AGE_DAYS
-    recency_cutoff = now_mx - timedelta(days=max_age_days)
-    upper_bound = now_mx + timedelta(hours=FUTURE_TOLERANCE_HOURS)
-
-    selected: list[dict[str, Any]] = []
-    for item in deduped_items:
-        pub_dt = item["published_at"]
-        if not (recency_cutoff <= pub_dt <= upper_bound):
-            continue
-
-        aid = item["id"]
-        norm_url = item["url"]
-        prev_rec = existing_by_id.get(aid)
-
-        if prev_rec is not None:
-            # Conservar si pertenece a la edición diaria en curso (re-ejecución del mismo día)
-            if prev_rec.get("edition_date") == edition_date:
-                selected.append(item)
-            continue
-
-        if (pub_id, norm_url) in existing_pub_urls:
-            continue
-
-        selected.append(item)
-
-    selected.sort(key=lambda a: a["published_at"], reverse=True)
-    return selected
-
-
 def process_publication(
     pub: dict[str, Any],
     feed_cfg: dict[str, Any] | None,
     previous_update: dict[str, Any] | None,
-    existing_by_id: dict[str, dict[str, Any]],
-    existing_pub_urls: set[tuple[str, str]],
-    pub_has_history: bool,
-    now_mx: datetime,
-    edition_date: str,
+    window_end: datetime,
     run_timestamp_iso: str,
     robots: RobotsCache,
 ) -> tuple[dict[str, Any], list[dict[str, Any]]]:
@@ -744,18 +694,15 @@ def process_publication(
 
     method = feed_cfg["method"]
     session = requests.Session()
-    max_age_days = NEW_ARTICLE_MAX_AGE_DAYS if pub_has_history else NEW_SOURCE_INITIAL_MAX_AGE_DAYS
-    recency_cutoff = now_mx - timedelta(days=max_age_days)
-    upper_bound = now_mx + timedelta(hours=FUTURE_TOLERANCE_HOURS)
-
     try:
         if method in ("rss", "atom"):
             raw_items = collect_rss_or_atom(session, pub_id, feed_cfg, base_url, robots=robots)
         elif method == "api":
             raw_items = collect_wp_api(session, pub_id, feed_cfg, base_url, robots=robots)
         elif method == "sitemap":
+            start, end = recent_range(window_end, run_timestamp_iso)
             raw_items = collect_sitemap(
-                session, pub_id, feed_cfg, base_url, recency_cutoff, upper_bound, robots=robots
+                session, pub_id, feed_cfg, base_url, start, end, robots=robots
             )
         elif method == "html":
             raw_items = collect_html(session, pub_id, feed_cfg, base_url, robots=robots)
@@ -763,71 +710,27 @@ def process_publication(
             raise ValueError(f"Método no reconocido: {method}")
 
         deduped_all = dedupe_articles(raw_items)
-        new_items = select_new_articles_by_unseen_id(
-            pub_id=pub_id,
-            deduped_items=deduped_all,
-            existing_by_id=existing_by_id,
-            existing_pub_urls=existing_pub_urls,
-            pub_has_history=pub_has_history,
-            now_mx=now_mx,
-            edition_date=edition_date,
-        )
 
-        # Incluir artículos ya marcados en la edición de hoy aunque ya hayan salido del feed corto
-        selected_ids = {a["id"] for a in new_items}
-        for rec in existing_by_id.values():
-            if rec.get("publication_id") == pub_id and rec.get("edition_date") == edition_date:
-                if rec["id"] not in selected_ids:
-                    parsed_dt = parse_verifiable_datetime(rec.get("published_at"))
-                    if parsed_dt is not None:
-                        new_items.append(
-                            {
-                                "id": rec["id"],
-                                "title": rec["title"],
-                                "url": rec["url"],
-                                "published_at": parsed_dt,
-                            }
-                        )
-                        selected_ids.add(rec["id"])
-        new_items.sort(key=lambda a: a["published_at"], reverse=True)
-
-        serialized_new = [
+        history_cutoff = window_end - timedelta(days=30)
+        serialized_history = [
             {
-                "id": a["id"],
-                "title": a["title"],
-                "url": a["url"],
-                "published_at": a["published_at"].isoformat(),
-            }
-            for a in new_items
-        ]
-        new_id_set = {a["id"] for a in serialized_new}
-
-        # Guardar artículos recientes (últimos 30 días) en el historial
-        history_cutoff = now_mx - timedelta(days=30)
-        serialized_history: list[dict[str, Any]] = []
-        for a in deduped_all:
-            if a["published_at"] < history_cutoff:
-                continue
-            record: dict[str, Any] = {
                 "id": a["id"],
                 "publication_id": pub_id,
                 "title": a["title"],
                 "url": a["url"],
                 "published_at": a["published_at"].isoformat(),
-                "detected_at": run_timestamp_iso,
             }
-            if a["id"] in new_id_set:
-                record["edition_date"] = edition_date
-            serialized_history.append(record)
+            for a in deduped_all
+            if a["published_at"] >= history_cutoff
+        ]
 
-        status = "ok_with_new" if serialized_new else "ok_no_new"
         return (
             {
                 "id": pub_id,
-                "new_count": len(serialized_new),
-                "new_articles": serialized_new,
+                "new_count": 0,
+                "new_articles": [],
                 "last_success_at": run_timestamp_iso,
-                "status": status,
+                "status": "ok_no_new",
                 "method": method,
                 "error_message": None,
             },
@@ -866,40 +769,61 @@ def process_publication(
 def merge_article_history(
     existing_history: list[dict[str, Any]],
     new_records: list[dict[str, Any]],
-    reference_now: datetime,
+    window_end: datetime,
+    run_iso: str,
 ) -> list[dict[str, Any]]:
-    """Fusiona el historial preservando metadatos previos y reteniendo 90 días sin duplicados."""
-    retention_cutoff = reference_now - timedelta(days=HISTORY_RETENTION_DAYS)
-    by_id: dict[str, dict[str, Any]] = {}
-    seen_pub_urls: set[tuple[str, str]] = set()
+    """
+    Fusiona el historial sin borrar nada. Los registros ya conocidos conservan su
+    edición; los desconocidos y recientes se marcan con la edición actual (detected_on),
+    así que repetir la ejecución el mismo día produce el mismo resultado.
+    """
+    start, end = recent_range(window_end, run_iso)
+    edition = window_end.date().isoformat()
+    seen_ids: set[str] = set()
+    seen_keys: set[tuple[str, str]] = set()
+    merged: list[dict[str, Any]] = []
 
-    for rec in existing_history + new_records:
+    tagged = [(r, False) for r in existing_history] + [(r, True) for r in new_records]
+    for rec, is_fresh in tagged:
         dt = parse_verifiable_datetime(rec.get("published_at"))
-        if dt is None or dt < retention_cutoff:
+        if dt is None:
             continue
         pub_id = rec.get("publication_id", "")
-        norm_url = normalize_url(rec.get("url", ""))
-        aid = rec.get("id") or stable_article_id(pub_id, norm_url)
-        key = (pub_id, norm_url)
-        if aid in by_id or key in seen_pub_urls:
+        url = normalize_url(rec.get("url", ""))
+        aid = rec.get("id") or stable_article_id(pub_id, url)
+        if aid in seen_ids or (pub_id, url) in seen_keys:
             continue
-        seen_pub_urls.add(key)
-        entry: dict[str, Any] = {
+        seen_ids.add(aid)
+        seen_keys.add((pub_id, url))
+        item: dict[str, Any] = {
             "id": aid,
             "publication_id": pub_id,
             "title": rec["title"],
-            "url": norm_url,
+            "url": url,
             "published_at": dt.isoformat(),
         }
-        if rec.get("detected_at"):
-            entry["detected_at"] = rec["detected_at"]
-        if rec.get("edition_date"):
-            entry["edition_date"] = rec["edition_date"]
-        by_id[aid] = entry
+        detected = rec.get("detected_on") or rec.get("edition_date")
+        if is_fresh and start <= dt <= end:
+            detected = edition
+        if detected:
+            item["detected_on"] = detected
+        merged.append(item)
 
-    merged = list(by_id.values())
     merged.sort(key=lambda r: (r["published_at"], r["publication_id"], r["id"]), reverse=True)
     return merged
+
+
+def apply_edition(
+    updates: dict[str, dict[str, Any]], history: list[dict[str, Any]], edition: str
+) -> None:
+    """Asigna a cada fuente consultada correctamente los artículos detectados en esta edición."""
+    for rec in history:
+        entry = updates.get(rec["publication_id"])
+        if rec.get("detected_on") != edition or not entry or not entry["status"].startswith("ok"):
+            continue
+        entry["new_articles"].append({k: rec[k] for k in ("id", "title", "url", "published_at")})
+        entry["new_count"] = len(entry["new_articles"])
+        entry["status"] = "ok_with_new"
 
 
 def validate_outputs(
@@ -927,14 +851,16 @@ def validate_outputs(
     if pub_ids != set(update_pubs.keys()):
         raise AssertionError("Desajuste entre publications.json y updates.json")
 
-    updated_at = datetime.fromisoformat(summary["updated_at"])
-    max_age_days = int(summary.get("max_age_days", NEW_ARTICLE_MAX_AGE_DAYS))
-    recency_floor = updated_at - timedelta(days=max_age_days + 1)
-    future_ceiling = updated_at + timedelta(hours=FUTURE_TOLERANCE_HOURS + 1)
+    window_start = datetime.fromisoformat(summary["window_start"])
+    window_end = datetime.fromisoformat(summary["window_end"])
+    assert window_end - window_start == timedelta(days=1), "La ventana diaria debe durar exactamente 24 horas"
+    assert window_start.hour == 6 and window_end.hour == 6, "La ventana debe iniciar y terminar a las 06:00"
 
     valid_statuses = {"ok_with_new", "ok_no_new", "error", "unsupported"}
     counts = {s: 0 for s in valid_statuses}
     total_new = 0
+    lower_bound = window_end - timedelta(days=NEW_MAX_AGE_DAYS)
+    upper_bound = max(window_end, datetime.fromisoformat(summary["updated_at"]))
 
     for pid, entry in update_pubs.items():
         status = entry["status"]
@@ -957,8 +883,9 @@ def validate_outputs(
             assert art["title"].strip(), f"Título vacío en {pid}"
             assert art["url"].startswith(("http://", "https://")), f"URL inválida en {pid}"
             dt = datetime.fromisoformat(art["published_at"])
-            assert recency_floor <= dt <= future_ceiling, (
-                f"Artículo fuera de límite de antigüedad en {pid}: {dt.isoformat()}"
+            assert lower_bound <= dt <= upper_bound, (
+                f"Artículo fuera de ventana en {pid}: {dt.isoformat()} fuera de "
+                f"los últimos {NEW_MAX_AGE_DAYS} días"
             )
             total_new += 1
 
@@ -1005,8 +932,8 @@ def main() -> int:
         validate_outputs()
         return 0
 
-    now_mx, edition_date, window_start, window_end = compute_edition_context(args.reference_date)
-    run_timestamp_iso = now_mx.isoformat()
+    window_start, window_end = compute_daily_window(args.reference_date)
+    run_timestamp_iso = datetime.now(MEXICO_TZ).replace(microsecond=0).isoformat()
 
     pubs: list[dict[str, Any]] = json.loads(PUBLICATIONS_PATH.read_text(encoding="utf-8"))
     feeds: dict[str, dict[str, Any]] = json.loads(FEEDS_PATH.read_text(encoding="utf-8"))
@@ -1020,29 +947,14 @@ def main() -> int:
 
     existing_history: list[dict[str, Any]] = []
     if ARTICLES_PATH.exists():
-        try:
-            existing_history = json.loads(ARTICLES_PATH.read_text(encoding="utf-8")).get("articles", [])
-        except Exception:
-            existing_history = []
-
-    existing_by_id: dict[str, dict[str, Any]] = {}
-    existing_pub_urls: set[tuple[str, str]] = set()
-    pubs_with_history: set[str] = set()
-    for rec in existing_history:
-        aid = rec.get("id")
-        pid = rec.get("publication_id", "")
-        url = normalize_url(rec.get("url", ""))
-        if aid:
-            existing_by_id[aid] = rec
-        if pid and url:
-            existing_pub_urls.add((pid, url))
-            pubs_with_history.add(pid)
+        # Si está dañado, fallar: continuar borraría el archivo histórico
+        existing_history = json.loads(ARTICLES_PATH.read_text(encoding="utf-8"))["articles"]
 
     robots = RobotsCache()
 
     print(
-        f"Consultando {len(pubs)} publicaciones para la edición {edition_date} "
-        f"(detección por IDs no vistos, máx. {NEW_ARTICLE_MAX_AGE_DAYS} días)..."
+        f"Consultando {len(pubs)} publicaciones para la edición {window_end.date().isoformat()} "
+        f"(hasta {NEW_MAX_AGE_DAYS} días de antigüedad)..."
     )
 
     updates_by_id: dict[str, dict[str, Any]] = {}
@@ -1055,11 +967,7 @@ def main() -> int:
                 pub,
                 feeds.get(pub["id"]),
                 prev_updates_map.get(pub["id"]),
-                existing_by_id,
-                existing_pub_urls,
-                pub["id"] in pubs_with_history,
-                now_mx,
-                edition_date,
+                window_end,
                 run_timestamp_iso,
                 robots,
             ): pub["id"]
@@ -1069,6 +977,11 @@ def main() -> int:
             update_entry, hist_items = future.result()
             updates_by_id[update_entry["id"]] = update_entry
             new_history_records.extend(hist_items)
+
+    merged_history = merge_article_history(
+        existing_history, new_history_records, window_end, run_timestamp_iso
+    )
+    apply_edition(updates_by_id, merged_history, window_end.date().isoformat())
 
     ordered_updates = {pid: updates_by_id[pid] for pid in sorted(updates_by_id.keys())}
 
@@ -1083,9 +996,6 @@ def main() -> int:
     updates_payload = {
         "summary": {
             "updated_at": run_timestamp_iso,
-            "edition_date": edition_date,
-            "detection_mode": "unseen_id",
-            "max_age_days": NEW_ARTICLE_MAX_AGE_DAYS,
             "window_start": window_start.isoformat(),
             "window_end": window_end.isoformat(),
             "timezone": "America/Mexico_City",
@@ -1101,10 +1011,8 @@ def main() -> int:
         "publications": ordered_updates,
     }
 
-    merged_history = merge_article_history(existing_history, new_history_records, now_mx)
     articles_payload = {
         "updated_at": run_timestamp_iso,
-        "retention_days": HISTORY_RETENTION_DAYS,
         "count": len(merged_history),
         "articles": merged_history,
     }
