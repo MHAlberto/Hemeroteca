@@ -1,0 +1,76 @@
+name: Recolectar noticias RSS
+
+on:
+  schedule:
+    # Cada hora en el minuto 23 (evita colas de hora en punto y respeta el límite de 10 deploys/hora de GitHub Pages)
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "update-news"
+  cancel-in-progress: false
+
+jobs:
+  collect_news:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit_changes.outputs.changed }}
+    steps:
+      - name: 1. Descargar repositorio
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: 2. Configurar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: |
+            scripts/requirements.txt
+            scripts/requirements-dev.txt
+
+      - name: 3. Instalar dependencias de Python
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r scripts/requirements.txt -r scripts/requirements-dev.txt
+
+      - name: 4. Ejecutar pruebas unitarias
+        env:
+          PYTHONPATH: .
+        run: python -m pytest -q tests
+
+      - name: 5. Recolectar noticias RSS y validar integridad
+        run: |
+          python scripts/update_news.py
+          python scripts/update_news.py --validate-only
+
+      - name: 6. Guardar cambios en main si hay noticias nuevas
+        id: commit_changes
+        run: |
+          git config user.name "M.H. Alberto"
+          git config user.email "178853318+MHAlberto@users.noreply.github.com"
+          git add src/data/news.json src/data/news-history.json src/data/news-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(news): actualización periódica de noticias RSS [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Sin noticias nuevas para guardar."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy:
+    needs: collect_news
+    if: needs.collect_news.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

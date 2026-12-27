@@ -1,0 +1,1890 @@
+{
+  "summary": {
+    "updated_at": "2026-12-27T13:22:19Z",
+    "sources_total": 279,
+    "sources_active": 187,
+    "sources_succeeded": 187,
+    "sources_failed": 0,
+    "sources_inactive": 11,
+    "sources_blocked": 45,
+    "sources_not_found": 36,
+    "sources_pending": 0,
+    "total_articles": 1500,
+    "history_articles": 3231,
+    "new_articles_count": 1500,
+    "newly_detected_this_run": 33,
+    "clusters_count": 62
+  },
+  "sources": {
+    "14ymedio": {
+      "id": "14ymedio",
+      "outlet_id": "14ymedio",
+      "name": "14ymedio",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "404-media": {
+      "id": "404-media",
+      "outlet_id": "404-media",
+      "name": "404 Media",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 15,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "abc-australia": {
+      "id": "abc-australia",
+      "outlet_id": "abc-australia",
+      "name": "ABC News Australia",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "abc-es": {
+      "id": "abc-es",
+      "outlet_id": "abc-es",
+      "name": "ABC",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "african-arguments": {
+      "id": "african-arguments",
+      "outlet_id": "african-arguments",
+      "name": "African Arguments",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "africanews": {
+      "id": "africanews",
+      "outlet_id": "africanews",
+      "name": "Africanews",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "agencia-brasil": {
+      "id": "agencia-brasil",
+      "outlet_id": "agencia-brasil",
+      "name": "Agência Brasil",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "al-jazeera": {
+      "id": "al-jazeera",
+      "outlet_id": "al-jazeera",
+      "name": "Al Jazeera",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "al-monitor": {
+      "id": "al-monitor",
+      "outlet_id": "al-monitor",
+      "name": "Al-Monitor",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "allafrica": {
+      "id": "allafrica",
+      "outlet_id": "allafrica",
+      "name": "AllAfrica",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "amnesty": {
+      "id": "amnesty",
+      "outlet_id": "amnesty",
+      "name": "Amnistía Internacional",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 12,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "anadolu-agency": {
+      "id": "anadolu-agency",
+      "outlet_id": "anadolu-agency",
+      "name": "Anadolu Agency",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "ars-technica": {
+      "id": "ars-technica",
+      "outlet_id": "ars-technica",
+      "name": "Ars Technica",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "asia-times": {
+      "id": "asia-times",
+      "outlet_id": "asia-times",
+      "name": "Asia Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "bangkok-post": {
+      "id": "bangkok-post",
+      "outlet_id": "bangkok-post",
+      "name": "Bangkok Post",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "bbc-africa": {
+      "id": "bbc-africa",
+      "outlet_id": "bbc",
+      "name": "BBC News",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "bbc-asia": {
+      "id": "bbc-asia",
+      "outlet_id": "bbc",
+      "name": "BBC News",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 19,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "bbc-europe": {
+      "id": "bbc-europe",
+      "outlet_id": "bbc",
+      "name": "BBC News",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "bbc-latin-america": {
+      "id": "bbc-latin-america",
+      "outlet_id": "bbc",
+      "name": "BBC News",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 17,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "bbc-middle-east": {
+      "id": "bbc-middle-east",
+      "outlet_id": "bbc",
+      "name": "BBC News",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "bbc-mundo": {
+      "id": "bbc-mundo",
+      "outlet_id": "bbc",
+      "name": "BBC Mundo",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "bbc-world": {
+      "id": "bbc-world",
+      "outlet_id": "bbc",
+      "name": "BBC News",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "bellingcat": {
+      "id": "bellingcat",
+      "outlet_id": "bellingcat",
+      "name": "Bellingcat",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "brasil-de-fato": {
+      "id": "brasil-de-fato",
+      "outlet_id": "brasil-de-fato",
+      "name": "Brasil de Fato",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "cfr": {
+      "id": "cfr",
+      "outlet_id": "cfr",
+      "name": "Council on Foreign Relations",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "ciper": {
+      "id": "ciper",
+      "outlet_id": "ciper",
+      "name": "CIPER",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 16,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "clarin": {
+      "id": "clarin",
+      "outlet_id": "clarin",
+      "name": "Clarín",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "cna": {
+      "id": "cna",
+      "outlet_id": "cna",
+      "name": "Channel News Asia",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "confidencial": {
+      "id": "confidencial",
+      "outlet_id": "confidencial",
+      "name": "Confidencial",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "contralinea": {
+      "id": "contralinea",
+      "outlet_id": "contralinea",
+      "name": "Contralínea",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 6,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "daily-maverick": {
+      "id": "daily-maverick",
+      "outlet_id": "daily-maverick",
+      "name": "Daily Maverick",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "daily-trust": {
+      "id": "daily-trust",
+      "outlet_id": "daily-trust",
+      "name": "Daily Trust",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 14,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "dawn": {
+      "id": "dawn",
+      "outlet_id": "dawn",
+      "name": "Dawn",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "democracy-now": {
+      "id": "democracy-now",
+      "outlet_id": "democracy-now",
+      "name": "Democracy Now!",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "der-spiegel": {
+      "id": "der-spiegel",
+      "outlet_id": "der-spiegel",
+      "name": "Der Spiegel",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "descifrando-la-guerra": {
+      "id": "descifrando-la-guerra",
+      "outlet_id": "descifrando-la-guerra",
+      "name": "Descifrando la Guerra",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "dialogue-earth": {
+      "id": "dialogue-earth",
+      "outlet_id": "dialogue-earth",
+      "name": "Dialogue Earth",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "diario-libre": {
+      "id": "diario-libre",
+      "outlet_id": "diario-libre",
+      "name": "Diario Libre",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "digital-guerrero": {
+      "id": "digital-guerrero",
+      "outlet_id": "digital-guerrero",
+      "name": "Digital Guerrero",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "dw-en": {
+      "id": "dw-en",
+      "outlet_id": "deutsche-welle",
+      "name": "Deutsche Welle",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "dw-es": {
+      "id": "dw-es",
+      "outlet_id": "deutsche-welle",
+      "name": "Deutsche Welle",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 11,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-comercio-pe": {
+      "id": "el-comercio-pe",
+      "outlet_id": "el-comercio-pe",
+      "name": "El Comercio",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-deber": {
+      "id": "el-deber",
+      "outlet_id": "el-deber",
+      "name": "El Deber",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-economista-mx": {
+      "id": "el-economista-mx",
+      "outlet_id": "el-economista-mx",
+      "name": "El Economista",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-espectador": {
+      "id": "el-espectador",
+      "outlet_id": "el-espectador",
+      "name": "El Espectador",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-financiero": {
+      "id": "el-financiero",
+      "outlet_id": "el-financiero",
+      "name": "El Financiero",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-heraldo-mx": {
+      "id": "el-heraldo-mx",
+      "outlet_id": "el-heraldo-mx",
+      "name": "El Heraldo de México",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-mundo": {
+      "id": "el-mundo",
+      "outlet_id": "el-mundo",
+      "name": "El Mundo",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-nacional-ve": {
+      "id": "el-nacional-ve",
+      "outlet_id": "el-nacional-ve",
+      "name": "El Nacional",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-orden-mundial-news": {
+      "id": "el-orden-mundial-news",
+      "outlet_id": "el-orden-mundial-news",
+      "name": "El Orden Mundial",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-siglo-de-torreon": {
+      "id": "el-siglo-de-torreon",
+      "outlet_id": "el-siglo-de-torreon",
+      "name": "El Siglo de Torreón",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 13,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-sol-de-acapulco": {
+      "id": "el-sol-de-acapulco",
+      "outlet_id": "el-sol-de-acapulco",
+      "name": "El Sol de Acapulco",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-sol-de-mexico": {
+      "id": "el-sol-de-mexico",
+      "outlet_id": "el-sol-de-mexico",
+      "name": "El Sol de México",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-sur-acapulco": {
+      "id": "el-sur-acapulco",
+      "outlet_id": "el-sur-acapulco",
+      "name": "El Sur de Acapulco",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-tiempo": {
+      "id": "el-tiempo",
+      "outlet_id": "el-tiempo",
+      "name": "El Tiempo",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "el-universo": {
+      "id": "el-universo",
+      "outlet_id": "el-universo",
+      "name": "El Universo",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "eldiario-es": {
+      "id": "eldiario-es",
+      "outlet_id": "eldiario-es",
+      "name": "elDiario.es",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "enfoque-informativo": {
+      "id": "enfoque-informativo",
+      "outlet_id": "enfoque-informativo",
+      "name": "Enfoque Informativo",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "esa": {
+      "id": "esa",
+      "outlet_id": "esa",
+      "name": "ESA",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 15,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "euobserver": {
+      "id": "euobserver",
+      "outlet_id": "euobserver",
+      "name": "EUobserver",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "euractiv": {
+      "id": "euractiv",
+      "outlet_id": "euractiv",
+      "name": "Euractiv",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "euronews-en": {
+      "id": "euronews-en",
+      "outlet_id": "euronews",
+      "name": "Euronews",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "euronews-es": {
+      "id": "euronews-es",
+      "outlet_id": "euronews",
+      "name": "Euronews",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "excelsior": {
+      "id": "excelsior",
+      "outlet_id": "excelsior",
+      "name": "Excélsior",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "expansion-mx": {
+      "id": "expansion-mx",
+      "outlet_id": "expansion-mx",
+      "name": "Expansión",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "express-tribune": {
+      "id": "express-tribune",
+      "outlet_id": "express-tribune",
+      "name": "The Express Tribune",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "faz": {
+      "id": "faz",
+      "outlet_id": "faz",
+      "name": "Frankfurter Allgemeine",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "financial-times": {
+      "id": "financial-times",
+      "outlet_id": "financial-times",
+      "name": "Financial Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "folha": {
+      "id": "folha",
+      "outlet_id": "folha",
+      "name": "Folha de S.Paulo",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "foreign-affairs": {
+      "id": "foreign-affairs",
+      "outlet_id": "foreign-affairs",
+      "name": "Foreign Affairs",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "foreign-policy": {
+      "id": "foreign-policy",
+      "outlet_id": "foreign-policy",
+      "name": "Foreign Policy",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "france24-en": {
+      "id": "france24-en",
+      "outlet_id": "france-24",
+      "name": "France 24",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "france24-es": {
+      "id": "france24-es",
+      "outlet_id": "france-24",
+      "name": "France 24",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "france24-fr": {
+      "id": "france24-fr",
+      "outlet_id": "france-24",
+      "name": "France 24",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "global-times": {
+      "id": "global-times",
+      "outlet_id": "global-times",
+      "name": "Global Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "global-voices": {
+      "id": "global-voices",
+      "outlet_id": "global-voices",
+      "name": "Global Voices",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 15,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "granma": {
+      "id": "granma",
+      "outlet_id": "granma",
+      "name": "Granma",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "guardian-africa": {
+      "id": "guardian-africa",
+      "outlet_id": "the-guardian",
+      "name": "The Guardian",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "guardian-europe": {
+      "id": "guardian-europe",
+      "outlet_id": "the-guardian",
+      "name": "The Guardian",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "guardian-mexico": {
+      "id": "guardian-mexico",
+      "outlet_id": "the-guardian",
+      "name": "The Guardian",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "guardian-world": {
+      "id": "guardian-world",
+      "outlet_id": "the-guardian",
+      "name": "The Guardian",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "gulf-news": {
+      "id": "gulf-news",
+      "outlet_id": "gulf-news",
+      "name": "Gulf News",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 19,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "hkfp": {
+      "id": "hkfp",
+      "outlet_id": "hkfp",
+      "name": "Hong Kong Free Press",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "hurriyet-daily-news": {
+      "id": "hurriyet-daily-news",
+      "outlet_id": "hurriyet-daily-news",
+      "name": "Hürriyet Daily News",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "ieee-spectrum-news": {
+      "id": "ieee-spectrum-news",
+      "outlet_id": "ieee-spectrum-news",
+      "name": "IEEE Spectrum",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "indian-express": {
+      "id": "indian-express",
+      "outlet_id": "indian-express",
+      "name": "Indian Express",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "infobae": {
+      "id": "infobae",
+      "outlet_id": "infobae",
+      "name": "Infobae",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "inquirer-ph": {
+      "id": "inquirer-ph",
+      "outlet_id": "inquirer-ph",
+      "name": "Philippine Daily Inquirer",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 11,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "irish-times": {
+      "id": "irish-times",
+      "outlet_id": "irish-times",
+      "name": "The Irish Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "irna": {
+      "id": "irna",
+      "outlet_id": "irna",
+      "name": "IRNA",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "jacobin-us": {
+      "id": "jacobin-us",
+      "outlet_id": "jacobin-us",
+      "name": "Jacobin",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "jerusalem-post": {
+      "id": "jerusalem-post",
+      "outlet_id": "jerusalem-post",
+      "name": "The Jerusalem Post",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "korea-herald": {
+      "id": "korea-herald",
+      "outlet_id": "korea-herald",
+      "name": "The Korea Herald",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "korea-times": {
+      "id": "korea-times",
+      "outlet_id": "korea-times",
+      "name": "The Korea Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "kyiv-independent": {
+      "id": "kyiv-independent",
+      "outlet_id": "kyiv-independent",
+      "name": "Kyiv Independent",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 15,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "la-diaria": {
+      "id": "la-diaria",
+      "outlet_id": "la-diaria",
+      "name": "la diaria",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "la-jornada": {
+      "id": "la-jornada",
+      "outlet_id": "la-jornada",
+      "name": "La Jornada",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "la-nacion-ar": {
+      "id": "la-nacion-ar",
+      "outlet_id": "la-nacion-ar",
+      "name": "La Nación",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "la-nacion-cr": {
+      "id": "la-nacion-cr",
+      "outlet_id": "la-nacion-cr",
+      "name": "La Nación Costa Rica",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "la-repubblica": {
+      "id": "la-repubblica",
+      "outlet_id": "la-repubblica",
+      "name": "La Repubblica",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "la-republica-pe": {
+      "id": "la-republica-pe",
+      "outlet_id": "la-republica-pe",
+      "name": "La República",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "la-silla-vacia": {
+      "id": "la-silla-vacia",
+      "outlet_id": "la-silla-vacia",
+      "name": "La Silla Vacía",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "la-tercera": {
+      "id": "la-tercera",
+      "outlet_id": "la-tercera",
+      "name": "La Tercera",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "la-vanguardia": {
+      "id": "la-vanguardia",
+      "outlet_id": "la-vanguardia",
+      "name": "La Vanguardia",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "le-figaro": {
+      "id": "le-figaro",
+      "outlet_id": "le-figaro",
+      "name": "Le Figaro",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 18,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "le-monde": {
+      "id": "le-monde",
+      "outlet_id": "le-monde",
+      "name": "Le Monde",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 16,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "le-monde-diplomatique": {
+      "id": "le-monde-diplomatique",
+      "outlet_id": "le-monde-diplomatique",
+      "name": "Le Monde diplomatique",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "letras-libres-news": {
+      "id": "letras-libres-news",
+      "outlet_id": "letras-libres-news",
+      "name": "Letras Libres",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "liberation": {
+      "id": "liberation",
+      "outlet_id": "liberation",
+      "name": "Libération",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "mail-and-guardian": {
+      "id": "mail-and-guardian",
+      "outlet_id": "mail-and-guardian",
+      "name": "Mail & Guardian",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "malaysiakini": {
+      "id": "malaysiakini",
+      "outlet_id": "malaysiakini",
+      "name": "Malaysiakini",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "meduza": {
+      "id": "meduza",
+      "outlet_id": "meduza",
+      "name": "Meduza",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "mercopress": {
+      "id": "mercopress",
+      "outlet_id": "mercopress",
+      "name": "MercoPress",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "middle-east-eye": {
+      "id": "middle-east-eye",
+      "outlet_id": "middle-east-eye",
+      "name": "Middle East Eye",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "middle-east-monitor": {
+      "id": "middle-east-monitor",
+      "outlet_id": "middle-east-monitor",
+      "name": "Middle East Monitor",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "mit-tech-review-news": {
+      "id": "mit-tech-review-news",
+      "outlet_id": "mit-tech-review-news",
+      "name": "MIT Technology Review",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "mongabay-news": {
+      "id": "mongabay-news",
+      "outlet_id": "mongabay-news",
+      "name": "Mongabay",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "moscow-times": {
+      "id": "moscow-times",
+      "outlet_id": "moscow-times",
+      "name": "The Moscow Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "nasa": {
+      "id": "nasa",
+      "outlet_id": "nasa",
+      "name": "NASA",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "national-post": {
+      "id": "national-post",
+      "outlet_id": "national-post",
+      "name": "National Post",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "news24": {
+      "id": "news24",
+      "outlet_id": "news24",
+      "name": "News24",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "nexos-news": {
+      "id": "nexos-news",
+      "outlet_id": "nexos-news",
+      "name": "Nexos",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "nk-news": {
+      "id": "nk-news",
+      "outlet_id": "nk-news",
+      "name": "NK News",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "notes-from-poland": {
+      "id": "notes-from-poland",
+      "outlet_id": "notes-from-poland",
+      "name": "Notes from Poland",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 12,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "noticias-onu": {
+      "id": "noticias-onu",
+      "outlet_id": "noticias-onu",
+      "name": "Noticias ONU",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "novaya-gazeta-europe": {
+      "id": "novaya-gazeta-europe",
+      "outlet_id": "novaya-gazeta-europe",
+      "name": "Novaya Gazeta Europe",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "npr": {
+      "id": "npr",
+      "outlet_id": "npr",
+      "name": "NPR",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "nyt-americas": {
+      "id": "nyt-americas",
+      "outlet_id": "nytimes",
+      "name": "The New York Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "nyt-economy": {
+      "id": "nyt-economy",
+      "outlet_id": "nytimes",
+      "name": "The New York Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "nyt-world": {
+      "id": "nyt-world",
+      "outlet_id": "nytimes",
+      "name": "The New York Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "nz-herald": {
+      "id": "nz-herald",
+      "outlet_id": "nz-herald",
+      "name": "New Zealand Herald",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "o-globo": {
+      "id": "o-globo",
+      "outlet_id": "o-globo",
+      "name": "O Globo",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "opendemocracy": {
+      "id": "opendemocracy",
+      "outlet_id": "opendemocracy",
+      "name": "openDemocracy",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 15,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "pagina12": {
+      "id": "pagina12",
+      "outlet_id": "pagina12",
+      "name": "Página/12",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "pbs-newshour": {
+      "id": "pbs-newshour",
+      "outlet_id": "pbs-newshour",
+      "name": "PBS NewsHour",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "phys-org": {
+      "id": "phys-org",
+      "outlet_id": "phys-org",
+      "name": "Phys.org",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "pie-de-pagina": {
+      "id": "pie-de-pagina",
+      "outlet_id": "pie-de-pagina",
+      "name": "Pie de Página",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "politico-us": {
+      "id": "politico-us",
+      "outlet_id": "politico-us",
+      "name": "Politico",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "premium-times": {
+      "id": "premium-times",
+      "outlet_id": "premium-times",
+      "name": "Premium Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 15,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "prensa-libre": {
+      "id": "prensa-libre",
+      "outlet_id": "prensa-libre",
+      "name": "Prensa Libre",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "propublica": {
+      "id": "propublica",
+      "outlet_id": "propublica",
+      "name": "ProPublica",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "publico-pt": {
+      "id": "publico-pt",
+      "outlet_id": "publico-pt",
+      "name": "Público",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "quanta-news": {
+      "id": "quanta-news",
+      "outlet_id": "quanta-news",
+      "name": "Quanta Magazine",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 5,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "radio-canada": {
+      "id": "radio-canada",
+      "outlet_id": "radio-canada",
+      "name": "Radio-Canada",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "radio-dabanga": {
+      "id": "radio-dabanga",
+      "outlet_id": "radio-dabanga",
+      "name": "Radio Dabanga",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 12,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "rappler": {
+      "id": "rappler",
+      "outlet_id": "rappler",
+      "name": "Rappler",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "reforma": {
+      "id": "reforma",
+      "outlet_id": "reforma",
+      "name": "Reforma",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 6,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "responsible-statecraft": {
+      "id": "responsible-statecraft",
+      "outlet_id": "responsible-statecraft",
+      "name": "Responsible Statecraft",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "rest-of-world-news": {
+      "id": "rest-of-world-news",
+      "outlet_id": "rest-of-world-news",
+      "name": "Rest of World",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 12,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "rnz": {
+      "id": "rnz",
+      "outlet_id": "rnz",
+      "name": "RNZ",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 1,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "rusi": {
+      "id": "rusi",
+      "outlet_id": "rusi",
+      "name": "RUSI",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "science-mag": {
+      "id": "science-mag",
+      "outlet_id": "science-mag",
+      "name": "Science",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "sciencedaily": {
+      "id": "sciencedaily",
+      "outlet_id": "sciencedaily",
+      "name": "ScienceDaily",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "scientific-american": {
+      "id": "scientific-american",
+      "outlet_id": "scientific-american",
+      "name": "Scientific American",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "scmp": {
+      "id": "scmp",
+      "outlet_id": "scmp",
+      "name": "South China Morning Post",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "scroll-in": {
+      "id": "scroll-in",
+      "outlet_id": "scroll-in",
+      "name": "Scroll.in",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "sipri": {
+      "id": "sipri",
+      "outlet_id": "sipri",
+      "name": "SIPRI",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "sky-news": {
+      "id": "sky-news",
+      "outlet_id": "sky-news",
+      "name": "Sky News",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "smh": {
+      "id": "smh",
+      "outlet_id": "smh",
+      "name": "The Sydney Morning Herald",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "straits-times": {
+      "id": "straits-times",
+      "outlet_id": "straits-times",
+      "name": "The Straits Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "syria-direct": {
+      "id": "syria-direct",
+      "outlet_id": "syria-direct",
+      "name": "Syria Direct",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "taipei-times": {
+      "id": "taipei-times",
+      "outlet_id": "taipei-times",
+      "name": "Taipei Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "techcrunch": {
+      "id": "techcrunch",
+      "outlet_id": "techcrunch",
+      "name": "TechCrunch",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "tehran-times": {
+      "id": "tehran-times",
+      "outlet_id": "tehran-times",
+      "name": "Tehran Times",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-africa-report": {
+      "id": "the-africa-report",
+      "outlet_id": "the-africa-report",
+      "name": "The Africa Report",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-age": {
+      "id": "the-age",
+      "outlet_id": "the-age",
+      "name": "The Age",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-atlantic": {
+      "id": "the-atlantic",
+      "outlet_id": "the-atlantic",
+      "name": "The Atlantic",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-conversation-news": {
+      "id": "the-conversation-news",
+      "outlet_id": "the-conversation-news",
+      "name": "The Conversation",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-diplomat-news": {
+      "id": "the-diplomat-news",
+      "outlet_id": "the-diplomat-news",
+      "name": "The Diplomat",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-economist": {
+      "id": "the-economist",
+      "outlet_id": "the-economist",
+      "name": "The Economist",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-gleaner": {
+      "id": "the-gleaner",
+      "outlet_id": "the-gleaner",
+      "name": "The Gleaner",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-hindu": {
+      "id": "the-hindu",
+      "outlet_id": "the-hindu",
+      "name": "The Hindu",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-irrawaddy": {
+      "id": "the-irrawaddy",
+      "outlet_id": "the-irrawaddy",
+      "name": "The Irrawaddy",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-new-humanitarian": {
+      "id": "the-new-humanitarian",
+      "outlet_id": "the-new-humanitarian",
+      "name": "The New Humanitarian",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-punch": {
+      "id": "the-punch",
+      "outlet_id": "the-punch",
+      "name": "The Punch",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "the-verge": {
+      "id": "the-verge",
+      "outlet_id": "the-verge",
+      "name": "The Verge",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "time": {
+      "id": "time",
+      "outlet_id": "time",
+      "name": "Time",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "times-of-india": {
+      "id": "times-of-india",
+      "outlet_id": "times-of-india",
+      "name": "Times of India",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "vanguardia-mx": {
+      "id": "vanguardia-mx",
+      "outlet_id": "vanguardia-mx",
+      "name": "Vanguardia",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "vnexpress": {
+      "id": "vnexpress",
+      "outlet_id": "vnexpress",
+      "name": "VnExpress",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "vox": {
+      "id": "vox",
+      "outlet_id": "vox",
+      "name": "Vox",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "war-on-the-rocks-news": {
+      "id": "war-on-the-rocks-news",
+      "outlet_id": "war-on-the-rocks-news",
+      "name": "War on the Rocks",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "washington-post": {
+      "id": "washington-post",
+      "outlet_id": "washington-post",
+      "name": "The Washington Post",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 9,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "wired": {
+      "id": "wired",
+      "outlet_id": "wired",
+      "name": "Wired",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "xataka-mx": {
+      "id": "xataka-mx",
+      "outlet_id": "xataka-mx",
+      "name": "Xataka México",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "yonhap": {
+      "id": "yonhap",
+      "outlet_id": "yonhap",
+      "name": "Yonhap",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 20,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    },
+    "zonadocs": {
+      "id": "zonadocs",
+      "outlet_id": "zonadocs",
+      "name": "ZonaDocs",
+      "status": "ok",
+      "http_status": 200,
+      "items_fetched": 10,
+      "last_success_at": "2026-12-27T13:22:19Z",
+      "last_error": null
+    }
+  }
+}
