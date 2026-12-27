@@ -1,108 +1,470 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import ArticleList from '../components/ArticleList.astro';
-import updates from '../data/updates.json';
-import { articles, publicationById, base, formatDay } from '../lib/articles';
-import { CATEGORIES, type UpdatesPayload } from '../types/publication';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import updatesData from '../data/updates.json';
+import newsData from '../data/news.json';
+import newsSourcesData from '../data/news-sources.json';
+import { articles, publicationById, formatDay } from '../lib/articles';
+import { countryLabel, languageLabel } from '../lib/news';
+import type { UpdatesPayload } from '../types/publication';
+import type { NewsFrontendPayload, NewsSource } from '../types/news';
 
-const updatesPayload = updates as UpdatesPayload;
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
+const spanishCollator = new Intl.Collator('es', { sensitivity: 'base', numeric: true });
+
+function resolveFavicon(favicon?: string | null): string {
+  if (!favicon) return '';
+  if (favicon.startsWith('http://') || favicon.startsWith('https://')) return favicon;
+  return `${baseUrl}${favicon.replace(/^\//, '')}`;
+}
+
+function normalizeForSearch(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+}
+
+const timeFmt = new Intl.DateTimeFormat('es-MX', {
+  timeZone: 'America/Mexico_City',
+  hour: '2-digit',
+  minute: '2-digit',
+  hour12: false,
+});
+
+const dateShortFmt = new Intl.DateTimeFormat('es-MX', {
+  timeZone: 'America/Mexico_City',
+  day: 'numeric',
+  month: 'short',
+  hour: '2-digit',
+  minute: '2-digit',
+  hour12: false,
+});
+
+const updatesPayload = updatesData as UpdatesPayload;
+const newsPayload = newsData as NewsFrontendPayload;
+const newsSources = newsSourcesData as NewsSource[];
+const newsSourceById = new Map(newsSources.map((s) => [s.id, s]));
+
 const edition = updatesPayload.summary.window_end.slice(0, 10);
-const newIds = new Set(
+const formattedEdition = formatDay(edition);
+const editionLabel =
+  formattedEdition.charAt(0).toUpperCase() + formattedEdition.slice(1);
+
+// 1. Artículos nuevos del corte diario de revistas académicas
+const newJournalIds = new Set(
   Object.values(updatesPayload.publications).flatMap((p) =>
     p.new_articles.map((a) => a.id)
   )
 );
-const today = articles.filter((a) => newIds.has(a.id));
+const todayJournals = articles
+  .filter((a) => newJournalIds.has(a.id))
+  .sort((a, b) => new Date(b.published_at).getTime() - new Date(a.published_at).getTime());
 
-// Cada artículo aparece una vez, en la categoría principal de su publicación
-const groups = CATEGORIES.map((category) => ({
-  category,
-  items: today.filter(
-    (a) => publicationById.get(a.publication_id)?.categories[0] === category
-  ),
-})).filter((g) => g.items.length > 0);
-const formattedEdition = formatDay(edition);
-const editionLabel =
-  formattedEdition.charAt(0).toUpperCase() + formattedEdition.slice(1);
+// 2. Noticias recientes de las últimas 24 horas (garantizando cobertura de Guerrero, México y el mundo)
+const newsRefTime = new Date(newsPayload.updated_at || Date.now()).getTime();
+const cutoff24h = newsRefTime - 24 * 60 * 60 * 1000;
+const recentNewsPool = (newsPayload.articles ?? []).filter((art) => {
+  const t = new Date(art.published_at).getTime();
+  return !Number.isNaN(t) && t >= cutoff24h;
+});
+const todayNews = (recentNewsPool.length > 0 ? recentNewsPool : (newsPayload.articles ?? []).slice(0, 120)).slice(
+  0,
+  360
+);
+
+interface FrontPageItem {
+  id: string;
+  kind: 'revista' | 'noticia';
+  title: string;
+  summary: string;
+  url: string;
+  sourceKey: string;
+  sourceName: string;
+  favicon: string;
+  primaryCategory: string;
+  categories: string[];
+  language: string;
+  locationLabel: string;
+  publishedAt: string;
+  timeLabel: string;
+  isGuerrero: boolean;
+  isMexico: boolean;
+  isGeopolitics: boolean;
+  searchBlob: string;
+}
+
+const items: FrontPageItem[] = [];
+const journalSourceOptions = new Map<string, string>();
+const newsSourceOptions = new Map<string, string>();
+const categorySet = new Set<string>();
+const languageSet = new Set<string>();
+
+for (const art of todayJournals) {
+  const pub = publicationById.get(art.publication_id);
+  const sourceName = pub?.name ?? art.publication_id;
+  const sourceKey = `revista:${art.publication_id}`;
+  const cats = pub?.categories?.length ? pub.categories : ['Multidisciplinario'];
+  const lang = pub?.language ?? 'Español';
+  const dt = new Date(art.published_at);
+  const timeLabel = Number.isNaN(dt.getTime()) ? '' : `${dateShortFmt.format(dt)} CDMX`;
+
+  journalSourceOptions.set(sourceKey, sourceName);
+  for (const c of cats) categorySet.add(c);
+  languageSet.add(lang);
+
+  const isGeo = cats.some((c) => normalizeForSearch(c).includes('geopolitic'));
+
+  items.push({
+    id: `j-${art.id}`,
+    kind: 'revista',
+    title: art.title,
+    summary: '',
+    url: art.url,
+    sourceKey,
+    sourceName,
+    favicon: resolveFavicon(pub?.favicon),
+    primaryCategory: cats[0],
+    categories: cats,
+    language: lang,
+    locationLabel: 'Revista académica',
+    publishedAt: art.published_at,
+    timeLabel,
+    isGuerrero: false,
+    isMexico: false,
+    isGeopolitics: isGeo,
+    searchBlob: normalizeForSearch([art.title, sourceName, cats.join(' '), lang, 'revista'].join(' ')),
+  });
+}
+
+for (const art of todayNews) {
+  const src = newsSourceById.get(art.source_id);
+  const sourceKey = `noticia:${art.outlet_id}`;
+  const lang = languageLabel(art.language);
+  const dt = new Date(art.published_at);
+  const timeLabel = Number.isNaN(dt.getTime()) ? '' : `${timeFmt.format(dt)} CDMX`;
+
+  const isGuerrero =
+    art.source_scope === 'local' ||
+    (art.source_region ?? '').toLowerCase().includes('guerrero') ||
+    (art.source_region ?? '').toLowerCase().includes('acapulco') ||
+    (art.mentioned_regions ?? []).includes('Guerrero') ||
+    (art.mentioned_regions ?? []).includes('Acapulco');
+  const isMexico = art.source_country === 'MX' || (art.mentioned_countries ?? []).includes('MX');
+  const isGeopolitics =
+    art.primary_category === 'Geopolítica' ||
+    art.primary_category === 'Guerras y conflictos' ||
+    art.categories.includes('Geopolítica') ||
+    art.categories.includes('Guerras y conflictos');
+
+  const locParts = [
+    art.source_region ? art.source_region : countryLabel(art.source_country),
+    art.source_continent,
+  ].filter(Boolean);
+
+  newsSourceOptions.set(sourceKey, art.source_name);
+  for (const c of art.categories) categorySet.add(c);
+  languageSet.add(lang);
+
+  items.push({
+    id: `n-${art.id}`,
+    kind: 'noticia',
+    title: art.title,
+    summary: art.summary ?? '',
+    url: art.url,
+    sourceKey,
+    sourceName: art.source_name,
+    favicon: resolveFavicon(src?.favicon),
+    primaryCategory: art.primary_category,
+    categories: art.categories,
+    language: lang,
+    locationLabel: locParts.join(' · '),
+    publishedAt: art.published_at,
+    timeLabel,
+    isGuerrero,
+    isMexico,
+    isGeopolitics,
+    searchBlob: normalizeForSearch(
+      [
+        art.title,
+        art.summary,
+        art.source_name,
+        art.categories.join(' '),
+        lang,
+        countryLabel(art.source_country),
+        art.source_region ?? '',
+        (art.mentioned_regions ?? []).join(' '),
+        'noticia',
+      ].join(' ')
+    ),
+  });
+}
+
+items.sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+
+const journalsCount = items.filter((i) => i.kind === 'revista').length;
+const newsCount = items.filter((i) => i.kind === 'noticia').length;
+const guerreroCount = items.filter((i) => i.isGuerrero).length;
+const mexicoCount = items.filter((i) => i.isMexico).length;
+const geopoliticsCount = items.filter((i) => i.isGeopolitics).length;
+
+const categoriesSorted = Array.from(categorySet).sort((a, b) => spanishCollator.compare(a, b));
+const languagesSorted = Array.from(languageSet).sort((a, b) => spanishCollator.compare(a, b));
+const journalSourcesSorted = Array.from(journalSourceOptions.entries()).sort((a, b) =>
+  spanishCollator.compare(a[1], b[1])
+);
+const newsSourcesSorted = Array.from(newsSourceOptions.entries()).sort((a, b) =>
+  spanishCollator.compare(a[1], b[1])
+);
+
+const frontPagePayload = {
+  items,
+};
 ---
 
 <Layout
   title="Portada del día — Hemeroteca"
-  description="Artículos nuevos detectados en la edición diaria de Hemeroteca, organizados por categoría."
+  description="Edición diaria combinada de Hemeroteca con artículos nuevos de revistas académicas y noticias recientes, filtrables por revista o medio."
   canonicalPath="hoy/"
 >
-  <main class="mx-auto max-w-2xl px-5 py-10 sm:py-12">
-    <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-x-5 gap-y-1 text-[14px]">
-      <a
-        href={`${base}/`}
-        class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-      >
-        Directorio
-      </a>
-      <a
-        href={`${base}/noticias/`}
-        class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-      >
-        Noticias
-      </a>
-      <a
-        href={`${base}/hoy/`}
-        aria-current="page"
-        class="font-medium text-neutral-950 underline underline-offset-4 decoration-neutral-400"
-      >
-        Portada del día
-      </a>
-      <a
-        href={`${base}/archivo/`}
-        class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-      >
-        Archivo
-      </a>
-      <a
-        href={`${base}/rss.xml`}
-        class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-      >
-        RSS
-      </a>
-    </nav>
-
-    <header class="mt-7">
-      <h1 class="text-3xl font-medium tracking-tight text-neutral-950 sm:text-4xl">
-        Portada del día
-      </h1>
-      <p class="mt-1.5 text-base text-neutral-500">
-        {editionLabel}
-        {today.length > 0 && (
-          <span>
-            {' '}· {today.length} {today.length === 1 ? 'artículo nuevo' : 'artículos nuevos'}
-          </span>
-        )}
+  <div class="w-full px-5 sm:px-8 lg:px-10 xl:px-12">
+    <SiteHeader active="hoy" subtitle={`Portada del día · ${editionLabel}`}>
+      <p slot="meta" class="text-[13px] text-neutral-500 lg:text-right">
+        {journalsCount} {journalsCount === 1 ? 'artículo de revistas' : 'artículos de revistas'} · {newsCount} noticias de las últimas 24 h
       </p>
-    </header>
+    </SiteHeader>
 
-    {groups.length === 0 && (
-      <p class="mt-10 text-neutral-600">
-        Hoy no hay artículos nuevos. Puedes revisar el{' '}
-        <a class="text-neutral-950 underline underline-offset-4 decoration-neutral-400" href={`${base}/archivo/`}>
-          archivo
-        </a>.
-      </p>
-    )}
+    <main class="pb-6">
+      <!-- Resumen rápido y selector principal: Todo / Solo revistas / Solo noticias -->
+      <section aria-label="Filtrar portada por tipo de publicación" class="mb-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="inline-flex flex-wrap border border-neutral-300 bg-white" role="group" aria-label="Tipo de contenido">
+            <button
+              type="button"
+              data-hoy-kind="all"
+              aria-pressed="true"
+              class="min-h-[42px] cursor-pointer bg-neutral-900 px-4 text-[14px] font-medium text-white"
+            >
+              Todo <span class="ml-1 text-[12px] tabular-nums opacity-80">({items.length})</span>
+            </button>
+            <button
+              type="button"
+              data-hoy-kind="revista"
+              aria-pressed="false"
+              class="min-h-[42px] cursor-pointer border-l border-neutral-300 bg-white px-4 text-[14px] text-neutral-700 hover:bg-neutral-50 hover:text-neutral-950"
+            >
+              Solo revistas <span class="ml-1 text-[12px] tabular-nums text-neutral-500">({journalsCount})</span>
+            </button>
+            <button
+              type="button"
+              data-hoy-kind="noticia"
+              aria-pressed="false"
+              class="min-h-[42px] cursor-pointer border-l border-neutral-300 bg-white px-4 text-[14px] text-neutral-700 hover:bg-neutral-50 hover:text-neutral-950"
+            >
+              Solo noticias <span class="ml-1 text-[12px] tabular-nums text-neutral-500">({newsCount})</span>
+            </button>
+          </div>
 
-    {groups.map((g) => (
-      <section class="mt-10">
-        <h2 class="mb-4 text-xl font-medium text-neutral-950">{g.category}</h2>
-        <ArticleList items={g.items} />
+          <!-- Enfoques editoriales rápidos -->
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Enfoques editoriales rápidos">
+            <button
+              type="button"
+              data-hoy-focus="guerrero"
+              aria-pressed="false"
+              class="min-h-[38px] cursor-pointer border border-neutral-200 bg-white px-3 text-[13.5px] text-neutral-700 hover:border-neutral-900"
+            >
+              Guerrero y Acapulco <span class="ml-1 text-[11.5px] tabular-nums text-neutral-500">({guerreroCount})</span>
+            </button>
+            <button
+              type="button"
+              data-hoy-focus="mexico"
+              aria-pressed="false"
+              class="min-h-[38px] cursor-pointer border border-neutral-200 bg-white px-3 text-[13.5px] text-neutral-700 hover:border-neutral-900"
+            >
+              México <span class="ml-1 text-[11.5px] tabular-nums text-neutral-500">({mexicoCount})</span>
+            </button>
+            <button
+              type="button"
+              data-hoy-focus="geopolitica"
+              aria-pressed="false"
+              class="min-h-[38px] cursor-pointer border border-neutral-200 bg-white px-3 text-[13.5px] text-neutral-700 hover:border-neutral-900"
+            >
+              Geopolítica <span class="ml-1 text-[11.5px] tabular-nums text-neutral-500">({geopoliticsCount})</span>
+            </button>
+          </div>
+        </div>
       </section>
-    ))}
 
-    <footer class="mt-16 pb-8">
-      <p class="text-[13px] text-neutral-500">
-        Hemeroteca ·{' '}
-        <a href={`${base}/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
-          Volver al directorio
-        </a>
-      </p>
-    </footer>
-  </main>
+      <!-- Barra de búsqueda y filtros detallados (revista o medio, categoría, idioma, vista) -->
+      <section aria-label="Buscar y filtrar portada del día" class="mb-7">
+        <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-12 sm:gap-3">
+          <div class="relative sm:col-span-2 lg:col-span-4">
+            <label for="hoy-search" class="sr-only">Buscar en la portada del día</label>
+            <svg
+              class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-neutral-500"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <circle cx="9" cy="9" r="5.75" />
+              <path d="M13.5 13.5L17 17" stroke-linecap="round" />
+            </svg>
+            <input
+              id="hoy-search"
+              type="search"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Buscar titular, revista o periódico…"
+              class="h-11 w-full border border-neutral-200 bg-white pl-10 pr-10 text-base text-neutral-900 placeholder:text-neutral-500 focus:border-neutral-900 focus:outline-none sm:text-[15px]"
+            />
+            <button
+              id="hoy-clear-search"
+              type="button"
+              hidden
+              aria-label="Borrar búsqueda"
+              class="absolute right-0 top-0 flex h-11 w-10 cursor-pointer items-center justify-center text-lg text-neutral-500 hover:text-neutral-900"
+            >
+              ×
+            </button>
+          </div>
+
+          <!-- Filtrar por revista o medio específico -->
+          <div class="relative lg:col-span-3">
+            <label for="hoy-source" class="sr-only">Filtrar por revista o medio</label>
+            <select
+              id="hoy-source"
+              class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[14.5px]"
+            >
+              <option value="all">Todas las revistas y medios</option>
+              {journalSourcesSorted.length > 0 && (
+                <optgroup label="Revistas académicas">
+                  {journalSourcesSorted.map(([key, label]) => (
+                    <option value={key}>{label}</option>
+                  ))}
+                </optgroup>
+              )}
+              {newsSourcesSorted.length > 0 && (
+                <optgroup label="Medios de noticias">
+                  {newsSourcesSorted.map(([key, label]) => (
+                    <option value={key}>{label}</option>
+                  ))}
+                </optgroup>
+              )}
+            </select>
+            <svg class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <!-- Categoría -->
+          <div class="relative lg:col-span-2">
+            <label for="hoy-category" class="sr-only">Filtrar por categoría</label>
+            <select
+              id="hoy-category"
+              class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[14.5px]"
+            >
+              <option value="all">Categorías</option>
+              {categoriesSorted.map((cat) => (
+                <option value={cat}>{cat}</option>
+              ))}
+            </select>
+            <svg class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <!-- Idioma -->
+          <div class="relative lg:col-span-1">
+            <label for="hoy-language" class="sr-only">Filtrar por idioma</label>
+            <select
+              id="hoy-language"
+              class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[14.5px]"
+            >
+              <option value="all">Idioma</option>
+              {languagesSorted.map((lang) => (
+                <option value={lang}>{lang}</option>
+              ))}
+            </select>
+            <svg class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <!-- Modo de lectura -->
+          <div class="relative lg:col-span-2">
+            <label for="hoy-layout" class="sr-only">Organización de la portada</label>
+            <select
+              id="hoy-layout"
+              class="catalog-select h-11 w-full appearance-none border border-neutral-200 bg-white pl-3 pr-8 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none sm:text-[14.5px]"
+            >
+              <option value="secciones">Por sección</option>
+              <option value="cronologico">Cronológico</option>
+            </select>
+            <svg class="pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-neutral-600" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-[13.5px] text-neutral-600">
+          <p id="hoy-counter" aria-live="polite">
+            {items.length} publicaciones en la portada de hoy
+          </p>
+          <button
+            id="hoy-reset"
+            type="button"
+            hidden
+            class="min-h-[32px] cursor-pointer text-neutral-700 underline underline-offset-4 decoration-neutral-400 hover:text-neutral-950"
+          >
+            Limpiar filtros
+          </button>
+        </div>
+      </section>
+
+      <!-- Contenido editorial renderizado -->
+      <div id="hoy-content" aria-label="Artículos y noticias de la portada del día"></div>
+
+      <div id="hoy-load-more-wrap" hidden class="mt-8 text-center">
+        <button
+          id="hoy-load-more"
+          type="button"
+          class="min-h-[44px] cursor-pointer border border-neutral-300 bg-white px-5 py-2.5 text-[14px] text-neutral-900 hover:border-neutral-900"
+        >
+          Mostrar más
+        </button>
+      </div>
+
+      <div id="hoy-empty" hidden class="py-16 text-center">
+        <p class="text-base text-neutral-600">
+          No hay artículos ni noticias que coincidan con los filtros seleccionados.
+        </p>
+        <button
+          id="hoy-empty-reset"
+          type="button"
+          class="mt-4 min-h-[44px] cursor-pointer border border-neutral-300 px-4 py-2 text-[14px] text-neutral-900 hover:border-neutral-900"
+        >
+          Ver toda la portada del día
+        </button>
+      </div>
+    </main>
+
+    <SiteFooter contextNote="Portada del día · Revistas académicas y noticias RSS" />
+  </div>
+
+  <script
+    id="hoy-data"
+    type="application/json"
+    set:html={JSON.stringify(frontPagePayload).replace(/</g, '\\u003c')}
+  />
+
+  <script>
+    import { initFrontPage } from '../scripts/frontpage';
+    initFrontPage();
+  </script>
 </Layout>

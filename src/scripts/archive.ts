@@ -1,16 +1,18 @@
-interface ArchivePubMeta {
+interface ArchiveSourceMeta {
+  kind: 'revista' | 'noticia';
   name: string;
-  url: string;
   favicon: string;
-  categories: string[];
   language: string;
 }
 
 interface ArchiveEntry {
   id: string;
-  pubId: string;
+  kind: 'revista' | 'noticia';
+  sourceKey: string;
   title: string;
   url: string;
+  categories: string[];
+  language: string;
   publishedAt: string;
   dayKey: string;
   timeLabel: string;
@@ -19,7 +21,7 @@ interface ArchiveEntry {
 
 interface ArchivePayload {
   baseUrl: string;
-  publications: Record<string, ArchivePubMeta>;
+  sources: Record<string, ArchiveSourceMeta>;
   dayLabels: Record<string, string>;
   articles: ArchiveEntry[];
 }
@@ -45,9 +47,11 @@ export function initArchive(): void {
     return;
   }
 
+  const kindButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-archive-kind]'));
   const searchInput = document.getElementById('archive-search') as HTMLInputElement | null;
   const clearSearchBtn = document.getElementById('archive-clear-search') as HTMLButtonElement | null;
   const mobileCategorySelect = document.getElementById('archive-mobile-category') as HTMLSelectElement | null;
+  const sourceSelect = document.getElementById('archive-source') as HTMLSelectElement | null;
   const languageSelect = document.getElementById('archive-language') as HTMLSelectElement | null;
   const daySelect = document.getElementById('archive-day') as HTMLSelectElement | null;
   const resultsCounter = document.getElementById('archive-counter') as HTMLElement | null;
@@ -67,23 +71,24 @@ export function initArchive(): void {
       .map((btn) => btn.dataset.archiveCategory || '')
       .filter((c) => c && c !== 'all')
   );
+  const validSources = new Set(
+    sourceSelect ? Array.from(sourceSelect.options).map((o) => o.value).filter((v) => v !== 'all') : []
+  );
   const validLanguages = new Set(
     languageSelect
-      ? Array.from(languageSelect.options)
-          .map((opt) => opt.value)
-          .filter((v) => v !== 'all')
+      ? Array.from(languageSelect.options).map((opt) => opt.value).filter((v) => v !== 'all')
       : []
   );
   const validDays = new Set(
     daySelect
-      ? Array.from(daySelect.options)
-          .map((opt) => opt.value)
-          .filter((v) => v !== 'all')
+      ? Array.from(daySelect.options).map((opt) => opt.value).filter((v) => v !== 'all')
       : []
   );
 
   const totalCount = payload.articles.length;
+  let activeKind: 'all' | 'revista' | 'noticia' = 'all';
   let activeCategory = 'all';
+  let activeSource = 'all';
   let activeLanguage = 'all';
   let activeDay = 'all';
   let activeQuery = '';
@@ -91,17 +96,25 @@ export function initArchive(): void {
 
   function loadStateFromUrl(): void {
     const params = new URLSearchParams(window.location.search);
+    const tipo = params.get('tipo');
+    if (tipo === 'revistas' || tipo === 'revista') activeKind = 'revista';
+    else if (tipo === 'noticias' || tipo === 'noticia') activeKind = 'noticia';
+    else activeKind = 'all';
+
     const urlCat = params.get('categoria');
+    const urlSource = params.get('fuente');
     const urlLang = params.get('idioma');
     const urlDay = params.get('dia');
     const urlQuery = params.get('q');
 
     activeCategory = urlCat && validCategories.has(urlCat) ? urlCat : 'all';
+    activeSource = urlSource && validSources.has(urlSource) ? urlSource : 'all';
     activeLanguage = urlLang && validLanguages.has(urlLang) ? urlLang : 'all';
     activeDay = urlDay && validDays.has(urlDay) ? urlDay : 'all';
     activeQuery = urlQuery ?? '';
 
     if (searchInput) searchInput.value = activeQuery;
+    if (sourceSelect) sourceSelect.value = activeSource;
     if (languageSelect) languageSelect.value = activeLanguage;
     if (mobileCategorySelect) mobileCategorySelect.value = activeCategory;
     if (daySelect) daySelect.value = activeDay;
@@ -109,12 +122,22 @@ export function initArchive(): void {
 
   function syncUrlWithState(): void {
     const url = new URL(window.location.href);
+    if (activeKind === 'revista') url.searchParams.set('tipo', 'revistas');
+    else if (activeKind === 'noticia') url.searchParams.set('tipo', 'noticias');
+    else url.searchParams.delete('tipo');
+
     if (activeCategory !== 'all') url.searchParams.set('categoria', activeCategory);
     else url.searchParams.delete('categoria');
+
+    if (activeSource !== 'all') url.searchParams.set('fuente', activeSource);
+    else url.searchParams.delete('fuente');
+
     if (activeLanguage !== 'all') url.searchParams.set('idioma', activeLanguage);
     else url.searchParams.delete('idioma');
+
     if (activeDay !== 'all') url.searchParams.set('dia', activeDay);
     else url.searchParams.delete('dia');
+
     const trimmed = activeQuery.trim();
     if (trimmed) url.searchParams.set('q', trimmed);
     else url.searchParams.delete('q');
@@ -126,7 +149,20 @@ export function initArchive(): void {
     }
   }
 
-  function syncCategoryControls(): void {
+  function syncControls(): void {
+    kindButtons.forEach((btn) => {
+      const k = btn.dataset.archiveKind as 'all' | 'revista' | 'noticia';
+      const isActive = k === activeKind;
+      btn.setAttribute('aria-pressed', String(isActive));
+      if (isActive) {
+        btn.classList.add('bg-neutral-900', 'text-white', 'font-medium');
+        btn.classList.remove('bg-white', 'text-neutral-700', 'hover:bg-neutral-50');
+      } else {
+        btn.classList.remove('bg-neutral-900', 'text-white', 'font-medium');
+        btn.classList.add('bg-white', 'text-neutral-700', 'hover:bg-neutral-50');
+      }
+    });
+
     if (mobileCategorySelect) {
       mobileCategorySelect.value = activeCategory;
     }
@@ -147,19 +183,17 @@ export function initArchive(): void {
   }
 
   function buildArticleCard(art: ArchiveEntry): HTMLElement {
-    const pub = payload.publications[art.pubId];
-    const pubName = pub?.name ?? art.pubId;
-    const pubLang = pub?.language ?? '';
-    const pubCats = pub?.categories ?? [];
-    const faviconSrc = pub?.favicon ?? '';
-    const initial = pubName.replace(/^[^A-Za-zÁÉÍÓÚÑáéíóúñ0-9]+/, '').charAt(0).toUpperCase() || 'H';
+    const src = payload.sources[art.sourceKey];
+    const sourceName = src?.name ?? art.sourceKey;
+    const faviconSrc = src?.favicon ?? '';
+    const initial = sourceName.replace(/^[^A-Za-zÁÉÍÓÚÑáéíóúñ0-9]+/, '').charAt(0).toUpperCase() || 'H';
 
     const card = document.createElement('article');
     card.className = 'flex flex-col justify-between border border-neutral-200 bg-white p-4 sm:p-5 hover:border-neutral-400';
 
     const top = document.createElement('div');
 
-    // Cabecera: favicon + publicación + hora
+    // Cabecera: favicon + fuente + insignia Revista/Noticia
     const headerRow = document.createElement('div');
     headerRow.className = 'flex items-center justify-between gap-2 text-[12.5px] text-neutral-600';
 
@@ -190,20 +224,22 @@ export function initArchive(): void {
 
     const pubLabel = document.createElement('span');
     pubLabel.className = 'truncate font-medium text-neutral-800';
-    pubLabel.textContent = pubName;
+    pubLabel.textContent = sourceName;
 
     pubWrap.appendChild(iconBox);
     pubWrap.appendChild(pubLabel);
 
-    const timeEl = document.createElement('time');
-    timeEl.dateTime = art.publishedAt;
-    timeEl.className = 'shrink-0 tabular-nums text-neutral-500';
-    timeEl.textContent = art.timeLabel;
+    const kindBadge = document.createElement('span');
+    kindBadge.className =
+      art.kind === 'revista'
+        ? 'shrink-0 border border-neutral-900 px-1.5 py-0.5 text-[10.5px] font-medium uppercase tracking-wider text-neutral-950'
+        : 'shrink-0 border border-neutral-300 px-1.5 py-0.5 text-[10.5px] uppercase tracking-wider text-neutral-600';
+    kindBadge.textContent = art.kind === 'revista' ? 'Revista' : 'Noticia';
 
     headerRow.appendChild(pubWrap);
-    headerRow.appendChild(timeEl);
+    headerRow.appendChild(kindBadge);
 
-    // Título con enlace directo al artículo
+    // Título con enlace directo
     const titleEl = document.createElement('h3');
     titleEl.className = 'mt-3 text-[15.5px] leading-snug font-medium text-neutral-950';
 
@@ -218,14 +254,14 @@ export function initArchive(): void {
     top.appendChild(headerRow);
     top.appendChild(titleEl);
 
-    // Pie: categorías + idioma + enlace
+    // Pie: categoría + idioma + hora + enlace
     const footerRow = document.createElement('div');
     footerRow.className = 'mt-4 flex flex-wrap items-center justify-between gap-2 text-[12px] text-neutral-500';
 
     const metaLeft = document.createElement('span');
-    metaLeft.className = 'truncate max-w-[70%]';
-    const catPreview = pubCats.slice(0, 2).join(', ');
-    metaLeft.textContent = [catPreview, pubLang].filter(Boolean).join(' · ');
+    metaLeft.className = 'truncate max-w-[74%]';
+    const catPreview = art.categories.slice(0, 2).join(', ');
+    metaLeft.textContent = [catPreview, art.language, art.timeLabel].filter(Boolean).join(' · ');
 
     const readLink = document.createElement('a');
     readLink.href = art.url;
@@ -248,30 +284,30 @@ export function initArchive(): void {
     const terms = normalizedQuery ? normalizedQuery.split(/\s+/).filter(Boolean) : [];
 
     const filtered = payload.articles.filter((art) => {
-      const pub = payload.publications[art.pubId];
-      const matchesCategory =
-        activeCategory === 'all' || (pub?.categories.includes(activeCategory) ?? false);
-      const matchesLanguage =
-        activeLanguage === 'all' || (pub?.language === activeLanguage);
-      const matchesDay = activeDay === 'all' || art.dayKey === activeDay;
-      const matchesQuery =
-        terms.length === 0 || terms.every((t) => art.searchBlob.includes(t));
-      return matchesCategory && matchesLanguage && matchesDay && matchesQuery;
+      if (activeKind !== 'all' && art.kind !== activeKind) return false;
+      if (activeCategory !== 'all' && !art.categories.includes(activeCategory)) return false;
+      if (activeSource !== 'all' && art.sourceKey !== activeSource) return false;
+      if (activeLanguage !== 'all' && art.language !== activeLanguage) return false;
+      if (activeDay !== 'all' && art.dayKey !== activeDay) return false;
+      if (terms.length > 0 && !terms.every((t) => art.searchBlob.includes(t))) return false;
+      return true;
     });
 
     const isFiltered =
+      activeKind !== 'all' ||
       activeCategory !== 'all' ||
+      activeSource !== 'all' ||
       activeLanguage !== 'all' ||
       activeDay !== 'all' ||
       normalizedQuery.length > 0;
 
     if (resultsCounter) {
       if (!isFiltered) {
-        resultsCounter.textContent = `${totalCount} artículos en archivo`;
-      } else if (filtered.length === 1) {
-        resultsCounter.textContent = `1 artículo de ${totalCount} archivados`;
+        resultsCounter.textContent = `${totalCount} registros en archivo`;
       } else {
-        resultsCounter.textContent = `${filtered.length} artículos de ${totalCount} archivados`;
+        const rCount = filtered.filter((i) => i.kind === 'revista').length;
+        const nCount = filtered.filter((i) => i.kind === 'noticia').length;
+        resultsCounter.textContent = `${filtered.length} de ${totalCount} archivados (${rCount} revistas · ${nCount} noticias)`;
       }
     }
 
@@ -305,7 +341,7 @@ export function initArchive(): void {
       const countSpan = document.createElement('span');
       countSpan.className = 'text-[12.5px] tabular-nums text-neutral-500';
       countSpan.textContent =
-        dayArticles.length === 1 ? '1 artículo' : `${dayArticles.length} artículos`;
+        dayArticles.length === 1 ? '1 registro' : `${dayArticles.length} registros`;
 
       headingWrap.appendChild(h2);
       headingWrap.appendChild(countSpan);
@@ -328,26 +364,37 @@ export function initArchive(): void {
       loadMoreWrap.hidden = remaining <= 0;
       if (remaining > 0) {
         const nextBatch = Math.min(PAGE_SIZE, remaining);
-        loadMoreBtn.textContent = `Mostrar ${nextBatch} artículos más (${remaining} restantes)`;
+        loadMoreBtn.textContent = `Mostrar ${nextBatch} más (${remaining} restantes)`;
       }
     }
 
-    syncCategoryControls();
+    syncControls();
     if (syncUrl) syncUrlWithState();
   }
 
   function resetAll(): void {
+    activeKind = 'all';
     activeCategory = 'all';
+    activeSource = 'all';
     activeLanguage = 'all';
     activeDay = 'all';
     activeQuery = '';
     visibleLimit = PAGE_SIZE;
     if (searchInput) searchInput.value = '';
+    if (sourceSelect) sourceSelect.value = 'all';
     if (languageSelect) languageSelect.value = 'all';
     if (mobileCategorySelect) mobileCategorySelect.value = 'all';
     if (daySelect) daySelect.value = 'all';
     render();
   }
+
+  kindButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeKind = btn.dataset.archiveKind as 'all' | 'revista' | 'noticia';
+      visibleLimit = PAGE_SIZE;
+      render();
+    });
+  });
 
   searchInput?.addEventListener('input', () => {
     activeQuery = searchInput.value;
@@ -387,6 +434,14 @@ export function initArchive(): void {
       searchInput.value = '';
       searchInput.focus();
     }
+    render();
+  });
+
+  sourceSelect?.addEventListener('change', () => {
+    activeSource = sourceSelect.value;
+    if (activeSource.startsWith('revista:') && activeKind === 'noticia') activeKind = 'all';
+    if (activeSource.startsWith('noticia:') && activeKind === 'revista') activeKind = 'all';
+    visibleLimit = PAGE_SIZE;
     render();
   });
 

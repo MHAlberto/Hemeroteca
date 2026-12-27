@@ -1,5 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 import newsData from '../data/news.json';
 import newsSourcesData from '../data/news-sources.json';
 import newsStatusData from '../data/news-status.json';
@@ -204,74 +206,20 @@ const clientPayload = {
   canonicalPath="noticias/"
 >
   <div class="w-full px-5 sm:px-8 lg:px-10 xl:px-12">
-    <header class="pt-9 pb-7 sm:pt-12 sm:pb-9">
-      <div class="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
-        <div>
-          <h1 class="text-3xl font-medium tracking-tight text-neutral-950 sm:text-4xl">
-            <a href={baseUrl} class="hover:underline underline-offset-4 decoration-neutral-400">
-              Hemeroteca
-            </a>
-          </h1>
-          <p class="mt-1.5 text-base text-neutral-600 sm:text-lg">
-            Noticias · Cobertura local, nacional e internacional vía RSS
-          </p>
-        </div>
+    <SiteHeader active="noticias" subtitle="Agregador de noticias RSS · Cobertura local, nacional e internacional">
+      {formattedUpdatedAt && (
+        <p slot="meta" class="text-[13px] text-neutral-500 lg:text-right">
+          Último cambio: {formattedUpdatedAt} (CDMX)
+          {formattedCheckedAt && formattedCheckedAt !== formattedUpdatedAt && (
+            <> · Comprobado: {formattedCheckedAt}</>
+          )}{' '}
+          · {summary.sources_succeeded} de {summary.sources_active} canales activos
+        </p>
+      )}
+    </SiteHeader>
 
-        <div class="flex flex-col gap-1.5 lg:items-end">
-          <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-x-5 gap-y-1 text-[14px]">
-            <a
-              href={baseUrl}
-              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-            >
-              Directorio
-            </a>
-            <a
-              href={`${baseUrl}noticias/`}
-              aria-current="page"
-              class="font-medium text-neutral-950 underline underline-offset-4 decoration-neutral-400"
-            >
-              Noticias
-            </a>
-            <a
-              href={`${baseUrl}hoy/`}
-              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-            >
-              Portada del día
-            </a>
-            <a
-              href={`${baseUrl}archivo/`}
-              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-            >
-              Archivo
-            </a>
-            <a
-              href={`${baseUrl}rss.xml`}
-              class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
-            >
-              RSS
-            </a>
-          </nav>
-
-          {formattedUpdatedAt && (
-            <p class="text-[13px] text-neutral-500 lg:text-right">
-              Último cambio: {formattedUpdatedAt} (CDMX)
-              {formattedCheckedAt && formattedCheckedAt !== formattedUpdatedAt && (
-                <> · Comprobado: {formattedCheckedAt}</>
-              )}{' '}
-              · {summary.sources_succeeded} de {summary.sources_active} canales activos ·{' '}
-              <a
-                href={`${baseUrl}estado/`}
-                class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900"
-              >
-                Estado
-              </a>
-            </p>
-          )}
-        </div>
-      </div>
-
-      <!-- Secciones editoriales destacadas -->
-      <div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Secciones destacadas de noticias">
+    <!-- Secciones editoriales destacadas -->
+    <div class="mb-7 flex flex-wrap gap-2" role="group" aria-label="Secciones destacadas de noticias">
         <button
           type="button"
           data-news-view="ultimas"
@@ -313,7 +261,6 @@ const clientPayload = {
           Geopolítica <span class="ml-1 text-[12px] tabular-nums opacity-75">({geopoliticsCount})</span>
         </button>
       </div>
-    </header>
 
     <div class="lg:flex lg:items-start lg:gap-10 xl:gap-12">
       <!-- Barra lateral editorial (escritorio): Categorías y Continentes -->
@@ -577,18 +524,7 @@ const clientPayload = {
       </main>
     </div>
 
-    <footer class="mt-16 pb-12 sm:mt-20 sm:pb-14">
-      <p class="text-[13px] text-neutral-500">
-        Hemeroteca · Sección Noticias ({summary.sources_active} canales RSS activos verificados) · Enlaces directos a sus medios originales ·{' '}
-        <a href={`${baseUrl}estado/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
-          Estado
-        </a>{' '}
-        ·{' '}
-        <a href={`${baseUrl}bot/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
-          HemerotecaBot
-        </a>
-      </p>
-    </footer>
+    <SiteFooter contextNote={`Sección Noticias (${summary.sources_active} canales RSS activos verificados) · Enlaces directos a medios originales`} />
   </div>
 
   <script
