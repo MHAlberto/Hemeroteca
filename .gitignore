@@ -18,6 +18,11 @@ pnpm-debug.log*
 .env.*
 !.env.example
 
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
 # OS / Editor
 .DS_Store
 Thumbs.db
