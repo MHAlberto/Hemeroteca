@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:42:27Z",
+  "updated_at": "2026-12-27T18:52:10Z",
   "ttl_hours": 24,
   "origins": {
     "https://africanarguments.org": {
@@ -183,13 +183,13 @@
       "reason": null
     },
     "https://feed.koreatimes.co.kr": {
-      "policy": "temporary_suspend",
+      "policy": "allow_all",
       "http_status": 204,
       "crawl_delay": null,
       "raw_text": "",
-      "fetched_at": "2026-12-27T13:40:21Z",
-      "expires_at": "2026-12-27T14:40:21Z",
-      "reason": "robots.txt no disponible temporalmente (HTTP 204); suspensión prudente"
+      "fetched_at": "2026-12-27T18:51:18Z",
+      "expires_at": "2026-12-28T18:51:18Z",
+      "reason": null
     },
     "https://feeds.arstechnica.com": {
       "policy": "allow_all",
