@@ -53,6 +53,8 @@ export interface NewsArticle {
 
 export interface NewsFrontendPayload {
   updated_at: string;
+  last_checked_at?: string;
+  last_content_change_at?: string;
   count: number;
   new_count: number;
   clusters_count: number;
@@ -61,8 +63,17 @@ export interface NewsFrontendPayload {
 
 export interface NewsStatusSummary {
   updated_at: string;
+  last_checked_at?: string;
+  last_success_at?: string | null;
+  last_content_change_at?: string | null;
+  rollout_phase?: number;
+  rollout_limit?: number;
   sources_total: number;
   sources_active: number;
+  sources_queried?: number;
+  sources_skipped_frequency?: number;
+  sources_skipped_rollout?: number;
+  sources_suspended?: number;
   sources_succeeded: number;
   sources_failed: number;
   sources_inactive: number;
@@ -84,11 +95,54 @@ export interface NewsStatusPayload {
       id: string;
       outlet_id: string;
       name: string;
-      status: 'ok' | 'error';
+      status: 'ok' | 'not_modified' | 'skipped' | 'suspended' | 'disabled' | 'error';
       http_status?: number | null;
       items_fetched: number;
       last_success_at: string | null;
       last_error: string | null;
+      next_check_at?: string | null;
+      poll_interval_minutes?: number;
+    }
+  >;
+}
+
+export interface NewsMetricsPayload {
+  checked_at: string;
+  last_success_at: string | null;
+  last_content_change_at: string | null;
+  sources_registered: number;
+  sources_active: number;
+  sources_pending: number;
+  sources_queried: number;
+  sources_skipped_frequency: number;
+  sources_skipped_rollout: number;
+  sources_suspended: number;
+  http_200: number;
+  http_304: number;
+  http_403: number;
+  http_404: number;
+  http_410: number;
+  http_429: number;
+  network_errors: number;
+  security_errors: number;
+  robots_disallowed: number;
+  circuit_open_skips: number;
+  articles_new: number;
+  articles_duplicate: number;
+  bytes_downloaded: number;
+  robots_fetches: number;
+  duration_seconds: number;
+  avg_ms_per_source: number;
+  deploy_needed: boolean;
+  top_domains: Record<
+    string,
+    {
+      queries: number;
+      http_200: number;
+      http_304: number;
+      errors: number;
+      bytes: number;
+      total_ms: number;
     }
   >;
 }

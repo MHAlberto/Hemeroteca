@@ -55,7 +55,7 @@ MAX_CHILD_SITEMAPS = 3
 MAX_SITEMAP_CANDIDATES = 15
 
 BOT_NAME = "HemerotecaBot"
-USER_AGENT = f"{BOT_NAME}/1.0 (+https://mhalberto.github.io/Hemeroteca/; academic directory updater)"
+USER_AGENT = f"{BOT_NAME}/2.0 (+https://mhalberto.github.io/Hemeroteca/bot/; RSS aggregator)"
 
 TRACKING_PARAMS = {
     "fbclid",
@@ -1017,12 +1017,10 @@ def main() -> int:
         "articles": merged_history,
     }
 
-    UPDATES_PATH.write_text(
-        json.dumps(updates_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
-    )
-    ARTICLES_PATH.write_text(
-        json.dumps(articles_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
-    )
+    from rss_engine.storage import write_json_atomic
+
+    write_json_atomic(UPDATES_PATH, updates_payload)
+    write_json_atomic(ARTICLES_PATH, articles_payload)
 
     validate_outputs()
     return 0

@@ -2,29 +2,39 @@ name: Recolectar noticias RSS
 
 on:
   schedule:
-    # Cada hora en el minuto 23 (evita colas de hora en punto y respeta el límite de 10 deploys/hora de GitHub Pages)
-    - cron: '23 * * * *'
+    # Cada hora de 06:13 a 22:13 hora de Ciudad de México (17 ejecuciones diarias, minuto fuera de :00)
+    - cron: '13 6-22 * * *'
+      timezone: 'America/Mexico_City'
   workflow_dispatch:
+    inputs:
+      force_due:
+        description: 'Consultar todos los canales de la fase ignorando next_check_at'
+        required: false
+        type: boolean
+        default: false
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 
+# Grupo compartido con update-articles.yml para serializar escrituras en main sin colisiones
 concurrency:
-  group: "update-news"
+  group: "repo-data-write"
   cancel-in-progress: false
 
 jobs:
   collect_news:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
     outputs:
-      changed: ${{ steps.commit_changes.outputs.changed }}
+      deploy_needed: ${{ steps.collect.outputs.deploy_needed }}
+      articles_new: ${{ steps.collect.outputs.articles_new }}
     steps:
       - name: 1. Descargar repositorio
         uses: actions/checkout@v7
         with:
           ref: main
+          fetch-depth: 1
 
       - name: 2. Configurar Python
         uses: actions/setup-python@v7
@@ -46,29 +56,43 @@ jobs:
         run: python -m pytest -q tests
 
       - name: 5. Recolectar noticias RSS y validar integridad
+        id: collect
         run: |
-          python scripts/update_news.py
+          EXTRA_ARGS=""
+          if [ "${{ inputs.force_due }}" = "true" ]; then
+            EXTRA_ARGS="--force-due"
+          fi
+          python scripts/update_news.py $EXTRA_ARGS
           python scripts/update_news.py --validate-only
 
-      - name: 6. Guardar cambios en main si hay noticias nuevas
-        id: commit_changes
+      - name: 6. Persistir estado operativo y cambios visibles en main
         run: |
           git config user.name "M.H. Alberto"
           git config user.email "178853318+MHAlberto@users.noreply.github.com"
-          git add src/data/news.json src/data/news-history.json src/data/news-status.json
+
+          # Persistir siempre el estado operativo (ETag, Last-Modified, robots cache, next_check_at)
+          git add state/collector-state.json state/robots-cache.json state/last-run-metrics.json
+
+          # Añadir datos públicos solo si existen cambios en particiones o portada
+          git add src/data/news.json src/data/news-status.json src/data/news-metrics.json src/data/news/
+
           if ! git diff --cached --quiet; then
-            git commit -m "chore(news): actualización periódica de noticias RSS [skip ci]"
-            git pull --rebase origin main
+            if [ "${{ steps.collect.outputs.deploy_needed }}" = "true" ]; then
+              MSG="chore(news): actualización de noticias RSS (+${{ steps.collect.outputs.articles_new }} nuevas) [skip ci]"
+            else
+              MSG="chore(state): estado operativo y caché condicional RSS [skip ci]"
+            fi
+            git commit -m "$MSG"
+            git fetch origin main
+            git rebase origin/main
             git push origin HEAD:main
-            echo "changed=true" >> "$GITHUB_OUTPUT"
           else
-            echo "Sin noticias nuevas para guardar."
-            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Sin cambios en estado operativo ni noticias."
           fi
 
   deploy:
     needs: collect_news
-    if: needs.collect_news.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+    if: needs.collect_news.outputs.deploy_needed == 'true' || github.event_name == 'workflow_dispatch'
     uses: ./.github/workflows/deploy.yml
     permissions:
       contents: read

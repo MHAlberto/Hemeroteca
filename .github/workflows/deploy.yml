@@ -7,16 +7,16 @@ on:
     paths-ignore:
       - 'scripts/**'
       - 'tests/**'
+      - 'state/**'
+      - 'config/**'
+      - 'docs/**'
       - '.github/workflows/update-articles.yml'
       - '.github/workflows/update-news.yml'
       - 'README.md'
   workflow_dispatch:
   workflow_call:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: "pages"
@@ -25,11 +25,15 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
     steps:
       - name: Descargar repositorio (última revisión de main)
         uses: actions/checkout@v7
         with:
           ref: main
+          fetch-depth: 1
 
       - name: Configurar Node.js
         uses: actions/setup-node@v7
@@ -47,13 +51,18 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist
+          retention-days: 1
 
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     steps:
       - name: Desplegar en GitHub Pages
         id: deployment

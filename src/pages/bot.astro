@@ -1,0 +1,186 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+---
+
+<Layout
+  title="HemerotecaBot — Política de acceso automatizado"
+  description="Información técnica, política de respeto a los medios, frecuencia de consulta y procedimiento de exclusión voluntaria de HemerotecaBot."
+  canonicalPath="bot/"
+>
+  <div class="w-full px-5 sm:px-8 lg:px-10 xl:px-12">
+    <header class="pt-9 pb-7 sm:pt-12 sm:pb-9">
+      <div class="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
+        <div>
+          <h1 class="text-3xl font-medium tracking-tight text-neutral-950 sm:text-4xl">
+            <a href={baseUrl} class="hover:underline underline-offset-4 decoration-neutral-400">
+              Hemeroteca
+            </a>
+          </h1>
+          <p class="mt-1.5 text-base text-neutral-600 sm:text-lg">
+            Información de acceso automatizado · HemerotecaBot/2.0
+          </p>
+        </div>
+
+        <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-x-5 gap-y-1 text-[14px]">
+          <a
+            href={baseUrl}
+            class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+          >
+            Directorio
+          </a>
+          <a
+            href={`${baseUrl}noticias/`}
+            class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+          >
+            Noticias
+          </a>
+          <a
+            href={`${baseUrl}estado/`}
+            class="text-neutral-600 hover:text-neutral-950 hover:underline underline-offset-4 decoration-neutral-400"
+          >
+            Estado
+          </a>
+          <a
+            href={`${baseUrl}bot/`}
+            aria-current="page"
+            class="font-medium text-neutral-950 underline underline-offset-4 decoration-neutral-400"
+          >
+            Bot
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-3xl space-y-8 pb-8">
+      <section class="border border-neutral-200 bg-white p-5 sm:p-6">
+        <h2 class="text-xl font-medium text-neutral-950">Identificación del agente</h2>
+        <p class="mt-2.5 text-[15px] leading-relaxed text-neutral-700">
+          Todas las solicitudes automatizadas realizadas por Hemeroteca se identifican de forma
+          transparente y estable mediante el siguiente encabezado <code class="text-[13.5px]">User-Agent</code>:
+        </p>
+        <pre class="mt-3 overflow-x-auto border border-neutral-200 bg-neutral-50 px-3.5 py-2.5 text-[13.5px] text-neutral-900"><code>HemerotecaBot/2.0 (+https://mhalberto.github.io/Hemeroteca/bot/; RSS aggregator)</code></pre>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-medium text-neutral-950">Qué es Hemeroteca</h2>
+        <p class="text-[15px] leading-relaxed text-neutral-700">
+          Hemeroteca es un directorio digital estático, gratuito y sin fines de lucro que cataloga
+          revistas académicas abiertas y periódicos de interés público. Su objetivo es facilitar el
+          descubrimiento de publicaciones verificadas enviando a cada lector directamente al sitio web
+          oficial del medio.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-medium text-neutral-950">Qué información recopila y por qué consulta RSS</h2>
+        <p class="text-[15px] leading-relaxed text-neutral-700">
+          Hemeroteca consulta únicamente canales oficiales de sindicación RSS y Atom puestos a
+          disposición pública por cada medio. Solo almacena metadatos bibliográficos mínimos:
+          título, enlace canónico al artículo original, fecha de publicación en UTC y, cuando el
+          propio canal lo incluye, un extracto breve.
+        </p>
+        <p class="text-[15px] leading-relaxed text-neutral-700">
+          No descarga el HTML completo de las noticias, ni imágenes masivas, ni archivos adjuntos,
+          ni contenido restringido por suscripción o muro de pago. Todo enlace dirige al lector al
+          medio original.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-medium text-neutral-950">Frecuencia máxima y ahorro de ancho de banda</h2>
+        <ul class="list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-neutral-700">
+          <li>
+            <strong>Ventana horaria acotada:</strong> la sección de noticias se revisa como máximo
+            una vez por hora entre las 06:00 y las 22:00 (hora de Ciudad de México); las revistas
+            académicas se consultan una sola vez al día.
+          </li>
+          <li>
+            <strong>Frecuencia adaptativa:</strong> cada canal tiene un intervalo mínimo propio
+            (de 60 minutos en noticias locales/nacionales hasta 240–360 minutos en ciencia o cultura)
+            que aumenta gradualmente hasta 12 horas si no hay publicaciones nuevas.
+          </li>
+          <li>
+            <strong>Peticiones condicionales (RFC 9110 / RFC 9111):</strong> el bot almacena y envía{' '}
+            <code class="text-[13.5px]">If-None-Match</code> y{' '}
+            <code class="text-[13.5px]">If-Modified-Since</code> para recibir respuestas{' '}
+            <code class="text-[13.5px]">304 Not Modified</code> sin descargar el XML repetidamente.
+          </li>
+          <li>
+            <strong>Concurrencia por dominio:</strong> máximo 1 solicitud simultánea por grupo de
+            dominio y un espaciado mínimo de 3 segundos entre peticiones al mismo servicio editorial
+            (o superior si <code class="text-[13.5px]">Crawl-delay</code> solicita más tiempo).
+          </li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-medium text-neutral-950">Política de respeto a los medios</h2>
+        <ul class="list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-neutral-700">
+          <li>
+            Cumple el protocolo <strong>RFC 9309 (<code class="text-[13.5px]">robots.txt</code>)</strong> con caché
+            persistente de 24 horas por origen (una descarga por host, nunca por cada feed individual)
+            y respeta la directiva <code class="text-[13.5px]">Crawl-delay</code>.
+          </li>
+          <li>
+            Respeta estrictamente <code class="text-[13.5px]">Retry-After</code> y <code class="text-[13.5px]">Cache-Control</code>;
+            ante <code class="text-[13.5px]">HTTP 429</code> abre un circuit breaker por dominio y suspende
+            consultas temporalmente.
+          </li>
+          <li>
+            Ante <code class="text-[13.5px]">HTTP 401</code>, <code class="text-[13.5px]">403</code>, <code class="text-[13.5px]">410</code> o páginas
+            de protección anti-bot, suspende inmediatamente las consultas automáticas para revisión manual.
+          </li>
+          <li>
+            <strong>Nunca</strong> utiliza User-Agents falsos, suplantación de navegadores o de Googlebot,
+            rotación de proxies ni técnicas de evasión de CAPTCHA o firewalls.
+          </li>
+        </ul>
+      </section>
+
+      <section class="border border-neutral-200 bg-white p-5 sm:p-6 space-y-3">
+        <h2 class="text-xl font-medium text-neutral-950">Exclusión voluntaria y contacto</h2>
+        <p class="text-[15px] leading-relaxed text-neutral-700">
+          Si administras un medio y deseas excluir total o parcialmente tus canales de Hemeroteca,
+          puedes hacerlo de forma inmediata añadiendo las siguientes líneas a tu archivo{' '}
+          <code class="text-[13.5px]">/robots.txt</code>:
+        </p>
+        <pre class="overflow-x-auto border border-neutral-200 bg-neutral-50 px-3.5 py-2.5 text-[13.5px] text-neutral-900"><code>User-agent: HemerotecaBot
+Disallow: /</code></pre>
+        <p class="text-[15px] leading-relaxed text-neutral-700">
+          También puedes solicitar la exclusión, actualización de URL de sindicación o reportar
+          cualquier incidencia técnica directamente al mantenedor a través del repositorio público
+          del proyecto en GitHub:{' '}
+          <a
+            href="https://github.com/MHAlberto/Hemeroteca/issues"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-neutral-950 underline underline-offset-4 decoration-neutral-400 hover:decoration-neutral-950"
+          >
+            github.com/MHAlberto/Hemeroteca/issues
+          </a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="mt-10 pb-12 sm:mt-14 sm:pb-14">
+      <p class="text-[13px] text-neutral-500">
+        Hemeroteca ·{' '}
+        <a href={baseUrl} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+          Directorio
+        </a>{' '}
+        ·{' '}
+        <a href={`${baseUrl}noticias/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+          Noticias
+        </a>{' '}
+        ·{' '}
+        <a href={`${baseUrl}estado/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+          Estado del agregador
+        </a>
+      </p>
+    </footer>
+  </div>
+</Layout>

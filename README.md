@@ -12,7 +12,10 @@ Hemeroteca es un directorio académico estático y agregador internacional de no
 - **Sección Noticias (RSS):** https://mhalberto.github.io/Hemeroteca/noticias/
 - **Portada del día (revistas):** https://mhalberto.github.io/Hemeroteca/hoy/
 - **Archivo histórico (revistas):** https://mhalberto.github.io/Hemeroteca/archivo/
+- **Estado del agregador:** https://mhalberto.github.io/Hemeroteca/estado/
+- **Política de HemerotecaBot:** https://mhalberto.github.io/Hemeroteca/bot/
 - **Feed RSS propio:** https://mhalberto.github.io/Hemeroteca/rss.xml
+- **Documentación técnica del recolector:** [`docs/rss-collector-architecture.md`](docs/rss-collector-architecture.md)
 - **Autor y mantenedor:** [M.H. Alberto (@MHAlberto)](https://github.com/MHAlberto)
 
 ## Características principales
@@ -41,30 +44,42 @@ Hemeroteca es un directorio académico estático y agregador internacional de no
 ├── .github/
 │   ├── dependabot.yml                     # Actualizaciones mensuales agrupadas
 │   └── workflows/
-│       ├── deploy.yml                     # Compilación Astro y despliegue a GitHub Pages (reutilizable)
-│       ├── update-articles.yml            # Recolección diaria de revistas (11:17 UTC / 05:17 CDMX)
-│       └── update-news.yml                # Recolección periódica de noticias RSS (cada hora, :23)
+│       ├── deploy.yml                     # Compilación Astro y despliegue a GitHub Pages (ignora state/, docs/, config/)
+│       ├── update-articles.yml            # Recolección diaria de revistas (05:17 AM America/Mexico_City)
+│       └── update-news.yml                # Recolección horaria de noticias RSS (06:13–22:13 America/Mexico_City)
+├── config/
+│   └── collector.json                     # Concurrencia, frecuencias adaptativas, circuit breaker y fases 1–5
+├── docs/
+│   └── rss-collector-architecture.md      # Documentación técnica completa, seguridad y estimaciones de escala
+├── state/
+│   ├── collector-state.json               # Validadores ETag/Last-Modified, next_check_at y circuit breaker
+│   ├── robots-cache.json                  # Caché persistente RFC 9309 de robots.txt por origen (24 h)
+│   └── last-run-metrics.json              # Métricas operativas de la última comprobación
 ├── public/
 │   ├── favicons/                          # 100 favicons locales de revistas
 │   └── news-favicons/                     # Favicons locales de medios de noticias
 ├── scripts/
+│   ├── rss_engine/                        # Motor modular: security, robots, scheduler, http_client, storage, metrics
 │   ├── requirements.txt                   # feedparser, requests, beautifulsoup4, tzdata
 │   ├── requirements-dev.txt               # pytest
 │   ├── update_articles.py                 # Recolector diario de revistas
 │   ├── discover_news_feeds.py             # Descubridor y validador reutilizable de canales RSS
 │   ├── news_candidates.json               # Catálogo semilla de 264 medios candidatos
-│   └── update_news.py                     # Recolector RSS, clasificador y agrupador de noticias
+│   └── update_news.py                     # Recolector RSS profesional v2, clasificador y agrupador
 ├── tests/
 │   ├── test_update.py                     # Pruebas del historial de revistas
 │   ├── test_update_articles.py            # Pruebas de fechas, URLs, sitemaps y robots.txt
-│   └── test_news.py                       # Pruebas de RSS/Atom, clasificación, duplicados y clústeres
+│   ├── test_news.py                       # Pruebas de RSS/Atom, clasificación, duplicados y clústeres
+│   └── test_rss_engine.py                 # Pruebas de HTTP 304, SSRF, XXE, gzip bomb, circuit breaker y carga local
 └── src/
     ├── data/
     │   ├── publications.json / feeds.json / articles.json / updates.json  # Revistas
     │   ├── news-sources.json              # Catálogo estructurado y estado de canales RSS
     │   ├── news.json                      # Noticias optimizadas para /noticias/
-    │   ├── news-history.json              # Historial acumulado de noticias
+    │   ├── news/days/YYYY-MM-DD.json      # Particiones diarias compactas (ventana 90 días)
+    │   ├── news/index.json                # Índice ligero de particiones diarias
     │   ├── news-status.json               # Salud y última consulta por canal RSS
+    │   ├── news-metrics.json              # Métricas del último corte publicado para /estado/
     │   └── news-discovery-report.json     # Informe del último descubrimiento de fuentes
     ├── lib/
     │   ├── articles.ts
@@ -74,6 +89,8 @@ Hemeroteca es un directorio académico estático y agregador internacional de no
     │   ├── noticias.astro                 # Agregador de noticias RSS (/noticias/)
     │   ├── hoy.astro                      # Portada del día de revistas
     │   ├── archivo.astro                  # Archivo histórico de revistas
+    │   ├── estado.astro                   # Salud pública del agregador (/estado/)
+    │   ├── bot.astro                      # Política de HemerotecaBot/2.0 y exclusión (/bot/)
     │   └── rss.xml.ts                     # Feed RSS 2.0 propio
     ├── scripts/
     │   ├── directory.ts
@@ -153,12 +170,9 @@ python scripts/discover_news_feeds.py --domains https://nuevo-periodico.com
 
 ## Automatización y frecuencia sostenible en GitHub Actions
 
-- **Revistas ([`update-articles.yml`](.github/workflows/update-articles.yml)):** se ejecuta diariamente a las **11:17 UTC (05:17 AM CDMX)**.
-- **Noticias ([`update-news.yml`](.github/workflows/update-news.yml)):** se ejecuta **cada hora en el minuto 23 (`23 * * * *`)** de forma independiente a las revistas, con grupo de concurrencia propio y validación automática antes de guardar en `main`. Solo hace commit y dispara [`deploy.yml`](.github/workflows/deploy.yml) cuando existen cambios reales.
-
-### Por qué 1 hora en lugar de cada 30 minutos
-
-Aunque GitHub Actions ofrece minutos gratuitos en repositorios públicos, **GitHub Pages impone un límite blando de 10 compilaciones/despliegues por hora** y los cron programados suelen sufrir retrasos de cola de 10 a 35 minutos. Ejecutar cada 30 minutos produce solapamientos frecuentes de cola y ~1,440 commits mensuales en `main`. Con una frecuencia de **1 hora en minuto `:23`**, el sistema se mantiene muy por debajo del límite de GitHub Pages, evita colisiones con la actualización diaria de revistas (`:17`) y conserva un historial Git limpio y sostenible.
+- **Revistas ([`update-articles.yml`](.github/workflows/update-articles.yml)):** se ejecuta diariamente a las **05:17 AM (`America/Mexico_City`)**.
+- **Noticias ([`update-news.yml`](.github/workflows/update-news.yml)):** se ejecuta **cada hora de 06:13 a 22:13 (`America/Mexico_City`)** —17 ejecuciones diarias—, consultando únicamente los canales cuyo `next_check_at` adaptativo haya vencido y reutilizando peticiones condicionales (`ETag`/`Last-Modified` → `HTTP 304`) y caché persistente de `robots.txt` (24 h).
+- **Coordinación sin conflictos y despliegue condicional:** ambos workflows comparten el grupo de concurrencia `repo-data-write` (`cancel-in-progress: false`). El estado operativo (`state/`) se persiste sin disparar reconstrucciones (`deploy.yml` ignora `state/**`), y Astro solo compila y despliega a GitHub Pages cuando existen cambios visibles (`deploy_needed=true`). Ver detalles completos en [`docs/rss-collector-architecture.md`](docs/rss-collector-architecture.md).
 
 ## Estado actual de fuentes de Noticias y limitaciones conocidas
 
@@ -168,4 +182,4 @@ Aunque GitHub Actions ofrece minutos gratuitos en repositorios públicos, **GitH
 - **Límites conocidos:**
   - La página muestra la hora real de la última ejecución del recolector; no es un flujo en tiempo real.
   - Algunos medios relevantes (como *Reuters*, *AP*, *Bloomberg*, *Animal Político*, *SinEmbargo*, *El Universal* o *Bajo Palabra*) bloquean acceso automatizado o no exponen un RSS funcional actualmente; quedan registrados como `blocked` o `not_found` sin inventar rutas.
-  - El archivo `src/data/news.json` mantiene hasta `1,500` noticias recientes optimizadas para carga rápida en el navegador (garantizando cupo prioritario para Guerrero, Acapulco y México), mientras `src/data/news-history.json` conserva el historial acumulado.
+  - El archivo `src/data/news.json` mantiene hasta `1,500` noticias recientes optimizadas para carga rápida en el navegador (garantizando cupo prioritario para Guerrero, Acapulco y México), mientras `src/data/news/days/YYYY-MM-DD.json` particiona el historial por día (ventana de 90 días) para evitar reescrituras monolíticas en Git.

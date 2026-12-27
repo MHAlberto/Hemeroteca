@@ -174,17 +174,22 @@ const languagesSorted = Array.from(languageSet).sort((a, b) =>
 const daysSorted = Array.from(dayCounts.keys()).sort((a, b) => b.localeCompare(a));
 
 const summary = statusPayload.summary;
-const formattedUpdatedAt = summary?.updated_at
-  ? new Intl.DateTimeFormat('es-MX', {
-      timeZone: 'America/Mexico_City',
-      day: 'numeric',
-      month: 'short',
-      year: 'numeric',
-      hour: '2-digit',
-      minute: '2-digit',
-      hour12: false,
-    }).format(new Date(summary.updated_at))
-  : null;
+const contentChangedIso =
+  newsPayload.last_content_change_at ?? summary?.last_content_change_at ?? summary?.updated_at;
+const checkedIso = summary?.last_checked_at ?? summary?.updated_at;
+
+const tsFmt = new Intl.DateTimeFormat('es-MX', {
+  timeZone: 'America/Mexico_City',
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  hour: '2-digit',
+  minute: '2-digit',
+  hour12: false,
+});
+
+const formattedUpdatedAt = contentChangedIso ? tsFmt.format(new Date(contentChangedIso)) : null;
+const formattedCheckedAt = checkedIso ? tsFmt.format(new Date(checkedIso)) : null;
 
 const clientPayload = {
   countryNames: COUNTRY_NAMES_ES,
@@ -249,7 +254,17 @@ const clientPayload = {
 
           {formattedUpdatedAt && (
             <p class="text-[13px] text-neutral-500 lg:text-right">
-              Actualizado: {formattedUpdatedAt} (CDMX) · {summary.sources_succeeded} de {summary.sources_active} canales RSS consultados
+              Último cambio: {formattedUpdatedAt} (CDMX)
+              {formattedCheckedAt && formattedCheckedAt !== formattedUpdatedAt && (
+                <> · Comprobado: {formattedCheckedAt}</>
+              )}{' '}
+              · {summary.sources_succeeded} de {summary.sources_active} canales activos ·{' '}
+              <a
+                href={`${baseUrl}estado/`}
+                class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900"
+              >
+                Estado
+              </a>
             </p>
           )}
         </div>
@@ -564,7 +579,14 @@ const clientPayload = {
 
     <footer class="mt-16 pb-12 sm:mt-20 sm:pb-14">
       <p class="text-[13px] text-neutral-500">
-        Hemeroteca · Sección Noticias ({summary.sources_active} canales RSS activos verificados) · Enlaces directos a sus medios originales.
+        Hemeroteca · Sección Noticias ({summary.sources_active} canales RSS activos verificados) · Enlaces directos a sus medios originales ·{' '}
+        <a href={`${baseUrl}estado/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+          Estado
+        </a>{' '}
+        ·{' '}
+        <a href={`${baseUrl}bot/`} class="underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900">
+          HemerotecaBot
+        </a>
       </p>
     </footer>
   </div>
