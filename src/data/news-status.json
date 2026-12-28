@@ -1,27 +1,27 @@
 {
   "summary": {
-    "updated_at": "2026-12-28T11:14:07Z",
-    "last_checked_at": "2026-12-28T11:14:07Z",
-    "last_success_at": "2026-12-28T11:14:07Z",
-    "last_content_change_at": "2026-12-28T11:14:07Z",
+    "updated_at": "2026-12-28T22:20:39Z",
+    "last_checked_at": "2026-12-28T22:20:39Z",
+    "last_success_at": "2026-12-28T22:20:39Z",
+    "last_content_change_at": "2026-12-28T22:20:39Z",
     "rollout_phase": 4,
     "rollout_limit": 200,
     "sources_total": 279,
     "sources_active": 187,
-    "sources_queried": 180,
-    "sources_skipped_frequency": 4,
+    "sources_queried": 182,
+    "sources_skipped_frequency": 0,
     "sources_skipped_rollout": 0,
-    "sources_suspended": 5,
-    "sources_succeeded": 182,
-    "sources_failed": 5,
+    "sources_suspended": 6,
+    "sources_succeeded": 181,
+    "sources_failed": 6,
     "sources_inactive": 11,
     "sources_blocked": 45,
     "sources_not_found": 36,
     "sources_pending": 0,
     "total_articles": 1500,
-    "history_articles": 6784,
-    "new_articles_count": 1254,
-    "newly_detected_this_run": 1283,
+    "history_articles": 8386,
+    "new_articles_count": 1382,
+    "newly_detected_this_run": 1644,
     "clusters_count": 76
   },
   "sources": {
@@ -32,9 +32,9 @@
       "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
+      "next_check_at": "2026-12-29T00:35:39Z",
       "poll_interval_minutes": 135
     },
     "el-sol-de-acapulco": {
@@ -44,9 +44,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-sur-acapulco": {
@@ -65,13 +65,13 @@
       "id": "enfoque-informativo",
       "outlet_id": "enfoque-informativo",
       "name": "Enfoque Informativo",
-      "status": "not_modified",
+      "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
-      "poll_interval_minutes": 135
+      "next_check_at": "2026-12-29T00:01:39Z",
+      "poll_interval_minutes": 101
     },
     "14ymedio": {
       "id": "14ymedio",
@@ -80,9 +80,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "abc-es": {
@@ -92,9 +92,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "abc-australia": {
@@ -104,9 +104,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "agencia-brasil": {
@@ -116,9 +116,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "bangkok-post": {
@@ -128,9 +128,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "brasil-de-fato": {
@@ -140,22 +140,22 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "ciper": {
       "id": "ciper",
       "outlet_id": "ciper",
       "name": "CIPER",
-      "status": "not_modified",
+      "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:44:07Z",
-      "poll_interval_minutes": 90
+      "next_check_at": "2026-12-28T23:28:39Z",
+      "poll_interval_minutes": 68
     },
     "clarin": {
       "id": "clarin",
@@ -164,9 +164,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "confidencial": {
@@ -176,9 +176,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "contralinea": {
@@ -188,10 +188,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
-      "poll_interval_minutes": 68
+      "next_check_at": "2026-12-28T23:20:39Z",
+      "poll_interval_minutes": 60
     },
     "daily-maverick": {
       "id": "daily-maverick",
@@ -200,9 +200,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "daily-trust": {
@@ -212,9 +212,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "dawn": {
@@ -224,9 +224,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "der-spiegel": {
@@ -236,9 +236,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "diario-libre": {
@@ -248,9 +248,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-comercio-pe": {
@@ -260,9 +260,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-deber": {
@@ -272,9 +272,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-economista-mx": {
@@ -284,9 +284,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "el-espectador": {
@@ -296,9 +296,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-financiero": {
@@ -308,9 +308,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "el-heraldo-mx": {
@@ -320,9 +320,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-mundo": {
@@ -332,9 +332,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-nacional-ve": {
@@ -344,9 +344,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-siglo-de-torreon": {
@@ -356,9 +356,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-sol-de-mexico": {
@@ -368,9 +368,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-tiempo": {
@@ -380,9 +380,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "el-universo": {
@@ -392,9 +392,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "eldiario-es": {
@@ -404,9 +404,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "excelsior": {
@@ -416,9 +416,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "expansion-mx": {
@@ -428,9 +428,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "folha": {
@@ -440,9 +440,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "faz": {
@@ -452,9 +452,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "global-times": {
@@ -464,33 +464,33 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "granma": {
       "id": "granma",
       "outlet_id": "granma",
       "name": "Granma",
-      "status": "ok",
+      "status": "suspended",
       "http_status": null,
       "items_fetched": 0,
       "last_success_at": "2026-12-28T11:14:07Z",
-      "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "last_error": "Error de red al consultar robots.txt: HTTPSConnectionPool(host='www.granma.cu', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou",
+      "next_check_at": null,
       "poll_interval_minutes": 60
     },
     "hkfp": {
       "id": "hkfp",
       "outlet_id": "hkfp",
       "name": "Hong Kong Free Press",
-      "status": "ok",
+      "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "hurriyet-daily-news": {
@@ -500,9 +500,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "indian-express": {
@@ -524,9 +524,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "kyiv-independent": {
@@ -536,9 +536,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "la-diaria": {
@@ -548,22 +548,22 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "la-jornada": {
       "id": "la-jornada",
       "outlet_id": "la-jornada",
       "name": "La Jornada",
-      "status": "not_modified",
+      "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
-      "poll_interval_minutes": 135
+      "next_check_at": "2026-12-29T00:01:39Z",
+      "poll_interval_minutes": 101
     },
     "la-nacion-ar": {
       "id": "la-nacion-ar",
@@ -572,9 +572,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "la-nacion-cr": {
@@ -584,9 +584,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "la-repubblica": {
@@ -596,9 +596,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "la-republica-pe": {
@@ -608,9 +608,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "la-silla-vacia": {
@@ -620,9 +620,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "la-tercera": {
@@ -632,9 +632,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "la-vanguardia": {
@@ -644,9 +644,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "le-figaro": {
@@ -656,9 +656,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "le-monde": {
@@ -668,9 +668,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "letras-libres-news": {
@@ -680,10 +680,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T17:59:07Z",
-      "poll_interval_minutes": 405
+      "next_check_at": "2026-12-29T04:20:39Z",
+      "poll_interval_minutes": 360
     },
     "liberation": {
       "id": "liberation",
@@ -692,9 +692,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "mail-and-guardian": {
@@ -704,9 +704,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "malaysiakini": {
@@ -716,9 +716,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "national-post": {
@@ -728,9 +728,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "nz-herald": {
@@ -740,9 +740,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "news24": {
@@ -752,9 +752,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "nexos-news": {
@@ -764,9 +764,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
+      "next_check_at": "2026-12-29T00:35:39Z",
       "poll_interval_minutes": 135
     },
     "notes-from-poland": {
@@ -776,10 +776,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:44:07Z",
-      "poll_interval_minutes": 270
+      "next_check_at": "2026-12-29T02:20:39Z",
+      "poll_interval_minutes": 240
     },
     "o-globo": {
       "id": "o-globo",
@@ -788,9 +788,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "pbs-newshour": {
@@ -800,9 +800,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "inquirer-ph": {
@@ -812,10 +812,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:44:07Z",
-      "poll_interval_minutes": 90
+      "next_check_at": "2026-12-29T00:35:39Z",
+      "poll_interval_minutes": 135
     },
     "pie-de-pagina": {
       "id": "pie-de-pagina",
@@ -824,10 +824,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:14:07Z",
-      "poll_interval_minutes": 180
+      "next_check_at": "2026-12-29T00:35:39Z",
+      "poll_interval_minutes": 135
     },
     "politico-us": {
       "id": "politico-us",
@@ -836,9 +836,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
+      "next_check_at": "2026-12-28T23:28:39Z",
       "poll_interval_minutes": 68
     },
     "premium-times": {
@@ -848,9 +848,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "prensa-libre": {
@@ -860,9 +860,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "propublica": {
@@ -872,10 +872,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
-      "poll_interval_minutes": 68
+      "next_check_at": "2026-12-28T23:20:39Z",
+      "poll_interval_minutes": 60
     },
     "pagina12": {
       "id": "pagina12",
@@ -884,9 +884,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "publico-pt": {
@@ -896,9 +896,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "radio-dabanga": {
@@ -908,10 +908,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:14:07Z",
-      "poll_interval_minutes": 180
+      "next_check_at": "2026-12-29T00:35:39Z",
+      "poll_interval_minutes": 135
     },
     "radio-canada": {
       "id": "radio-canada",
@@ -920,9 +920,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "rappler": {
@@ -932,9 +932,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "reforma": {
@@ -944,9 +944,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "rnz": {
@@ -956,10 +956,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:44:07Z",
-      "poll_interval_minutes": 90
+      "next_check_at": "2026-12-28T23:28:39Z",
+      "poll_interval_minutes": 68
     },
     "scroll-in": {
       "id": "scroll-in",
@@ -968,9 +968,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "syria-direct": {
@@ -980,10 +980,10 @@
       "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:14:07Z",
-      "poll_interval_minutes": 180
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "taipei-times": {
       "id": "taipei-times",
@@ -992,10 +992,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:44:07Z",
-      "poll_interval_minutes": 90
+      "next_check_at": "2026-12-28T23:28:39Z",
+      "poll_interval_minutes": 68
     },
     "tehran-times": {
       "id": "tehran-times",
@@ -1004,9 +1004,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "the-age": {
@@ -1016,21 +1016,21 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "the-atlantic": {
       "id": "the-atlantic",
       "outlet_id": "the-atlantic",
       "name": "The Atlantic",
-      "status": "not_modified",
+      "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "express-tribune": {
@@ -1040,9 +1040,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "the-gleaner": {
@@ -1052,9 +1052,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T02:47:55Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:47:55Z",
+      "next_check_at": "2026-12-29T10:20:39Z",
       "poll_interval_minutes": 720
     },
     "the-hindu": {
@@ -1064,9 +1064,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "irish-times": {
@@ -1076,9 +1076,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "the-irrawaddy": {
@@ -1100,9 +1100,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "korea-herald": {
@@ -1112,9 +1112,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "korea-times": {
@@ -1124,9 +1124,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "moscow-times": {
@@ -1136,9 +1136,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "the-punch": {
@@ -1148,9 +1148,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "straits-times": {
@@ -1160,9 +1160,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "smh": {
@@ -1172,9 +1172,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "times-of-india": {
@@ -1184,9 +1184,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "vanguardia-mx": {
@@ -1196,9 +1196,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "vnexpress": {
@@ -1208,10 +1208,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
-      "poll_interval_minutes": 68
+      "next_check_at": "2026-12-28T23:20:39Z",
+      "poll_interval_minutes": 60
     },
     "vox": {
       "id": "vox",
@@ -1220,9 +1220,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "xataka-mx": {
@@ -1232,9 +1232,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:14:07Z",
+      "next_check_at": "2026-12-29T02:20:39Z",
       "poll_interval_minutes": 240
     },
     "yonhap": {
@@ -1244,9 +1244,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "zonadocs": {
@@ -1256,10 +1256,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
-      "poll_interval_minutes": 68
+      "next_check_at": "2026-12-28T23:20:39Z",
+      "poll_interval_minutes": 60
     },
     "african-arguments": {
       "id": "african-arguments",
@@ -1268,9 +1268,9 @@
       "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
+      "next_check_at": "2026-12-28T23:28:39Z",
       "poll_interval_minutes": 68
     },
     "africanews": {
@@ -1280,9 +1280,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "al-monitor": {
@@ -1292,9 +1292,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T02:47:55Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:47:55Z",
+      "next_check_at": "2026-12-29T10:20:39Z",
       "poll_interval_minutes": 720
     },
     "allafrica": {
@@ -1304,9 +1304,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "asia-times": {
@@ -1316,9 +1316,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "bbc-africa": {
@@ -1328,9 +1328,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "bbc-asia": {
@@ -1340,9 +1340,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "bbc-europe": {
@@ -1352,9 +1352,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "bbc-latin-america": {
@@ -1364,10 +1364,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
-      "poll_interval_minutes": 135
+      "next_check_at": "2026-12-29T00:20:39Z",
+      "poll_interval_minutes": 120
     },
     "bbc-middle-east": {
       "id": "bbc-middle-east",
@@ -1376,10 +1376,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:14:07Z",
-      "poll_interval_minutes": 180
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "cna": {
       "id": "cna",
@@ -1388,9 +1388,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "esa": {
@@ -1400,10 +1400,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:44:07Z",
-      "poll_interval_minutes": 270
+      "next_check_at": "2026-12-29T02:20:39Z",
+      "poll_interval_minutes": 240
     },
     "euobserver": {
       "id": "euobserver",
@@ -1412,10 +1412,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
-      "poll_interval_minutes": 68
+      "next_check_at": "2026-12-28T23:20:39Z",
+      "poll_interval_minutes": 60
     },
     "euractiv": {
       "id": "euractiv",
@@ -1424,9 +1424,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "euronews-en": {
@@ -1436,9 +1436,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "euronews-es": {
@@ -1448,9 +1448,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "gulf-news": {
@@ -1460,9 +1460,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "infobae": {
@@ -1472,9 +1472,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "meduza": {
@@ -1484,10 +1484,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
-      "poll_interval_minutes": 68
+      "next_check_at": "2026-12-28T23:20:39Z",
+      "poll_interval_minutes": 60
     },
     "mercopress": {
       "id": "mercopress",
@@ -1496,10 +1496,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
-      "poll_interval_minutes": 135
+      "next_check_at": "2026-12-29T00:20:39Z",
+      "poll_interval_minutes": 120
     },
     "middle-east-eye": {
       "id": "middle-east-eye",
@@ -1508,9 +1508,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "middle-east-monitor": {
@@ -1520,9 +1520,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "nk-news": {
@@ -1532,9 +1532,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
+      "next_check_at": "2026-12-29T00:35:39Z",
       "poll_interval_minutes": 135
     },
     "novaya-gazeta-europe": {
@@ -1544,10 +1544,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
-      "poll_interval_minutes": 68
+      "next_check_at": "2026-12-28T23:20:39Z",
+      "poll_interval_minutes": 60
     },
     "scmp": {
       "id": "scmp",
@@ -1556,9 +1556,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "the-africa-report": {
@@ -1568,10 +1568,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
-      "poll_interval_minutes": 68
+      "next_check_at": "2026-12-28T23:20:39Z",
+      "poll_interval_minutes": 60
     },
     "the-diplomat-news": {
       "id": "the-diplomat-news",
@@ -1580,10 +1580,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
-      "poll_interval_minutes": 135
+      "next_check_at": "2026-12-29T00:20:39Z",
+      "poll_interval_minutes": 120
     },
     "guardian-africa": {
       "id": "guardian-africa",
@@ -1592,9 +1592,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "guardian-europe": {
@@ -1604,9 +1604,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "guardian-mexico": {
@@ -1616,10 +1616,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:44:07Z",
-      "poll_interval_minutes": 90
+      "next_check_at": "2026-12-28T23:28:39Z",
+      "poll_interval_minutes": 68
     },
     "nyt-americas": {
       "id": "nyt-americas",
@@ -1628,22 +1628,22 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
-      "poll_interval_minutes": 135
+      "next_check_at": "2026-12-29T00:20:39Z",
+      "poll_interval_minutes": 120
     },
     "404-media": {
       "id": "404-media",
       "outlet_id": "404-media",
       "name": "404 Media",
-      "status": "not_modified",
+      "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T17:14:07Z",
-      "poll_interval_minutes": 360
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "al-jazeera": {
       "id": "al-jazeera",
@@ -1652,9 +1652,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "amnesty": {
@@ -1664,10 +1664,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
-      "poll_interval_minutes": 68
+      "next_check_at": "2026-12-28T23:20:39Z",
+      "poll_interval_minutes": 60
     },
     "anadolu-agency": {
       "id": "anadolu-agency",
@@ -1676,22 +1676,22 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "ars-technica": {
       "id": "ars-technica",
       "outlet_id": "ars-technica",
       "name": "Ars Technica",
-      "status": "not_modified",
+      "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T17:14:07Z",
-      "poll_interval_minutes": 360
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "bbc-mundo": {
       "id": "bbc-mundo",
@@ -1700,9 +1700,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "bbc-world": {
@@ -1712,9 +1712,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "bellingcat": {
@@ -1724,10 +1724,10 @@
       "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:14:07Z",
-      "poll_interval_minutes": 180
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "cfr": {
       "id": "cfr",
@@ -1736,10 +1736,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:14:07Z",
-      "poll_interval_minutes": 180
+      "next_check_at": "2026-12-29T00:35:39Z",
+      "poll_interval_minutes": 135
     },
     "democracy-now": {
       "id": "democracy-now",
@@ -1748,10 +1748,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:44:07Z",
-      "poll_interval_minutes": 90
+      "next_check_at": "2026-12-28T23:28:39Z",
+      "poll_interval_minutes": 68
     },
     "descifrando-la-guerra": {
       "id": "descifrando-la-guerra",
@@ -1760,10 +1760,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
-      "poll_interval_minutes": 135
+      "next_check_at": "2026-12-29T00:20:39Z",
+      "poll_interval_minutes": 120
     },
     "dw-en": {
       "id": "dw-en",
@@ -1772,9 +1772,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "dw-es": {
@@ -1784,9 +1784,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "dialogue-earth": {
@@ -1796,10 +1796,10 @@
       "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:44:07Z",
-      "poll_interval_minutes": 90
+      "next_check_at": "2026-12-29T00:35:39Z",
+      "poll_interval_minutes": 135
     },
     "el-orden-mundial-news": {
       "id": "el-orden-mundial-news",
@@ -1808,9 +1808,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
+      "next_check_at": "2026-12-29T00:35:39Z",
       "poll_interval_minutes": 135
     },
     "financial-times": {
@@ -1820,9 +1820,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "foreign-affairs": {
@@ -1832,10 +1832,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
-      "poll_interval_minutes": 135
+      "next_check_at": "2026-12-29T00:20:39Z",
+      "poll_interval_minutes": 120
     },
     "foreign-policy": {
       "id": "foreign-policy",
@@ -1844,10 +1844,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
-      "poll_interval_minutes": 135
+      "next_check_at": "2026-12-29T00:20:39Z",
+      "poll_interval_minutes": 120
     },
     "france24-en": {
       "id": "france24-en",
@@ -1880,33 +1880,33 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "global-voices": {
       "id": "global-voices",
       "outlet_id": "global-voices",
       "name": "Global Voices",
-      "status": "ok",
+      "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
+      "next_check_at": "2026-12-28T23:28:39Z",
       "poll_interval_minutes": 68
     },
     "ieee-spectrum-news": {
       "id": "ieee-spectrum-news",
       "outlet_id": "ieee-spectrum-news",
       "name": "IEEE Spectrum",
-      "status": "not_modified",
+      "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:14:07Z",
+      "next_check_at": "2026-12-29T02:20:39Z",
       "poll_interval_minutes": 240
     },
     "jacobin-us": {
@@ -1916,9 +1916,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:14:07Z",
+      "next_check_at": "2026-12-29T02:20:39Z",
       "poll_interval_minutes": 240
     },
     "le-monde-diplomatique": {
@@ -1928,21 +1928,21 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:14:07Z",
-      "poll_interval_minutes": 180
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "mit-tech-review-news": {
       "id": "mit-tech-review-news",
       "outlet_id": "mit-tech-review-news",
       "name": "MIT Technology Review",
-      "status": "ok",
+      "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:44:07Z",
+      "next_check_at": "2026-12-29T02:50:39Z",
       "poll_interval_minutes": 270
     },
     "mongabay-news": {
@@ -1952,10 +1952,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
-      "poll_interval_minutes": 68
+      "next_check_at": "2026-12-28T23:20:39Z",
+      "poll_interval_minutes": 60
     },
     "nasa": {
       "id": "nasa",
@@ -1964,10 +1964,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:44:07Z",
-      "poll_interval_minutes": 270
+      "next_check_at": "2026-12-29T02:20:39Z",
+      "poll_interval_minutes": 240
     },
     "noticias-onu": {
       "id": "noticias-onu",
@@ -1976,9 +1976,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
+      "next_check_at": "2026-12-28T23:28:39Z",
       "poll_interval_minutes": 68
     },
     "npr": {
@@ -1988,21 +1988,21 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "opendemocracy": {
       "id": "opendemocracy",
       "outlet_id": "opendemocracy",
       "name": "openDemocracy",
-      "status": "ok",
+      "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:22:07Z",
+      "next_check_at": "2026-12-28T23:28:39Z",
       "poll_interval_minutes": 68
     },
     "phys-org": {
@@ -2012,21 +2012,21 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:14:07Z",
+      "next_check_at": "2026-12-29T02:20:39Z",
       "poll_interval_minutes": 240
     },
     "quanta-news": {
       "id": "quanta-news",
       "outlet_id": "quanta-news",
       "name": "Quanta Magazine",
-      "status": "not_modified",
+      "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T17:14:07Z",
+      "next_check_at": "2026-12-29T04:20:39Z",
       "poll_interval_minutes": 360
     },
     "responsible-statecraft": {
@@ -2036,10 +2036,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
-      "poll_interval_minutes": 135
+      "next_check_at": "2026-12-29T00:20:39Z",
+      "poll_interval_minutes": 120
     },
     "rest-of-world-news": {
       "id": "rest-of-world-news",
@@ -2048,9 +2048,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:44:07Z",
+      "next_check_at": "2026-12-29T02:50:39Z",
       "poll_interval_minutes": 270
     },
     "rusi": {
@@ -2060,10 +2060,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:14:07Z",
-      "poll_interval_minutes": 180
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "science-mag": {
       "id": "science-mag",
@@ -2072,21 +2072,21 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T17:14:07Z",
-      "poll_interval_minutes": 360
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "sciencedaily": {
       "id": "sciencedaily",
       "outlet_id": "sciencedaily",
       "name": "ScienceDaily",
-      "status": "not_modified",
+      "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:14:07Z",
+      "next_check_at": "2026-12-29T02:20:39Z",
       "poll_interval_minutes": 240
     },
     "scientific-american": {
@@ -2096,10 +2096,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:44:07Z",
-      "poll_interval_minutes": 270
+      "next_check_at": "2026-12-29T02:20:39Z",
+      "poll_interval_minutes": 240
     },
     "sipri": {
       "id": "sipri",
@@ -2108,9 +2108,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T02:47:55Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:47:55Z",
+      "next_check_at": "2026-12-29T10:20:39Z",
       "poll_interval_minutes": 720
     },
     "sky-news": {
@@ -2120,21 +2120,21 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "techcrunch": {
       "id": "techcrunch",
       "outlet_id": "techcrunch",
       "name": "TechCrunch",
-      "status": "not_modified",
+      "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:14:07Z",
+      "next_check_at": "2026-12-29T02:20:39Z",
       "poll_interval_minutes": 240
     },
     "the-conversation-news": {
@@ -2144,10 +2144,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T17:14:07Z",
-      "poll_interval_minutes": 360
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "the-economist": {
       "id": "the-economist",
@@ -2156,10 +2156,10 @@
       "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:14:07Z",
-      "poll_interval_minutes": 180
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "guardian-world": {
       "id": "guardian-world",
@@ -2168,9 +2168,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "the-new-humanitarian": {
@@ -2180,9 +2180,9 @@
       "status": "not_modified",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T02:47:55Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:47:55Z",
+      "next_check_at": "2026-12-29T10:20:39Z",
       "poll_interval_minutes": 720
     },
     "nyt-economy": {
@@ -2192,10 +2192,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T14:14:07Z",
-      "poll_interval_minutes": 180
+      "next_check_at": "2026-12-29T02:50:39Z",
+      "poll_interval_minutes": 270
     },
     "nyt-world": {
       "id": "nyt-world",
@@ -2204,9 +2204,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:14:07Z",
+      "next_check_at": "2026-12-29T00:20:39Z",
       "poll_interval_minutes": 120
     },
     "the-verge": {
@@ -2216,9 +2216,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:14:07Z",
+      "next_check_at": "2026-12-29T02:20:39Z",
       "poll_interval_minutes": 240
     },
     "washington-post": {
@@ -2228,9 +2228,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "time": {
@@ -2240,9 +2240,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T12:14:07Z",
+      "next_check_at": "2026-12-28T23:20:39Z",
       "poll_interval_minutes": 60
     },
     "war-on-the-rocks-news": {
@@ -2252,9 +2252,9 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T13:29:07Z",
+      "next_check_at": "2026-12-29T00:35:39Z",
       "poll_interval_minutes": 135
     },
     "wired": {
@@ -2264,10 +2264,10 @@
       "status": "ok",
       "http_status": null,
       "items_fetched": 0,
-      "last_success_at": "2026-12-28T11:14:07Z",
+      "last_success_at": "2026-12-28T22:20:39Z",
       "last_error": null,
-      "next_check_at": "2026-12-28T15:44:07Z",
-      "poll_interval_minutes": 270
+      "next_check_at": "2026-12-29T02:20:39Z",
+      "poll_interval_minutes": 240
     }
   }
 }
