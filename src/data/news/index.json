@@ -1,27 +1,32 @@
 {
-  "updated_at": "2026-12-30T09:15:21Z",
+  "updated_at": "2026-12-30T19:26:22Z",
   "retention_days": 90,
-  "days_count": 61,
-  "total_articles": 13167,
+  "days_count": 62,
+  "total_articles": 14694,
   "days": [
     {
+      "day": "2026-12-31",
+      "count": 20,
+      "file": "days/2026-12-31.json"
+    },
+    {
       "day": "2026-12-30",
-      "count": 1346,
+      "count": 2843,
       "file": "days/2026-12-30.json"
     },
     {
       "day": "2026-12-29",
-      "count": 3199,
+      "count": 3205,
       "file": "days/2026-12-29.json"
     },
     {
       "day": "2026-12-28",
-      "count": 3518,
+      "count": 3520,
       "file": "days/2026-12-28.json"
     },
     {
       "day": "2026-12-27",
-      "count": 3118,
+      "count": 3119,
       "file": "days/2026-12-27.json"
     },
     {
@@ -51,7 +56,7 @@
     },
     {
       "day": "2026-12-21",
-      "count": 99,
+      "count": 100,
       "file": "days/2026-12-21.json"
     },
     {
