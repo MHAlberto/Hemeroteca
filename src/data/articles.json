@@ -1,7 +1,815 @@
 {
-  "updated_at": "2026-12-29T12:55:41-06:00",
-  "count": 1646,
+  "updated_at": "2026-12-30T12:31:49-06:00",
+  "count": 1763,
   "articles": [
+    {
+      "id": "610b606f0fd40a74",
+      "publication_id": "mongabay",
+      "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
+      "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes",
+      "published_at": "2026-12-30T11:56:23-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "e2fd5b7fc6eea5e9",
+      "publication_id": "ctxt",
+      "title": "“Hay que practicar la receta gramsciana: instrúyanse, conmuévanse y organícense”",
+      "url": "https://ctxt.es/es/20261201/Culturas/56108/manuel-romero-antonio-gramsci-cuadernos-de-la-carcel-marxismo-cultura.htm",
+      "published_at": "2026-12-30T11:29:38-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "4cb729c6aeefd2f1",
+      "publication_id": "nautilus",
+      "title": "Are Humans Getting More Intelligent—or Less?",
+      "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093",
+      "published_at": "2026-12-30T11:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "cc8d5ccc803f4ace",
+      "publication_id": "atlas-obscura",
+      "title": "Piaza Navona 34 Face in Roma, Italy",
+      "url": "https://www.atlasobscura.com/places/piaza-navona-34-face",
+      "published_at": "2026-12-30T11:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "e48c72db32d54aaa",
+      "publication_id": "project-syndicate",
+      "title": "Europe’s Fateful Year",
+      "url": "https://www.project-syndicate.org/commentary/2027-europe-fateful-year-russian-aggression-french-election-debt-crisis-by-joschka-fischer-2026-12",
+      "published_at": "2026-12-30T10:48:30-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "85e0f86ef2246c41",
+      "publication_id": "chemical-and-engineering-news",
+      "title": "Chemistry in Pictures: Petunias that glow in the dark",
+      "url": "https://cen.acs.org/biological-chemistry/gene-editing/light-bio-firefly-petunia-gmo-bioluminescence/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published_at": "2026-12-30T10:23:51-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "39e9ebec9903f4f3",
+      "publication_id": "chemical-and-engineering-news",
+      "title": "Microplastics are boosting bacteria’s resistance to antibiotics",
+      "url": "https://cen.acs.org/materials/polymers/microbes-share-genes-microplastics-surfaces-superbugs/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published_at": "2026-12-30T10:12:32-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "759a6d4ecb7a4ab7",
+      "publication_id": "daily-nous",
+      "title": "Philosophers Against Malaria 2026: Competition Results",
+      "url": "https://dailynous.com/2026/12/30/philosophers-against-malaria-2026-competition-results",
+      "published_at": "2026-12-30T10:07:29-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "3d94a1e63eff8362",
+      "publication_id": "project-syndicate",
+      "title": "Will Poland Tear Up the Road to Prosperity?",
+      "url": "https://www.project-syndicate.org/commentary/poland-roadway-buildout-emblematic-of-successful-development-model-by-slawomir-sierakowski-2026-12",
+      "published_at": "2026-12-30T09:06:03-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "54babed458596c0c",
+      "publication_id": "scotusblog",
+      "title": "The Supreme Court, Christa Pike, and the death penalty in 2026",
+      "url": "https://www.scotusblog.com/2026/12/the-supreme-court-christa-pike-and-the-death-penalty-in-2026",
+      "published_at": "2026-12-30T09:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "c31e8fe455348f1c",
+      "publication_id": "nautilus",
+      "title": "Mammals May Have More Blueprints for Limb Regeneration Than Previously Thought",
+      "url": "https://nautil.us/mammals-may-have-more-blueprints-for-limb-regeneration-than-previously-thought-1288088",
+      "published_at": "2026-12-30T09:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "4f843de7dc4b92b7",
+      "publication_id": "atlas-obscura",
+      "title": "Fort Louis in Marigot, Saint Martin",
+      "url": "https://www.atlasobscura.com/places/fort-louis",
+      "published_at": "2026-12-30T09:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "d5df8246b7a8e763",
+      "publication_id": "foreign-policy-in-focus",
+      "title": "Detroit’s Chinese Lessons",
+      "url": "https://fpif.org/detroits-chinese-lessons",
+      "published_at": "2026-12-30T08:39:17-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "db784be2689cbb49",
+      "publication_id": "jstor-daily",
+      "title": "Why Medieval Christians Celebrated Christ’s Circumcision",
+      "url": "https://daily.jstor.org/why-medieval-christians-celebrated-christs-circumcision",
+      "published_at": "2026-12-30T08:33:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "194870a9a932757b",
+      "publication_id": "scotusblog",
+      "title": "The chief justice’s New Year’s Eve tradition",
+      "url": "https://www.scotusblog.com/2026/12/the-chief-justices-new-years-eve-tradition",
+      "published_at": "2026-12-30T08:30:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "2739ff9dd8a2f0de",
+      "publication_id": "scotusblog",
+      "title": "Will the threat of court reform make SCOTUS more cautious?",
+      "url": "https://www.scotusblog.com/2026/12/will-the-threat-of-court-reform-make-scotus-more-cautious",
+      "published_at": "2026-12-30T08:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "40a72e6e82f6b5c9",
+      "publication_id": "longreads",
+      "title": "Doulas at the Threshold",
+      "url": "https://longreads.com/2026/12/30/doulas-birth-pregnancy",
+      "published_at": "2026-12-30T08:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "ff63b489d529a218",
+      "publication_id": "astrobites",
+      "title": "Has Roman Broken the Universe?",
+      "url": "https://astrobites.org/2026/12/30/broken-universe",
+      "published_at": "2026-12-30T08:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "09ae058cc56530f8",
+      "publication_id": "ieee-spectrum",
+      "title": "Top Tech 2027",
+      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027",
+      "published_at": "2026-12-30T07:51:35-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "fae424f95590248c",
+      "publication_id": "project-syndicate",
+      "title": "The Rot at the Top Must Stop",
+      "url": "https://www.project-syndicate.org/commentary/ai-and-financial-risks-demand-post-2008-style-leadership-by-william-r-rhodes-and-stuart-p-m-mackintosh-2026-12",
+      "published_at": "2026-12-30T07:42:33-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "c9d47d66e2f1af88",
+      "publication_id": "greater-good-magazine",
+      "title": "Ten Inspiring Signs of Progress from 2026",
+      "url": "https://greatergood.berkeley.edu/article/item/ten_inspiring_signs_of_progress_from_2026",
+      "published_at": "2026-12-30T07:38:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "591088353870c2d9",
+      "publication_id": "universe-today",
+      "title": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
+      "url": "https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars",
+      "published_at": "2026-12-30T07:32:35-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "4dc06d63cf68ec21",
+      "publication_id": "ctxt",
+      "title": "Lo de Cuba y los hombres con espada",
+      "url": "https://ctxt.es/es/20261201/Politica/56127/Guillem-Martinez-procesando-el-yuyu-cuba-trump-marco-rubio.htm",
+      "published_at": "2026-12-30T07:06:28-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "2305e61200a866c7",
+      "publication_id": "project-syndicate",
+      "title": "Giving Savers a Voice in Corporate Accountability",
+      "url": "https://www.project-syndicate.org/commentary/making-pension-funds-more-democratic-could-strengthen-corporate-oversight-by-catherine-howarth-2026-12",
+      "published_at": "2026-12-30T07:02:52-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "b7280484762156aa",
+      "publication_id": "chemical-and-engineering-news",
+      "title": "C&EN Chempics Close-Ups, Dec. 30",
+      "url": "https://cen.acs.org/games/chempics-close-ups-december-30-2026/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published_at": "2026-12-30T07:00:05-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "98debf4fe95db1d0",
+      "publication_id": "chemical-and-engineering-news",
+      "title": "Podcast: Dark matter, gene therapy, and more history-making discoveries of 2026",
+      "url": "https://cen.acs.org/pharmaceuticals/gene-therapy/podcast-dark-matter-gene-therapy-2026/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published_at": "2026-12-30T07:00:05-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "eb08b03bef116fe0",
+      "publication_id": "nautilus",
+      "title": "How Scientists Turned a Fish into a Laser",
+      "url": "https://nautil.us/how-scientists-turned-a-fish-into-a-laser-1288082",
+      "published_at": "2026-12-30T07:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "50d23cadc5d53459",
+      "publication_id": "daily-nous",
+      "title": "Mini-Heap",
+      "url": "https://dailynous.com/2026/12/30/mini-heap-745",
+      "published_at": "2026-12-30T06:56:31-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "61c7e0c25565ce84",
+      "publication_id": "earthsky",
+      "title": "Organic molecule found on Titan could help spark life",
+      "url": "https://earthsky.org/space/organic-molecule-found-on-titan-methanimine-prebiotic-molecule",
+      "published_at": "2026-12-30T06:28:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "5fc2b298caf01d50",
+      "publication_id": "longreads",
+      "title": "You’ve Called Us a Broken and Wasted Generation. Here’s My Response.",
+      "url": "https://longreads.com/2026/12/30/generation-z-identified-patient",
+      "published_at": "2026-12-30T06:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "8556813e25ed31f8",
+      "publication_id": "archdaily",
+      "title": "SARVASVA Building / SPASM Design Architects",
+      "url": "https://www.archdaily.com/1020515/sarvasva-building-spasm-design-architects",
+      "published_at": "2026-12-30T06:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "accd16ff2322ff84",
+      "publication_id": "revista-anfibia",
+      "title": "Nos tapa el agua",
+      "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino",
+      "published_at": "2026-12-30T05:55:47-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "8391e028da04d54a",
+      "publication_id": "jot-down",
+      "title": "Tradiciones rancias (I): el Concierto de Año Nuevo de Viena",
+      "url": "https://www.jotdown.es/2026/12/tradiciones-rancias-i-el-concierto-de-ano-nuevo-de-viena",
+      "published_at": "2026-12-30T05:48:47-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "f17a1c4008054778",
+      "publication_id": "cuaderno-de-cultura-cientifica",
+      "title": "Un crucigrama numérico",
+      "url": "https://culturacientifica.com/2026/12/30/un-crucigrama-numerico",
+      "published_at": "2026-12-30T05:00:17-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "189dd02dae86bb85",
+      "publication_id": "rest-of-world",
+      "title": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
+      "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas",
+      "published_at": "2026-12-30T05:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "6c88369c46c95442",
+      "publication_id": "hyperallergic",
+      "title": "How to Be Curious in 2027",
+      "url": "https://hyperallergic.com/how-to-be-curious-in-2027",
+      "published_at": "2026-12-30T05:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "509d3466fe9d7d1d",
+      "publication_id": "project-syndicate",
+      "title": "The Raid on Havana Will Haunt Kyiv and Taipei",
+      "url": "https://www.project-syndicate.org/commentary/trump-cuba-raid-implications-for-ukraine-taiwan-by-robert-muggah-2026-12",
+      "published_at": "2026-12-30T04:36:38-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "7c55a323ffb99a58",
+      "publication_id": "agencia-sinc",
+      "title": "Hallan un sistema formado por dos supertierras que orbitan una estrella adolescente",
+      "url": "https://www.agenciasinc.es/Noticias/hallan-un-sistema-formado-por-dos-supertierras-que-orbitan-una-estrella-adolescente",
+      "published_at": "2026-12-30T04:17:52-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "6360c632499fc113",
+      "publication_id": "world-history-encyclopedia",
+      "title": "Herodotus on Babylon: Truth in Ancient Historical Writing",
+      "url": "https://www.worldhistory.org/article/84/herodotus-on-babylon",
+      "published_at": "2026-12-30T04:00:01-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "e67cf92f5fba93a5",
+      "publication_id": "mit-technology-review",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer",
+      "published_at": "2026-12-30T04:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "c2bbe7cd5bb54ab1",
+      "publication_id": "mit-technology-review",
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026",
+      "published_at": "2026-12-30T04:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "6220314d2ed6e7c5",
+      "publication_id": "mit-technology-review",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027",
+      "published_at": "2026-12-30T04:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "acd307a00bd7fedb",
+      "publication_id": "archdaily",
+      "title": "Sand-Tucked House / Anders Berensson Architects",
+      "url": "https://www.archdaily.com/1190298/sand-tucked-house-anders-berensson-architects",
+      "published_at": "2026-12-30T04:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "8c619ccf75c507b2",
+      "publication_id": "ctxt",
+      "title": "EEUU: un peligro para la paz",
+      "url": "https://ctxt.es/es/20261201/Multimedia/56126/pedripol-estados-unidos-peligro-paz.htm",
+      "published_at": "2026-12-30T03:59:57-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "faca74e622819b20",
+      "publication_id": "la-vie-des-idees",
+      "title": "Paris toujours capitale de la mode",
+      "url": "https://laviedesidees.fr/Paris-toujours-capitale-de-la-mode",
+      "published_at": "2026-12-30T03:57:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "c9a591d26e8d5bd7",
+      "publication_id": "ctxt",
+      "title": "Cuba sí, Yanqui no",
+      "url": "https://ctxt.es/es/20261201/Politica/56121/tariq-ali-cuba-ataque-trump-minerales-colapso-del-gobierno-marco-rubio.htm",
+      "published_at": "2026-12-30T03:44:05-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "5b7b2f315885ee76",
+      "publication_id": "ctxt",
+      "title": "Se atrevieron",
+      "url": "https://ctxt.es/es/20261201/Firmas/56125/iramis-rosique-cardenas-cuba-bombardeo-se-atrevieron-trump.htm",
+      "published_at": "2026-12-30T03:43:44-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "c48a717fa0e992c5",
+      "publication_id": "ctxt",
+      "title": "¿Cómo debo sentirme si en la madrugada bombardean mi país?",
+      "url": "https://ctxt.es/es/20261201/Firmas/56124/guillermo-carmona-cuba-bombardeo-la-habana-estados-unidos.htm",
+      "published_at": "2026-12-30T03:35:54-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "821624a3f46270f1",
+      "publication_id": "earthsky",
+      "title": "Venus before sunrise: Greatest elongation January 3, 2027",
+      "url": "https://earthsky.org/astronomy-essentials/venus-before-sunrise-greatest-elongation",
+      "published_at": "2026-12-30T03:30:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "95bbb40cdffd44e5",
+      "publication_id": "open-culture",
+      "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+      "url": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
+      "published_at": "2026-12-30T03:00:22-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "b133568f9e3a0fca",
+      "publication_id": "earthsky",
+      "title": "Latest sunrises late December and early January",
+      "url": "https://earthsky.org/tonight/latest-sunrises-for-midnorthern-latitudes-in-early-january",
+      "published_at": "2026-12-30T03:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "10aee73cceaad6e4",
+      "publication_id": "agencia-sinc",
+      "title": "Los procesos naturales que amortiguan el impacto humano en el planeta empiezan a fallar",
+      "url": "https://www.agenciasinc.es/Noticias/los-procesos-naturales-que-amortiguan-el-impacto-humano-en-el-planeta-empiezan-a-fallar",
+      "published_at": "2026-12-30T03:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "67b1ff310161be14",
+      "publication_id": "mongabay",
+      "title": "Endangered Malayan tapirs fall through the cracks in Indonesia’s conservation planning",
+      "url": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning",
+      "published_at": "2026-12-30T02:43:35-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "d443cc4cb6e2ea0d",
+      "publication_id": "world-history-encyclopedia",
+      "title": "In Asian Waters: Oceanic Worlds from Yemen to Yokohama",
+      "url": "https://www.worldhistory.org/review/568/in-asian-waters-oceanic-worlds-from-yemen-to-yokoh",
+      "published_at": "2026-12-30T02:00:02-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "4d747ca1807e7ee1",
+      "publication_id": "yale-environment-360",
+      "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+      "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+      "published_at": "2026-12-30T02:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "541de518d05ae94a",
+      "publication_id": "earthsky",
+      "title": "Top 10 favorite EarthSky videos from 2026: Watch them here!",
+      "url": "https://earthsky.org/astronomy-essentials/top-10-favorite-earthsky-videos-2026",
+      "published_at": "2026-12-30T02:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "2dbb3591c8b9b8ce",
+      "publication_id": "archdaily",
+      "title": "Building in the Countryside: Four Approaches to Rural Architecture in 2026",
+      "url": "https://www.archdaily.com/1190605/building-in-the-countryside-four-approaches-to-rural-architecture-in-2026",
+      "published_at": "2026-12-30T01:30:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "55025e06e62b232a",
+      "publication_id": "jot-down",
+      "title": "Raúl Magallón: «La publicidad institucional es el gran problema que hay en nuestro país»",
+      "url": "https://www.jotdown.es/2026/12/raul-magallon-entrevista",
+      "published_at": "2026-12-30T01:00:20-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "809a938994bff166",
+      "publication_id": "mongabay",
+      "title": "Polluted soils release arsenic into water at old mine site on Indigenous lands in Canada’s north",
+      "url": "https://news.mongabay.com/2026/12/polluted-soils-release-arsenic-into-water-at-old-mine-site-on-northern-canadas-indigenous-lands",
+      "published_at": "2026-12-30T01:00:18-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "30b5cf995899828d",
+      "publication_id": "letras-libres",
+      "title": "La rebelión europea contra los centros de datos",
+      "url": "https://letraslibres.com/economia/la-rebelion-europea-contra-los-centros-de-datos/30/12/2026",
+      "published_at": "2026-12-30T01:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "03a9b279c054d40b",
+      "publication_id": "archdaily",
+      "title": "Stone Veil Residence / BLANKPAGE Architects",
+      "url": "https://www.archdaily.com/1190912/stone-veil-residence-blankpage-architects",
+      "published_at": "2026-12-30T01:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "fa3d81bc070fce3e",
+      "publication_id": "agencia-sinc",
+      "title": "Aumentan las notificaciones de efectos adversos de medicamentos en Navidad",
+      "url": "https://www.agenciasinc.es/Noticias/aumentan-las-notificaciones-de-efectos-adversos-de-medicamentos-en-navidad",
+      "published_at": "2026-12-30T01:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "3f8d2d841a6a11d1",
+      "publication_id": "agencia-sinc",
+      "title": "Esta proteína aporta a los linfocitos la fuerza que necesitan para responder a infecciones",
+      "url": "https://www.agenciasinc.es/Noticias/esta-proteina-aporta-a-los-linfocitos-la-fuerza-que-necesitan-para-responder-a-infecciones",
+      "published_at": "2026-12-30T01:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "975ac2f87c7d52e3",
+      "publication_id": "archdaily",
+      "title": "From Trailer Homes to Dream Palaces: \"Copias del abandono\" Traces the Architecture of Migration Across the Mexico–U.S. Border",
+      "url": "https://www.archdaily.com/1191095/from-trailer-homes-to-dream-palaces-copias-del-abandono-traces-the-architecture-of-migration-across-the-mexico-border",
+      "published_at": "2026-12-30T00:30:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "630c29f3e61a2098",
+      "publication_id": "mongabay",
+      "title": "Why ‘storm’ is Japan’s kanji of the year",
+      "url": "https://news.mongabay.com/short-article/2026/12/why-storm-is-japans-kanji-of-the-year",
+      "published_at": "2026-12-30T00:10:55-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "ef23822d8aad36ba",
+      "publication_id": "mongabay",
+      "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+      "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada",
+      "published_at": "2026-12-30T00:10:50-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "71a7b143bb69e316",
+      "publication_id": "mongabay",
+      "title": "Unique, ancient reef off Canada’s coast threatened by fishing, climate change",
+      "url": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change",
+      "published_at": "2026-12-30T00:10:41-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "91c5cfd8cb55281e",
+      "publication_id": "mongabay",
+      "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+      "url": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep",
+      "published_at": "2026-12-30T00:10:31-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "8cabf28cad8dd699",
+      "publication_id": "jot-down",
+      "title": "Cambiar para seguir siendo",
+      "url": "https://www.jotdown.es/2026/12/cambiar-para-seguir-siendo",
+      "published_at": "2026-12-30T00:00:46-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "dd62c21a47afd8d3",
+      "publication_id": "mongabay",
+      "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
+      "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land",
+      "published_at": "2026-12-30T00:00:07-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "0630d8feea979ac7",
+      "publication_id": "the-hechinger-report",
+      "title": "Head Start faces Trump administration overhaul",
+      "url": "https://hechingerreport.org/head-start-faces-trump-administration-overhaul",
+      "published_at": "2026-12-30T00:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "28cc2463723774c4",
+      "publication_id": "el-orden-mundial",
+      "title": "De Cuba a Corea del Norte: los regímenes autoritarios más viejos del mundo",
+      "url": "https://elordenmundial.com/regimenes-autoritarios-viejos-mundo",
+      "published_at": "2026-12-30T00:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "3b27f7d3c64df004",
+      "publication_id": "archdaily",
+      "title": "EOS Hotel / Not a Number Architects + Yellow Lab + Pavlidou Architects",
+      "url": "https://www.archdaily.com/1190311/eos-hotel-not-a-number-architects-plus-yellow-lab-plus-pavlidou-architects",
+      "published_at": "2026-12-30T00:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "04ca677b04371eb0",
+      "publication_id": "mongabay",
+      "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
+      "url": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say",
+      "published_at": "2026-12-29T23:32:17-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "3ede01f28871798c",
+      "publication_id": "archdaily",
+      "title": "The World's 25 Tallest Buildings Currently Under Construction",
+      "url": "https://www.archdaily.com/980296/the-worlds-25-tallest-buildings-currently-under-construction",
+      "published_at": "2026-12-29T23:30:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "6662b9257de4aff7",
+      "publication_id": "mongabay",
+      "title": "An Australian lizard finds allies in Indigenous rangers",
+      "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers",
+      "published_at": "2026-12-29T22:59:45-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "f0616bde3f3ea451",
+      "publication_id": "mongabay",
+      "title": "Giving our journalism a life beyond publication",
+      "url": "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication",
+      "published_at": "2026-12-29T22:28:04-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "843852ba675149b0",
+      "publication_id": "mongabay",
+      "title": "EU antideforestation law goes into effect — finally",
+      "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally",
+      "published_at": "2026-12-29T22:12:21-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "701f0b619517cc0f",
+      "publication_id": "archdaily",
+      "title": "Stairs, Ramps, and Rooftops: How Buildings Get People Moving",
+      "url": "https://www.archdaily.com/1190672/stairs-ramps-and-rooftops-how-buildings-get-people-moving",
+      "published_at": "2026-12-29T22:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "222a6b234516accb",
+      "publication_id": "universe-today",
+      "title": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
+      "url": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+      "published_at": "2026-12-29T21:13:58-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "723f204337742085",
+      "publication_id": "archdaily",
+      "title": "Project Residence 1916 / Minimalist Architecture & Design Studio",
+      "url": "https://www.archdaily.com/1190733/project-residence-1916-minimalist-architecture-and-design-studio",
+      "published_at": "2026-12-29T21:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "f7e41a5676fe3c2a",
+      "publication_id": "archdaily",
+      "title": "Yu-Cheng Sheltered Workshop Campus / JJP Architects & Planners",
+      "url": "https://www.archdaily.com/1190699/yu-cheng-sheltered-workshop-campus-jjp-architects-and-planners",
+      "published_at": "2026-12-29T20:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "374b25bc787a2f8f",
+      "publication_id": "mongabay",
+      "title": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
+      "url": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns",
+      "published_at": "2026-12-29T19:01:23-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "ce4143a5a70e4477",
+      "publication_id": "archdaily",
+      "title": "CUHK Art Museum Gallery Renovation / Canalside Studio",
+      "url": "https://www.archdaily.com/1191058/cuhk-art-museum-gallery-renovation-canalside-studio",
+      "published_at": "2026-12-29T18:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "d0115c9d16dc7b9a",
+      "publication_id": "just-security",
+      "title": "The Irrelevant 1962 Cuba Resolution",
+      "url": "https://www.justsecurity.org/180800/the-irrelevant-1962-cuba-resolution",
+      "published_at": "2026-12-29T17:59:47-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "4f597efca5a3cd92",
+      "publication_id": "ieee-spectrum",
+      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "published_at": "2026-12-29T17:09:36-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "0b75dd0720cc7bcd",
+      "publication_id": "hyperallergic",
+      "title": "A Year of New York Art",
+      "url": "https://hyperallergic.com/a-year-of-new-york-art",
+      "published_at": "2026-12-29T16:56:20-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "994bbb808839f181",
+      "publication_id": "hyperallergic",
+      "title": "Artists React to Trump’s Airstrikes on Cuba",
+      "url": "https://hyperallergic.com/artists-react-to-trumps-airstrikes-on-cuba",
+      "published_at": "2026-12-29T16:41:45-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "a115aa18e9862b13",
+      "publication_id": "hyperallergic",
+      "title": "The Living History of African Masquerades",
+      "url": "https://hyperallergic.com/the-living-history-of-african-masquerades",
+      "published_at": "2026-12-29T16:29:52-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "7d590dd0e0c7fe38",
+      "publication_id": "universe-today",
+      "title": "Gravity Shapes Seafloor Volcanoes on Ocean Worlds",
+      "url": "https://www.universetoday.com/articles/gravity-shapes-seafloor-volcanoes-on-ocean-worlds",
+      "published_at": "2026-12-29T15:46:38-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "bef8adf1c89bf647",
+      "publication_id": "universe-today",
+      "title": "JWST Spies More of the Earliest Stars in the Universe",
+      "url": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+      "published_at": "2026-12-29T14:38:59-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "6c323b78b6c1f220",
+      "publication_id": "letras-libres",
+      "title": "La búsqueda o el querer",
+      "url": "https://letraslibres.com/revista/la-busqueda-o-el-querer/29/12/2026",
+      "published_at": "2026-12-29T14:18:28-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "3ef86d1391df055d",
+      "publication_id": "hyperallergic",
+      "title": "South Carolina Museum Returns Four Vessels to David Drake’s Descendants",
+      "url": "https://hyperallergic.com/south-carolina-museum-returns-four-vessels-to-david-drakes-descendants",
+      "published_at": "2026-12-29T14:18:26-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "71a38e42fc1ee308",
+      "publication_id": "ctxt",
+      "title": "Defender Cuba es defendernos a nosotras mismas",
+      "url": "https://ctxt.es/es/20261201/Firmas/56123/Editorial-Cuba-Trump-imperialismo.htm",
+      "published_at": "2026-12-29T14:16:49-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "d9538364274443cd",
+      "publication_id": "neuroscience-news",
+      "title": "AI Models Reveal Visual Bias Roots of Facial Recognition",
+      "url": "https://neurosciencenews.com/ai-ore-vision-facial-recognition-32522",
+      "published_at": "2026-12-29T14:14:43-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "a46a243aa86aed9b",
+      "publication_id": "neuroscience-news",
+      "title": "Disrupted Immune Cell Clock May Drive Dry AMD",
+      "url": "https://neurosciencenews.com/bmal1-immune-amd-vision-32521",
+      "published_at": "2026-12-29T14:02:48-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "eaf75f5de81dd736",
+      "publication_id": "neuroscience-news",
+      "title": "AI Framework Maps Brain Diversity in Depression",
+      "url": "https://neurosciencenews.com/ai-framework-depression-mri-32520",
+      "published_at": "2026-12-29T13:50:13-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "5953ce73c569f05c",
+      "publication_id": "the-diplomat",
+      "title": "What AI Competition? China and the US Are Running Different Races.",
+      "url": "https://thediplomat.com/2026/12/what-ai-competition-china-and-the-us-are-running-different-races",
+      "published_at": "2026-12-29T13:40:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "ce41461e6361596d",
+      "publication_id": "ieee-spectrum",
+      "title": "Teen Mentors Open the Door to STEM Research",
+      "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+      "published_at": "2026-12-29T13:00:03-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "858ab95fd52e6c83",
+      "publication_id": "nautilus",
+      "title": "A Tiny Gender-Bending Worm Proves Even Stranger Than Expected",
+      "url": "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069",
+      "published_at": "2026-12-29T13:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "2f6df7864f183718",
+      "publication_id": "archdaily",
+      "title": "Teodoro García I / Estudio PB.",
+      "url": "https://www.archdaily.com/1191087/teodoro-garcia-i-estudio-pb",
+      "published_at": "2026-12-29T13:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
     {
       "id": "19c4c86b742b3dfc",
       "publication_id": "war-on-the-rocks",
@@ -9,6 +817,14 @@
       "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate",
       "published_at": "2026-12-29T12:30:15-06:00",
       "detected_on": "2026-12-29"
+    },
+    {
+      "id": "6cc5867121d925d0",
+      "publication_id": "the-diplomat",
+      "title": "3 Central Asian Cities Hit Top 10 for Pollution Amid Winter Energy Strain",
+      "url": "https://thediplomat.com/2026/12/3-central-asian-cities-hit-top-10-for-pollution-amid-winter-energy-strain",
+      "published_at": "2026-12-29T11:59:00-06:00",
+      "detected_on": "2026-12-30"
     },
     {
       "id": "e8350aab6da5341b",
@@ -51,12 +867,44 @@
       "detected_on": "2026-12-29"
     },
     {
+      "id": "1c8a3b594780fdb2",
+      "publication_id": "archdaily",
+      "title": "RR House / Fernandes Atem Arquitetos",
+      "url": "https://www.archdaily.com/1191021/rr-house-fernandes-atem-arquitetos",
+      "published_at": "2026-12-29T11:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "67673b2e9513bbe7",
+      "publication_id": "greater-good-magazine",
+      "title": "The Best Greater Good Articles of 2026",
+      "url": "https://greatergood.berkeley.edu/article/item/the_best_greater_good_articles_of_2026",
+      "published_at": "2026-12-29T10:46:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
       "id": "22fd1c61077f73b5",
       "publication_id": "mongabay",
       "title": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
       "url": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods",
       "published_at": "2026-12-29T10:44:17-06:00",
       "detected_on": "2026-12-29"
+    },
+    {
+      "id": "1ea323ec325335c7",
+      "publication_id": "the-diplomat",
+      "title": "Bangladesh Returns to the Brink",
+      "url": "https://thediplomat.com/2026/12/bangladesh-returns-to-the-brink",
+      "published_at": "2026-12-29T10:40:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "3509ff94690c96d5",
+      "publication_id": "the-diplomat",
+      "title": "Mongolia’s Relations With Russia and China",
+      "url": "https://thediplomat.com/2026/12/mongolias-relations-with-russia-and-china",
+      "published_at": "2026-12-29T10:01:00-06:00",
+      "detected_on": "2026-12-30"
     },
     {
       "id": "3bbeaec603319495",
@@ -107,6 +955,14 @@
       "detected_on": "2026-12-29"
     },
     {
+      "id": "d21b98facdc7e605",
+      "publication_id": "the-diplomat",
+      "title": "The Taliban’s Systematic Erasure of Afghanistan’s Minorities",
+      "url": "https://thediplomat.com/2026/12/the-talibans-systematic-erasure-of-afghanistans-minorities",
+      "published_at": "2026-12-29T09:32:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
       "id": "b5e39c001273bead",
       "publication_id": "chemical-and-engineering-news",
       "title": "Entire Springer Nature catalog offline after ‘cybersecurity incident’",
@@ -121,6 +977,14 @@
       "url": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine",
       "published_at": "2026-12-29T09:15:12-06:00",
       "detected_on": "2026-12-29"
+    },
+    {
+      "id": "33b4bdfe5561be00",
+      "publication_id": "the-diplomat",
+      "title": "Can Japan’s New Security Strategy Keep the Lights On?",
+      "url": "https://thediplomat.com/2026/12/can-japans-new-security-strategy-keep-the-lights-on",
+      "published_at": "2026-12-29T09:11:00-06:00",
+      "detected_on": "2026-12-30"
     },
     {
       "id": "4a06a9bc496ff2f6",
@@ -147,12 +1011,28 @@
       "detected_on": "2026-12-29"
     },
     {
+      "id": "fc1203e024cbcd7e",
+      "publication_id": "archdaily",
+      "title": "Intervention in the Palace of the Dukes of San Carlos / Bulnes + Elliott Arquitectos",
+      "url": "https://www.archdaily.com/1191081/intervention-in-the-palace-of-the-dukes-of-san-carlos-bulnes-plus-elliott-arquitectos",
+      "published_at": "2026-12-29T09:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
       "id": "8d6175243d6dd20f",
       "publication_id": "foreign-policy-in-focus",
       "title": "Cuba, Epstein, and the Voters",
       "url": "https://fpif.org/cuba-epstein-and-the-voters",
       "published_at": "2026-12-29T08:52:48-06:00",
       "detected_on": "2026-12-29"
+    },
+    {
+      "id": "2510cb08e053fdd1",
+      "publication_id": "the-diplomat",
+      "title": "Who Should Bear the Risk of Luzon’s Freight Railway?",
+      "url": "https://thediplomat.com/2026/12/who-should-bear-the-risk-of-luzons-freight-railway",
+      "published_at": "2026-12-29T08:49:00-06:00",
+      "detected_on": "2026-12-30"
     },
     {
       "id": "f603e25329b6eafb",
@@ -179,6 +1059,14 @@
       "detected_on": "2026-12-29"
     },
     {
+      "id": "ae226a77c93b755a",
+      "publication_id": "the-diplomat",
+      "title": "What to Watch Out For in Central Asia in 2027",
+      "url": "https://thediplomat.com/2026/12/what-to-watch-out-for-in-central-asia-in-2027",
+      "published_at": "2026-12-29T08:25:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
       "id": "5cd90491627dd5ce",
       "publication_id": "ctxt",
       "title": "Más de 5.700 personas perdieron la vida intentando llegar a España en 2026",
@@ -195,6 +1083,14 @@
       "detected_on": "2026-12-29"
     },
     {
+      "id": "1ee5b3c41077bb2d",
+      "publication_id": "the-diplomat",
+      "title": "Why China’s Aircraft Carrier Sailed Through the Philippines – Twice",
+      "url": "https://thediplomat.com/2026/12/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice",
+      "published_at": "2026-12-29T08:02:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
       "id": "cdd2ea3dd4f3b77f",
       "publication_id": "scotusblog",
       "title": "Trump administration brings battle over homelessness funding to SCOTUS",
@@ -209,6 +1105,14 @@
       "url": "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
       "published_at": "2026-12-29T07:39:01-06:00",
       "detected_on": "2026-12-29"
+    },
+    {
+      "id": "23fb19d403506b06",
+      "publication_id": "the-diplomat",
+      "title": "As Nepal Updated Its Flood Death Toll, Tibet’s Figures Remained Unchanged",
+      "url": "https://thediplomat.com/2026/12/as-nepal-updated-its-flood-death-toll-tibets-figures-remained-unchanged",
+      "published_at": "2026-12-29T07:37:00-06:00",
+      "detected_on": "2026-12-30"
     },
     {
       "id": "25fdbf5714045a73",
@@ -273,6 +1177,14 @@
       "url": "https://www.project-syndicate.org/commentary/possible-sheikh-hasina-reurn-bangladesh-political-turmoil-by-brahma-chellaney-2026-12",
       "published_at": "2026-12-29T06:25:19-06:00",
       "detected_on": "2026-12-29"
+    },
+    {
+      "id": "b7c95ed6bf7b7c44",
+      "publication_id": "the-diplomat",
+      "title": "Pakistan in 2026: Setbacks at Home, Gains Abroad",
+      "url": "https://thediplomat.com/2026/12/pakistan-in-2026-turmoil-at-home-gains-abroad",
+      "published_at": "2026-12-29T06:25:00-06:00",
+      "detected_on": "2026-12-30"
     },
     {
       "id": "07072a8eaf761d8f",
@@ -491,6 +1403,14 @@
       "detected_on": "2026-12-29"
     },
     {
+      "id": "f0a76e5c570a341b",
+      "publication_id": "el-orden-mundial",
+      "title": "Trump no se detendrá con Cuba: aspira a repetir el modelo Venezuela",
+      "url": "https://elordenmundial.com/estados-unidos-ataque-cuba-trump-regimen",
+      "published_at": "2026-12-29T02:00:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
       "id": "61fa99142b8fe2af",
       "publication_id": "open-culture",
       "title": "What Happened to the Seven Wonders of the Ancient World — and What They Looked Like During Their Glory Days",
@@ -577,6 +1497,22 @@
       "url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes",
       "published_at": "2026-12-29T00:00:00-06:00",
       "detected_on": "2026-12-29"
+    },
+    {
+      "id": "77f95d3fdd8680cb",
+      "publication_id": "the-diplomat",
+      "title": "Trump Is Taking the ‘Indo’ Out of the Indo-Pacific",
+      "url": "https://thediplomat.com/2026/12/trump-is-taking-the-indo-out-of-the-indo-pacific",
+      "published_at": "2026-12-28T23:52:00-06:00",
+      "detected_on": "2026-12-30"
+    },
+    {
+      "id": "9ed6b4e3b5ff81b1",
+      "publication_id": "the-diplomat",
+      "title": "India’s Fighter Aircraft Redux",
+      "url": "https://thediplomat.com/2026/12/indias-fighter-aircraft-redux",
+      "published_at": "2026-12-28T23:39:00-06:00",
+      "detected_on": "2026-12-30"
     },
     {
       "id": "196c7aaddb557c85",
