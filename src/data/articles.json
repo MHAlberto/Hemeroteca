@@ -1,7 +1,607 @@
 {
-  "updated_at": "2026-12-31T12:52:06-06:00",
-  "count": 1890,
+  "updated_at": "2027-01-01T12:54:42-06:00",
+  "count": 1974,
   "articles": [
+    {
+      "id": "be4304a74c4170b4",
+      "publication_id": "the-diplomat",
+      "title": "A Page in the History Book Kazakhstan Would Have Us Forget",
+      "url": "https://thediplomat.com/2027/01/a-page-in-the-history-book-kazakhstan-would-have-us-forget",
+      "published_at": "2027-01-01T12:32:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "44d035ca16618119",
+      "publication_id": "open-culture",
+      "title": "Carl Sagan’s “Cosmic Calendar” Packs the History of the Universe into One Year: New Year’s Day Begins with the Big Bang",
+      "url": "https://www.openculture.com/2027/01/carl-sagans-cosmic-calendar-packs-the-history-of-the-universe-into-one-year.html",
+      "published_at": "2027-01-01T12:02:09-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "8b196c8cc48fc640",
+      "publication_id": "hyperallergic",
+      "title": "The Inconvenient Truths About British Landscape",
+      "url": "https://hyperallergic.com/the-inconvenient-truths-about-british-landscape",
+      "published_at": "2027-01-01T11:30:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "117f97e8fd33c46e",
+      "publication_id": "hyperallergic",
+      "title": "Opportunities in January 2027",
+      "url": "https://hyperallergic.com/opportunities-in-january-2027",
+      "published_at": "2027-01-01T11:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "4265167767f9a2b8",
+      "publication_id": "hyperallergic",
+      "title": "No Machine Could Build St. Peter’s Basilica",
+      "url": "https://hyperallergic.com/no-machine-could-build-st-peters-basilica",
+      "published_at": "2027-01-01T10:30:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "86fcaacc3517c6f7",
+      "publication_id": "hyperallergic",
+      "title": "After Artists’ Investigation, Turkey Reopens Decades-Old Case of Murdered Journalist",
+      "url": "https://hyperallergic.com/after-artists-investigation-turkey-reopens-decades-old-case-of-murdered-journalist",
+      "published_at": "2027-01-01T10:15:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "1134477e54a99d84",
+      "publication_id": "hyperallergic",
+      "title": "Citing Care for Human Remains, Three UK Museums Remove Mummies From View",
+      "url": "https://hyperallergic.com/citing-care-for-human-remains-three-uk-museums-remove-mummies-from-view",
+      "published_at": "2027-01-01T10:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "aa2904eee5ea3032",
+      "publication_id": "universe-today",
+      "title": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
+      "url": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+      "published_at": "2027-01-01T09:49:15-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "0c1a3283af554014",
+      "publication_id": "hyperallergic",
+      "title": "The Best of 2026",
+      "url": "https://hyperallergic.com/the-best-of-2026",
+      "published_at": "2027-01-01T09:31:30-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "89375df027ae0077",
+      "publication_id": "nautilus",
+      "title": "Five Theories for When Babies First Become Aware",
+      "url": "https://nautil.us/five-theories-for-when-babies-first-become-aware-1288117",
+      "published_at": "2027-01-01T09:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "63fd9f8588b2de63",
+      "publication_id": "jstor-daily",
+      "title": "The Entangled World of Mangroves",
+      "url": "https://daily.jstor.org/the-entangled-world-of-mangroves",
+      "published_at": "2027-01-01T08:44:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "74579fb61c6b0dc2",
+      "publication_id": "hyperallergic",
+      "title": "The Orwellian Ironies Behind a Censored Mural in Upstate New York",
+      "url": "https://hyperallergic.com/the-orwellian-ironies-behind-a-censored-mural-in-upstate-new-york",
+      "published_at": "2027-01-01T08:30:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "c0c0853b7b33dfd3",
+      "publication_id": "foreign-policy-in-focus",
+      "title": "Sudan’s War Reaches the Refugees Who Fled Ethiopia",
+      "url": "https://fpif.org/sudans-war-reaches-the-refugees-who-fled-ethiopia",
+      "published_at": "2027-01-01T08:28:29-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "b185a2d7c08772c5",
+      "publication_id": "longreads",
+      "title": "Searching for Mr England",
+      "url": "https://longreads.com/2027/01/01/male-pageant-england",
+      "published_at": "2027-01-01T08:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "96dfa5a59e27bc36",
+      "publication_id": "hyperallergic",
+      "title": "Life According to Chris Ware",
+      "url": "https://hyperallergic.com/life-according-to-chris-ware",
+      "published_at": "2027-01-01T08:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "e759395e0d40ff61",
+      "publication_id": "nautilus",
+      "title": "Tour the World with the Winners of the International Landscape Photographer of the Year Competition",
+      "url": "https://nautil.us/tour-the-world-with-the-winners-of-the-international-landscape-photographer-of-the-year-competition-1288099",
+      "published_at": "2027-01-01T07:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "dd6d0a60d897b584",
+      "publication_id": "hyperallergic",
+      "title": "A View From the Easel: Maddy Inez",
+      "url": "https://hyperallergic.com/a-view-from-the-easel-maddy-inez",
+      "published_at": "2027-01-01T07:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "70f3ae1152e9ee3f",
+      "publication_id": "archdaily",
+      "title": "House of Verdizela / Estúdio AMATAM",
+      "url": "https://www.archdaily.com/1035903/house-of-verdizela-estudio-amatam",
+      "published_at": "2027-01-01T07:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "7762cbbb030adb73",
+      "publication_id": "archdaily",
+      "title": "NAU House / MUKA Arquitectura",
+      "url": "https://www.archdaily.com/996175/nau-house-muka-arquitectura",
+      "published_at": "2027-01-01T06:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "b898fea26ac3581f",
+      "publication_id": "greater-good-magazine",
+      "title": "Your Happiness Calendar for January 2027",
+      "url": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_january_2027",
+      "published_at": "2027-01-01T05:37:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "6db7aec17b5f4663",
+      "publication_id": "mongabay",
+      "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
+      "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river",
+      "published_at": "2027-01-01T05:36:03-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "3a987e56818c4b08",
+      "publication_id": "cuaderno-de-cultura-cientifica",
+      "title": "Remolinos que ayudan a entender las interacciones superficie-atmósfera de Marte",
+      "url": "https://culturacientifica.com/2027/01/01/remolinos-interacciones-superficie-atmosfera-marte",
+      "published_at": "2027-01-01T05:00:21-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "c16010fe4b925ebd",
+      "publication_id": "hyperallergic",
+      "title": "Happy Public Domain Day",
+      "url": "https://hyperallergic.com/happy-public-domain-day-2",
+      "published_at": "2027-01-01T05:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "670af00508c5d1a5",
+      "publication_id": "mit-technology-review",
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good",
+      "published_at": "2027-01-01T04:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "827ad1592cdadd34",
+      "publication_id": "longreads",
+      "title": "The New Autodidacts",
+      "url": "https://longreads.com/2027/01/01/autodidacts-yale-review",
+      "published_at": "2027-01-01T04:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "7000b24d8c6d67c6",
+      "publication_id": "archdaily",
+      "title": "Lakeside Gallery Residence / Atelier Échelle",
+      "url": "https://www.archdaily.com/1027961/lakeside-gallery-residence-atelier-echelle",
+      "published_at": "2027-01-01T04:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "8a8499949de27932",
+      "publication_id": "war-on-the-rocks",
+      "title": "Old Advice on Technology for a New Year",
+      "url": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year",
+      "published_at": "2027-01-01T03:00:09-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "5f500054d9bb4fb0",
+      "publication_id": "mongabay",
+      "title": "Why saving South Asia’s pangolins requires cross-border action: Interview with Priyan Perera",
+      "url": "https://news.mongabay.com/2027/01/why-saving-south-asias-pangolins-requires-cross-border-action-interview-with-priyan-perera",
+      "published_at": "2027-01-01T02:02:59-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "1d5d0a69143a7a55",
+      "publication_id": "mongabay",
+      "title": "Eight-year-old Miss Little Environment Kenya Marren Akeyo’s 2027 New Year’s Wishes",
+      "url": "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes",
+      "published_at": "2027-01-01T02:00:59-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "9c7467d3793c9e1e",
+      "publication_id": "world-history-encyclopedia",
+      "title": "Catholic Pirates and Greek Merchants: A Maritime History of the Mediterranean",
+      "url": "https://www.worldhistory.org/review/575/catholic-pirates-and-greek-merchants-a-maritime-hi",
+      "published_at": "2027-01-01T02:00:08-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "b2e0032c073a0187",
+      "publication_id": "la-vie-des-idees",
+      "title": "Derrière l'utopie technologique",
+      "url": "https://laviedesidees.fr/Derriere-l-utopie-technologique",
+      "published_at": "2027-01-01T02:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "0944e032b6fa34aa",
+      "publication_id": "mongabay",
+      "title": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
+      "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026",
+      "published_at": "2027-01-01T01:50:59-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "a173d238196cf266",
+      "publication_id": "archdaily",
+      "title": "Beyond the Lines: 11 Tennis Projects from Clubhouses to Stadiums",
+      "url": "https://www.archdaily.com/1189888/beyond-the-lines-11-tennis-projects-from-clubhouses-to-stadiums",
+      "published_at": "2027-01-01T01:30:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "9bdd6ce2fb9cc6d1",
+      "publication_id": "the-public-domain-review",
+      "title": "Happy Public Domain Day 2027!",
+      "url": "https://publicdomainreview.org/blog/2027/01/public-domain-day-2027",
+      "published_at": "2027-01-01T01:05:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "e9bb8ed54954c9f6",
+      "publication_id": "nexos",
+      "title": "Camdelafu",
+      "url": "https://www.nexos.com.mx/camdelafu",
+      "published_at": "2027-01-01T01:01:05-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "ef112541e167c490",
+      "publication_id": "jot-down",
+      "title": "La monja que Diderot tuvo que matar",
+      "url": "https://www.jotdown.es/2027/01/diderot-monja",
+      "published_at": "2027-01-01T01:00:50-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "1b8888ab3b1f6bbb",
+      "publication_id": "fronterad",
+      "title": "Un amor cualquiera (Jane Smiley) y Bertrand Russell",
+      "url": "https://www.fronterad.com/un-amor-cualquiera-jane-smiley-y-bertrand-russell",
+      "published_at": "2027-01-01T01:00:06-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "180f9eb86e6daa28",
+      "publication_id": "archdaily",
+      "title": "Circle Club / Studionomad",
+      "url": "https://www.archdaily.com/1190910/circle-club-studionomad",
+      "published_at": "2027-01-01T01:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "121fe680965adc94",
+      "publication_id": "mongabay",
+      "title": "From tulips to giant water lilies: four stories of threatened plants from 2026",
+      "url": "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026",
+      "published_at": "2027-01-01T00:41:31-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "e2467a0c4bf6a0ca",
+      "publication_id": "archdaily",
+      "title": "CCA's Exhibition Exploring Álvaro Siza's Approach to City-Making on View Until February 2027",
+      "url": "https://www.archdaily.com/1182366/cca-presents-new-exhibition-exploring-alvaro-sizas-approach-to-city-making",
+      "published_at": "2027-01-01T00:30:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "b14f9ddc817c4783",
+      "publication_id": "nexos",
+      "title": "La Odisea de Nolan",
+      "url": "https://www.nexos.com.mx/la-odisea-de-nolan",
+      "published_at": "2027-01-01T00:01:57-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "ad9fd36f5aabf905",
+      "publication_id": "nexos",
+      "title": "Popular entre la tropa: Salvador Novo como Adela",
+      "url": "https://www.nexos.com.mx/popular-entre-la-tropa-salvador-novo-como-adela",
+      "published_at": "2027-01-01T00:01:55-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "654a8b168e2bd9a3",
+      "publication_id": "nexos",
+      "title": "Magú",
+      "url": "https://www.nexos.com.mx/magu-2",
+      "published_at": "2027-01-01T00:01:53-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "01ba7dc8af846608",
+      "publication_id": "nexos",
+      "title": "Volcanes nevados",
+      "url": "https://www.nexos.com.mx/volcanes-nevados",
+      "published_at": "2027-01-01T00:01:52-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "2dfc4e02f9fd540e",
+      "publication_id": "nexos",
+      "title": "Elena Ospina",
+      "url": "https://www.nexos.com.mx/elena-ospina",
+      "published_at": "2027-01-01T00:01:51-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "a9979db44901a880",
+      "publication_id": "nexos",
+      "title": "Elena Ospina",
+      "url": "https://www.nexos.com.mx/elena-ospina-4",
+      "published_at": "2027-01-01T00:01:50-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "a2e52737b6a1b4fe",
+      "publication_id": "nexos",
+      "title": "Boligán",
+      "url": "https://www.nexos.com.mx/boligan-3",
+      "published_at": "2027-01-01T00:01:46-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "cb603b4b38a5f169",
+      "publication_id": "nexos",
+      "title": "Solís",
+      "url": "https://www.nexos.com.mx/la-seduccion-populista",
+      "published_at": "2027-01-01T00:01:45-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "543a2abb3eefe4bf",
+      "publication_id": "nexos",
+      "title": "Moneros en su tiempo",
+      "url": "https://www.nexos.com.mx/moneros-en-su-tiempo",
+      "published_at": "2027-01-01T00:01:42-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "084931d2362b2781",
+      "publication_id": "jot-down",
+      "title": "Que conste",
+      "url": "https://www.jotdown.es/2027/01/que-conste",
+      "published_at": "2027-01-01T00:00:44-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "52ac69563af95578",
+      "publication_id": "el-orden-mundial",
+      "title": "Los conflictos que marcarán 2027",
+      "url": "https://elordenmundial.com/conflictos-2027",
+      "published_at": "2027-01-01T00:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "283f1e99ef3d46f3",
+      "publication_id": "carbon-brief",
+      "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+      "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "published_at": "2027-01-01T00:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "3f32d5afefde9cfa",
+      "publication_id": "archdaily",
+      "title": "Nuovo Cam.Polo / INOUTarchitettura",
+      "url": "https://www.archdaily.com/1190509/nuovo-caolo-inoutarchitettura",
+      "published_at": "2027-01-01T00:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "584806b1796bfc6c",
+      "publication_id": "archdaily",
+      "title": "\"Nature is an Incredible Teacher\": Jenny Sabin on the Fusion of the Digital, Biological and Physical in Louisiana Channel Interview",
+      "url": "https://www.archdaily.com/1028420/nature-is-an-incredible-teacher-jenny-sabin-on-the-fusion-of-the-digital-biological-and-physical-in-louisiana-channel-interview",
+      "published_at": "2026-12-31T23:30:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "7efcd6f68b83a2a5",
+      "publication_id": "mongabay",
+      "title": "‘What are we supposed to live on?’ Residents of Chilean town react to rare-earth mining plans",
+      "url": "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans",
+      "published_at": "2026-12-31T23:28:17-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "f394b009ff0efda6",
+      "publication_id": "hyperallergic",
+      "title": "Happy Public Domain Day from Dalí and Babar the Elephant",
+      "url": "https://hyperallergic.com/happy-public-domain-day-from-dali-and-babar-the-elephant",
+      "published_at": "2026-12-31T23:01:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "de3137eba14407f7",
+      "publication_id": "archdaily",
+      "title": "How to Frame the Landscape: Design Strategies Applied to Residences",
+      "url": "https://www.archdaily.com/1038577/how-to-frame-the-landscape-design-strategies-applied-to-residences",
+      "published_at": "2026-12-31T22:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "4774f3e029826997",
+      "publication_id": "mongabay",
+      "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+      "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos",
+      "published_at": "2026-12-31T21:03:51-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "f66301fb70b6af48",
+      "publication_id": "archdaily",
+      "title": "Dapur Naga Communal Kitchen and Dining Space / Bamboo U",
+      "url": "https://www.archdaily.com/1022886/dapur-naga-communal-kitchen-and-dining-space-bamboo-u",
+      "published_at": "2026-12-31T21:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "44332d5e2ab312c4",
+      "publication_id": "universe-today",
+      "title": "Voyager 1 Sends Science Data Again After 33-Day Blackout",
+      "url": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+      "published_at": "2026-12-31T20:09:22-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "33052f589cd81e5c",
+      "publication_id": "archdaily",
+      "title": "Bibury Building / Cho and Partners",
+      "url": "https://www.archdaily.com/1190942/bibury-building-cho-and-partners",
+      "published_at": "2026-12-31T20:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "6488894b85d81a55",
+      "publication_id": "mongabay",
+      "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+      "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees",
+      "published_at": "2026-12-31T19:56:32-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "291a7371ec78f611",
+      "publication_id": "mongabay",
+      "title": "Indonesia’s new packaging waste rules could boost reuse, but recycling remains the priority",
+      "url": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority",
+      "published_at": "2026-12-31T19:37:52-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "02d4589241fe8f2a",
+      "publication_id": "mongabay",
+      "title": "Mongabay’s most-read Australia stories of 2026",
+      "url": "https://news.mongabay.com/2027/01/mongabays-most-read-australia-stories-of-2026",
+      "published_at": "2026-12-31T18:30:06-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "2a080fdf83d136eb",
+      "publication_id": "universe-today",
+      "title": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
+      "url": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+      "published_at": "2026-12-31T18:14:58-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "2a0ac4d818343f5a",
+      "publication_id": "archdaily",
+      "title": "Gaochuang WORLD Industrial Park / gad",
+      "url": "https://www.archdaily.com/1191091/gaochuang-world-industrial-park-gad",
+      "published_at": "2026-12-31T18:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "8cc3e181d8692af8",
+      "publication_id": "the-marginalian",
+      "title": "A Spell Against Stagnation: John O’Donohue on Beginnings",
+      "url": "https://www.themarginalian.org/2026/12/31/john-odonohue-blessings-beginnings",
+      "published_at": "2026-12-31T17:50:55-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "b4168a5db5ff87e7",
+      "publication_id": "scotusblog",
+      "title": "Chief justice’s year-end report cautions against “intemperate criticism” of the judiciary",
+      "url": "https://www.scotusblog.com/2026/12/chief-justices-year-end-report-warns-against-intemperate-criticism-of-the-judiciary",
+      "published_at": "2026-12-31T17:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "52db7577d9e4edbf",
+      "publication_id": "universe-today",
+      "title": "NASA's MAGGIE Mission Enters Phase II Development",
+      "url": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+      "published_at": "2026-12-31T16:00:34-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "a15db48ca06f1723",
+      "publication_id": "war-on-the-rocks",
+      "title": "Most Read War on the Rocks Articles of 2026",
+      "url": "https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026",
+      "published_at": "2026-12-31T14:15:38-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "ac67032e6da30cd2",
+      "publication_id": "fronterad",
+      "title": "El campus, la IA y las malezas",
+      "url": "https://www.fronterad.com/el-campus-la-ia-y-las-malezas",
+      "published_at": "2026-12-31T14:11:29-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "1137630871409103",
+      "publication_id": "hyperallergic",
+      "title": "Gwangju Biennale Foundation Ousts President Over Taiwan Controversy",
+      "url": "https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy",
+      "published_at": "2026-12-31T13:49:58-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "7bd218fbfea866f0",
+      "publication_id": "daily-nous",
+      "title": "Philosophers Comment on the US Attack on Cuba",
+      "url": "https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba",
+      "published_at": "2026-12-31T13:10:02-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "89c8034727dddaab",
+      "publication_id": "ieee-spectrum",
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+      "url": "https://spectrum.ieee.org/computer-science-board-game",
+      "published_at": "2026-12-31T13:00:02-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "4319f93f7149b76d",
+      "publication_id": "archdaily",
+      "title": "CV House / WINTERI Arquitectura",
+      "url": "https://www.archdaily.com/1191133/cv-house-winteri-arquitectura",
+      "published_at": "2026-12-31T13:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
     {
       "id": "48d1d2ae90aeb5b2",
       "publication_id": "hyperallergic",
@@ -9,6 +609,30 @@
       "url": "https://hyperallergic.com/the-best-new-york-art-in-2026-happened-outside-museums-and-galleries",
       "published_at": "2026-12-31T12:41:40-06:00",
       "detected_on": "2026-12-31"
+    },
+    {
+      "id": "ee3ff119615e9a08",
+      "publication_id": "the-diplomat",
+      "title": "Don’t Be Fooled by Political Gridlock – Taiwanese Will Fight for Taiwan",
+      "url": "https://thediplomat.com/2027/01/dont-be-fooled-by-political-gridlock-taiwanese-will-fight-for-taiwan",
+      "published_at": "2026-12-31T11:45:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "159fdb648d20e7ec",
+      "publication_id": "the-diplomat",
+      "title": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir",
+      "url": "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir",
+      "published_at": "2026-12-31T11:38:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "f648555ee1afeae0",
+      "publication_id": "the-marginalian",
+      "title": "A Divination for Deeper Living: How to Bless Your Own Life for a New Year or a New Day",
+      "url": "https://www.themarginalian.org/2026/12/31/hummingbird-divination",
+      "published_at": "2026-12-31T11:27:32-06:00",
+      "detected_on": "2027-01-01"
     },
     {
       "id": "2855f14053de99cd",
@@ -27,12 +651,28 @@
       "detected_on": "2026-12-31"
     },
     {
+      "id": "4549d4e08a15df50",
+      "publication_id": "archdaily",
+      "title": "Canoa House / João Gabriel Rosa + Marinna Alves de Paula",
+      "url": "https://www.archdaily.com/1191030/canoa-house-joao-gabriel-rosa-plus-marinna-alves-de-paula",
+      "published_at": "2026-12-31T11:00:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
       "id": "0ca6b8a7b70fd8fd",
       "publication_id": "foreign-policy-in-focus",
       "title": "The AI Bubble and the Global Financial Cycle",
       "url": "https://fpif.org/the-ai-bubble-and-the-global-financial-cycle",
       "published_at": "2026-12-31T10:50:19-06:00",
       "detected_on": "2026-12-31"
+    },
+    {
+      "id": "7bf9fc2b71b6b16b",
+      "publication_id": "the-marginalian",
+      "title": "Legendary Artist Sheila Hicks, at 92, on the Secret to Creative Vitality",
+      "url": "https://www.themarginalian.org/2026/12/31/sheila-hicks",
+      "published_at": "2026-12-31T10:33:08-06:00",
+      "detected_on": "2027-01-01"
     },
     {
       "id": "21977524ac576046",
@@ -121,6 +761,14 @@
       "url": "https://astrobites.org/2026/12/31/brighter-cosmic-dawn-with-roman",
       "published_at": "2026-12-31T09:00:00-06:00",
       "detected_on": "2026-12-31"
+    },
+    {
+      "id": "88f00640cbc63ca0",
+      "publication_id": "archdaily",
+      "title": "Cardenal Building / Sol Galliano",
+      "url": "https://www.archdaily.com/1191129/cardenal-building-sol-galliano",
+      "published_at": "2026-12-31T09:00:00-06:00",
+      "detected_on": "2027-01-01"
     },
     {
       "id": "49faa78ff8c176d6",
@@ -595,6 +1243,14 @@
       "detected_on": "2026-12-31"
     },
     {
+      "id": "901a5ef18dec6f1c",
+      "publication_id": "the-diplomat",
+      "title": "Imprisoned for a Book in Vietnam",
+      "url": "https://thediplomat.com/2027/01/imprisoned-for-a-book-in-vietnam",
+      "published_at": "2026-12-30T23:28:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
       "id": "4817303c64b9e1b8",
       "publication_id": "the-diplomat",
       "title": "Can Indonesia Learn From Its Nickel Experience as It Enters the AI Era?",
@@ -793,6 +1449,22 @@
       "url": "https://www.atlasobscura.com/places/celestial-ceiling-mural",
       "published_at": "2026-12-30T15:46:00-06:00",
       "detected_on": "2026-12-31"
+    },
+    {
+      "id": "17a3deb3442c8e5d",
+      "publication_id": "atlas-obscura",
+      "title": "Mornington Crescent Tube Station in London, England",
+      "url": "https://www.atlasobscura.com/places/mornington-crescent-tube-station-2",
+      "published_at": "2026-12-30T15:46:00-06:00",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "id": "02f9d8430f84fedc",
+      "publication_id": "atlas-obscura",
+      "title": "Kinder Downfall in High Peak, England",
+      "url": "https://www.atlasobscura.com/places/kinder-downfall",
+      "published_at": "2026-12-30T15:46:00-06:00",
+      "detected_on": "2027-01-01"
     },
     {
       "id": "7e3471075485cb6c",
