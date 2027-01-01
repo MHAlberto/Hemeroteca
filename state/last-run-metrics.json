@@ -1,30 +1,30 @@
 {
-  "checked_at": "2027-01-01T09:39:44Z",
-  "last_success_at": "2027-01-01T09:39:44Z",
-  "last_content_change_at": "2027-01-01T09:39:44Z",
+  "checked_at": "2027-01-01T19:46:07Z",
+  "last_success_at": "2027-01-01T19:46:07Z",
+  "last_content_change_at": "2027-01-01T19:46:07Z",
   "sources_registered": 279,
   "sources_active": 187,
   "sources_pending": 0,
-  "sources_queried": 178,
-  "sources_skipped_frequency": 1,
+  "sources_queried": 172,
+  "sources_skipped_frequency": 7,
   "sources_skipped_rollout": 0,
   "sources_suspended": 8,
-  "http_200": 152,
-  "http_304": 26,
+  "http_200": 154,
+  "http_304": 15,
   "http_403": 0,
   "http_404": 0,
   "http_410": 0,
   "http_429": 0,
-  "network_errors": 0,
+  "network_errors": 3,
   "security_errors": 0,
   "robots_disallowed": 0,
   "circuit_open_skips": 0,
-  "articles_new": 898,
-  "articles_duplicate": 1797,
-  "bytes_downloaded": 8398385,
-  "robots_fetches": 158,
-  "duration_seconds": 90.33,
-  "avg_ms_per_source": 827.5,
+  "articles_new": 1281,
+  "articles_duplicate": 1440,
+  "bytes_downloaded": 8767707,
+  "robots_fetches": 0,
+  "duration_seconds": 70.84,
+  "avg_ms_per_source": 1253.5,
   "deploy_needed": true,
   "top_domains": {
     "bbc": {
@@ -32,96 +32,96 @@
       "http_200": 7,
       "http_304": 0,
       "errors": 0,
-      "bytes": 36708,
-      "total_ms": 60142
+      "bytes": 37299,
+      "total_ms": 60692
     },
     "theguardian": {
       "queries": 4,
       "http_200": 4,
       "http_304": 0,
       "errors": 0,
-      "bytes": 81218,
-      "total_ms": 16453
+      "bytes": 78369,
+      "total_ms": 14691
     },
     "nytimes": {
       "queries": 3,
       "http_200": 3,
       "http_304": 0,
       "errors": 0,
-      "bytes": 39123,
-      "total_ms": 7373
+      "bytes": 39838,
+      "total_ms": 8035
     },
     "condenast": {
       "queries": 2,
-      "http_200": 1,
-      "http_304": 1,
+      "http_200": 2,
+      "http_304": 0,
       "errors": 0,
-      "bytes": 10913,
-      "total_ms": 135
+      "bytes": 90215,
+      "total_ms": 856
     },
     "dw": {
       "queries": 2,
       "http_200": 2,
       "http_304": 0,
       "errors": 0,
-      "bytes": 26725,
-      "total_ms": 3707
+      "bytes": 27285,
+      "total_ms": 3340
     },
     "euronews": {
       "queries": 2,
       "http_200": 2,
       "http_304": 0,
       "errors": 0,
-      "bytes": 21506,
-      "total_ms": 3042
+      "bytes": 20837,
+      "total_ms": 2883
     },
     "feedburner.com": {
       "queries": 2,
       "http_200": 2,
       "http_304": 0,
       "errors": 0,
-      "bytes": 86238,
-      "total_ms": 1748
+      "bytes": 83694,
+      "total_ms": 1767
     },
     "oem": {
       "queries": 2,
       "http_200": 2,
       "http_304": 0,
       "errors": 0,
-      "bytes": 32236,
-      "total_ms": 3943
+      "bytes": 31814,
+      "total_ms": 3172
     },
     "14ymedio.com": {
       "queries": 1,
       "http_200": 1,
       "http_304": 0,
       "errors": 0,
-      "bytes": 44830,
-      "total_ms": 67
+      "bytes": 44945,
+      "total_ms": 34
     },
     "404media.co": {
       "queries": 1,
-      "http_200": 0,
-      "http_304": 1,
+      "http_200": 1,
+      "http_304": 0,
       "errors": 0,
-      "bytes": 0,
-      "total_ms": 25
+      "bytes": 36490,
+      "total_ms": 109
     },
     "aa.com.tr": {
       "queries": 1,
       "http_200": 1,
       "http_304": 0,
       "errors": 0,
-      "bytes": 19949,
-      "total_ms": 161
+      "bytes": 19739,
+      "total_ms": 1351
     },
     "abc.es": {
       "queries": 1,
       "http_200": 1,
       "http_304": 0,
       "errors": 0,
-      "bytes": 45581,
-      "total_ms": 29
+      "bytes": 56083,
+      "total_ms": 138
     },
     "abc.net.au": {
       "queries": 1,
@@ -129,47 +129,39 @@
       "http_304": 0,
       "errors": 0,
       "bytes": 9011,
-      "total_ms": 240
+      "total_ms": 373
     },
     "africanarguments.org": {
       "queries": 1,
-      "http_200": 0,
-      "http_304": 1,
+      "http_200": 1,
+      "http_304": 0,
       "errors": 0,
-      "bytes": 0,
-      "total_ms": 271
+      "bytes": 51981,
+      "total_ms": 301
     },
     "africanews.com": {
       "queries": 1,
       "http_200": 1,
       "http_304": 0,
       "errors": 0,
-      "bytes": 49243,
-      "total_ms": 36
-    },
-    "al-monitor.com": {
-      "queries": 1,
-      "http_200": 1,
-      "http_304": 0,
-      "errors": 0,
-      "bytes": 19157,
-      "total_ms": 105
+      "bytes": 49360,
+      "total_ms": 92
     },
     "aljazeera.com": {
       "queries": 1,
       "http_200": 1,
       "http_304": 0,
       "errors": 0,
-      "bytes": 4174,
-      "total_ms": 43
+      "bytes": 3998,
+      "total_ms": 647
     },
     "allafrica.com": {
       "queries": 1,
       "http_200": 1,
       "http_304": 0,
       "errors": 0,
-      "bytes": 6367,
-      "total_ms": 3444
+      "bytes": 6480,
+      "total_ms": 491
     },
     "amnesty.org": {
       "queries": 1,
@@ -177,15 +169,23 @@
       "http_304": 1,
       "errors": 0,
       "bytes": 0,
-      "total_ms": 195
+      "total_ms": 305
     },
     "asiatimes.com": {
+      "queries": 1,
+      "http_200": 0,
+      "http_304": 1,
+      "errors": 0,
+      "bytes": 0,
+      "total_ms": 700
+    },
+    "bangkokpost.com": {
       "queries": 1,
       "http_200": 1,
       "http_304": 0,
       "errors": 0,
-      "bytes": 10126,
-      "total_ms": 22
+      "bytes": 2081,
+      "total_ms": 1529
     }
   }
 }
