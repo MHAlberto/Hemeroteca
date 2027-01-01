@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:48:38Z",
+  "updated_at": "2027-01-01T01:23:49Z",
   "ttl_hours": 24,
   "origins": {
     "https://africanarguments.org": {
@@ -1276,8 +1276,8 @@
       "http_status": 200,
       "crawl_delay": null,
       "raw_text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.quantamagazine.org/sitemap.xml\n\n",
-      "fetched_at": "2026-12-30T09:16:25Z",
-      "expires_at": "2026-12-31T09:16:25Z",
+      "fetched_at": "2027-01-01T01:23:25Z",
+      "expires_at": "2027-01-02T01:23:25Z",
       "reason": null
     },
     "https://www.rappler.com": {
