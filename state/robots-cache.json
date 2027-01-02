@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:12:30Z",
+  "updated_at": "2027-01-02T07:43:05Z",
   "ttl_hours": 24,
   "origins": {
     "https://africanarguments.org": {
@@ -367,8 +367,8 @@
       "http_status": 200,
       "crawl_delay": null,
       "raw_text": "User-agent: ExaSearchBot\nCrawl-delay: 10\nDisallow: /wp-admin/\nDisallow: /?s=\nDisallow: /*?v=\n\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /?s=\n\nSitemap: https://letraslibres.com/sitemap_index.xml\n",
-      "fetched_at": "2026-12-31T19:47:30Z",
-      "expires_at": "2027-01-01T19:47:30Z",
+      "fetched_at": "2027-01-02T07:41:53Z",
+      "expires_at": "2027-01-03T07:41:53Z",
       "reason": null
     },
     "https://meduza.io": {
@@ -484,8 +484,8 @@
       "http_status": 200,
       "crawl_delay": null,
       "raw_text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\n# BEGIN CUSTOM RULES\n# These rules are in addition to those auto-generated\n\nDisallow: /multimedia/\nDisallow: /services/\nDisallow: /svc\nDisallow: /wp-content/projects/\nAllow: /wp-content/projects/2020/homescreens\n\n# Known AI Bots/Scrapers\n\nUser-agent: anthropic-ai\nDisallow: /\nAllow: /about/\n\nUser-agent: Applebot-Extended\nDisallow: /\nAllow: /about/\n\nUser-agent: Bytespider\nDisallow: /\nAllow: /about/\n\nUser-agent: CCBot\nDisallow: /\nAllow: /about/\n\nUser-agent: ChatGPT-User\nDisallow: /\nAllow: /about/\n\nUser-agent: Claude-Web\nDisallow: /\nAllow: /about/\n\nUser-agent: ClaudeBot\nDisallow: /\nAllow: /about/\n\nUser-agent: cohere-ai\nDisallow: /\nAllow: /about/\n\nUser-agent: FacebookBot\nDisallow: /\nAllow: /about/\n\nUser-agent: GPTBot\nDisallow: /\nAllow: /about/\n\nUser-agent: Google-Extended\nDisallow: /\nAllow: /about/\n\nUser-agent: magpie-crawler\nDisallow: /\nAllow: /about/\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Quora-Bot\nDisallow: /\nAllow: /about/\n\nUser-agent: Scrapy\nDisallow: /\nAllow: /about/\n\nUser-agent: omgili\nDisallow: /\nAllow: /about/\n\nUser-agent: omgilibot\nDisallow: /\nAllow: /about/\n\n# Internet Archive: allow everything, including /wp-content/projects/\nUser-agent: archive.org_bot\nAllow: /\n\nUser-agent: ia_archiver\nAllow: /\n\n# END\n\nSitemap: https://restofworld.org/sitemap.xml",
-      "fetched_at": "2026-12-31T19:48:18Z",
-      "expires_at": "2027-01-01T19:48:18Z",
+      "fetched_at": "2027-01-02T07:42:36Z",
+      "expires_at": "2027-01-03T07:42:36Z",
       "reason": null
     },
     "https://rss.dw.com": {
